@@ -95,6 +95,46 @@ pub fn embedded_sfnt(doc: &Document, font: &Dict) -> Option<Vec<u8>> {
     embedded_sfnt_within(doc, font, &mut DecodeBudget::new(2 * MAX_SFNT, 0))
 }
 
+/// The tables that let a face vary.
+const VARIATIONS: [&[u8]; 8] = [b"HVAR", b"MVAR", b"STAT", b"VVAR", b"avar", b"cvar", b"fvar", b"gvar"];
+
+/// A variable face inside a PDF (a Word file set in one of macOS's own faces) is only ever drawn as its default instance, which is
+/// what its outlines hold: without the tables that vary it, it is that same face, and may be embedded again.
+fn make_static(bytes: &mut [u8]) {
+    let Some(&[a, b]) = bytes.get(4..6) else { return };
+    let count = usize::from(u16::from_be_bytes([a, b]));
+    if bytes.starts_with(b"ttcf") {
+        return;
+    }
+    let Some(directory) = bytes.get(12..12 + count * 16).map(<[u8]>::to_vec) else { return };
+    let (gone, kept): (Vec<[u8; 16]>, Vec<[u8; 16]>) =
+        directory.as_chunks::<16>().0.iter().partition(|r| VARIATIONS.iter().any(|t| r.starts_with(t)));
+    if !gone.iter().any(|r| r.starts_with(b"fvar")) {
+        return;
+    }
+    let number = |r: &[u8; 16], at: usize| r.get(at..at + 4).and_then(|b| b.try_into().ok()).map_or(0, |b| u32::from_be_bytes(b) as usize);
+    for record in &gone {
+        let from = number(record, 8);
+        if let Some(data) = from.checked_add(number(record, 12)).and_then(|to| bytes.get_mut(from..to)) {
+            data.fill(0);
+        }
+    }
+    let mut written = kept.concat();
+    written.resize(directory.len(), 0);
+    let left = u16::try_from(kept.len()).unwrap_or(0);
+    let power = left.checked_ilog2().unwrap_or(0);
+    let range = 16u16 << power;
+    let head = [left, range, u16::try_from(power).unwrap_or(0), (left * 16).saturating_sub(range)];
+    for (at, value) in head.into_iter().enumerate() {
+        if let Some(place) = bytes.get_mut(4 + at * 2..6 + at * 2) {
+            place.copy_from_slice(&value.to_be_bytes());
+        }
+    }
+    if let Some(place) = bytes.get_mut(12..12 + written.len()) {
+        place.copy_from_slice(&written);
+    }
+}
+
 /// The largest embedded sfnt program read for the editor.
 const MAX_SFNT: usize = 16 << 20;
 
@@ -109,6 +149,7 @@ pub fn embedded_sfnt_within(doc: &Document, font: &Dict, budget: &mut DecodeBudg
         let object = doc.resolve(object);
         let Object::Stream(stream) = object.as_ref() else { continue };
         let Ok(mut bytes) = budget.decode_within(stream, MAX_SFNT) else { continue };
+        make_static(&mut bytes);
         let Ok(face) = skrifa::FontRef::from_index(&bytes, 0) else { continue };
         if face.metrics(skrifa::instance::Size::unscaled(), skrifa::instance::LocationRef::default()).units_per_em == 0 {
             continue;

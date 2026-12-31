@@ -12,6 +12,7 @@ from pathlib import Path
 import pymupdf
 from fontTools.ttLib import TTFont
 
+import faces
 import font_rescue
 import glyphs
 import picture_text
@@ -20,7 +21,7 @@ import rebuild
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import make_cases  # noqa: E402
 
-ARIAL = Path(r"C:\Windows\Fonts\arial.ttf")
+ARIAL = Path(faces.file("arial.ttf"))
 LIBRARY = Path(rebuild.__file__).resolve().parent.parent / "fonts"
 
 

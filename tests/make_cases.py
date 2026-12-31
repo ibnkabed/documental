@@ -8,9 +8,9 @@ import os
 import sys
 from pathlib import Path
 
+import faces
 import pymupdf
 
-FONTS = Path(r"C:\Windows\Fonts")
 ROWS = [("Test Name", "Result", "Unit", "Range"),
         ("Hemoglobin", "17.6", "g/dL", "13 - 17"),
         ("Hematocrit", "50.1", "%", "39 - 52"),
@@ -48,8 +48,8 @@ def new_page(fontfile="arial.ttf", name="F1"):
     # writing text makes PyMuPDF embed the font as Type0 / Identity-H with ToUnicode (plain
     # insert_font does not); the content is replaced afterwards
     page.insert_text((0, -50), "".join(sorted({c for row in ROWS for t in row for c in t})),
-                     fontname=name, fontfile=str(FONTS / fontfile), fontsize=SIZE)
-    return doc, page, pymupdf.Font(fontfile=str(FONTS / fontfile))
+                     fontname=name, fontfile=faces.file(fontfile), fontsize=SIZE)
+    return doc, page, pymupdf.Font(fontfile=faces.file(fontfile))
 
 
 def write(doc, page, content):
@@ -130,7 +130,7 @@ def case_unembedded(out):
     in the file. Editors substitute another font with other widths."""
     doc = pymupdf.open()
     page = doc.new_page(width=595, height=842)
-    v = pymupdf.Font(fontfile=str(FONTS / "verdana.ttf"))
+    v = pymupdf.Font(fontfile=faces.file("verdana.ttf"))
     widths = " ".join(str(round(v.glyph_advance(c) * 1000)) for c in range(32, 127))
     fd = doc.get_new_xref()
     doc.update_object(fd, "<< /Type /FontDescriptor /FontName /FuturaStd-Book /Flags 32 /FontBBox [-200 -250 1200 950] "
@@ -151,7 +151,7 @@ def case_arabic(out):
     """Arabic labels beside English values, shaped by MuPDF (as Word/Chrome PDFs are)."""
     doc = pymupdf.open()
     page = doc.new_page(width=595, height=842)
-    archive = pymupdf.Archive(str(FONTS))
+    archive = faces.archive()
     css = "@font-face {font-family: ar; src: url(arial.ttf);} * {font-family: ar; font-size: 10.5pt; margin:0}"
     labels = ["اسم الفحص", "الهيموجلوبين", "الهيماتوكريت", "عدد الكريات الحمراء", "الصفائح الدموية"]
     shape = page.new_shape()
@@ -193,7 +193,7 @@ def case_cff(out):
     doc = pymupdf.open()
     page = doc.new_page(width=595, height=842)
     for x, y, t in cells():
-        page.insert_text((x, 842 - y), t, fontname="F1", fontfile=str(FONTS / "DavidCLM-Medium.otf"), fontsize=SIZE)
+        page.insert_text((x, 842 - y), t, fontname="F1", fontfile=faces.file("DavidCLM-Medium.otf"), fontsize=SIZE)
     page.draw_rect(pymupdf.Rect(0, 0, 0, 0))
     fx = page.get_fonts(full=True)[0][0]
     for k in (fx,):
@@ -258,7 +258,7 @@ def case_long(out):
     page = doc.new_page(width=595, height=842)
     line = "The quarterly report shows revenue grew steadily, while operating costs were held flat by AVAYA To Wave."
     for i in range(10):
-        page.insert_text((40, 100 + i * 22), line, fontname="F1", fontfile=str(FONTS / "arial.ttf"), fontsize=10.5)
+        page.insert_text((40, 100 + i * 22), line, fontname="F1", fontfile=faces.file("arial.ttf"), fontsize=10.5)
     doc.save(out)
 
 

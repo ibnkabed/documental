@@ -45,6 +45,10 @@ fn app_font_files() -> Vec<PathBuf> {
 
 fn font_dirs() -> Vec<PathBuf> {
     let mut dirs = Vec::new();
+    if cfg!(target_os = "macos") {
+        dirs.extend(["/System/Library/Fonts", "/System/Library/Fonts/Supplemental", "/Library/Fonts"].map(PathBuf::from));
+        dirs.extend(std::env::var_os("HOME").map(|h| PathBuf::from(h).join("Library/Fonts")));
+    }
     if let Some(windir) = std::env::var_os("WINDIR") {
         dirs.push(PathBuf::from(windir).join("Fonts"));
     }

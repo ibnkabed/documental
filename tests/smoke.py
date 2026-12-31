@@ -10,6 +10,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
+import faces
 import pymupdf
 import suite
 
@@ -20,7 +21,7 @@ def paper(path):
     """A small typed paper with a table frame, in a font every viewer has."""
     doc = pymupdf.open()
     page = doc.new_page(width=595, height=842)
-    arial = r"C:\Windows\Fonts\arial.ttf"
+    arial = faces.file("arial.ttf")
     for i, line in enumerate(LINES):
         page.insert_text((80, 140 + 60 * i), line, fontsize=22, fontname="ar", fontfile=arial)
     page.draw_rect(pymupdf.Rect(60, 100, 535, 340), width=1.5)

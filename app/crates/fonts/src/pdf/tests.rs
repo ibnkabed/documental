@@ -804,3 +804,50 @@ fn form_selectors_are_not_text() {
     assert_eq!(map.get(&2).map(String::as_str), Some("\u{FEE3}"));
     assert_eq!(map.get(&3).map(String::as_str), Some("\u{2764}\u{FE0F}"));
 }
+
+/// A Word file set in one of macOS's variable faces carries it into its PDF; the editor takes it as the one face the PDF draws.
+#[test]
+fn a_variable_face_in_a_pdf_is_read_as_the_static_face_it_draws() {
+    use documental_cos::Stream;
+    let plain = include_bytes!("../../../../assets/fonts/Inter-Regular.ttf");
+    let count = usize::from(u16::from_be_bytes([plain[4], plain[5]]));
+    let old = 12 + count * 16;
+    let mut records: Vec<[u8; 16]> = plain[12..old].as_chunks::<16>().0.to_vec();
+    for r in &mut records {
+        let at = u32::from_be_bytes(r[8..12].try_into().unwrap()) + 16;
+        r[8..12].copy_from_slice(&at.to_be_bytes());
+    }
+    // An `fvar` with one axis, wght 100 to 900.
+    let mut fvar = vec![0, 1, 0, 0, 0, 16, 0, 2, 0, 1, 0, 20, 0, 0, 0, 8];
+    fvar.extend(b"wght");
+    fvar.extend([100i32, 400, 900].into_iter().flat_map(|v| (v << 16).to_be_bytes()));
+    fvar.extend([0, 0, 1, 0]);
+    let mut record = [0u8; 16];
+    record[..4].copy_from_slice(b"fvar");
+    record[8..12].copy_from_slice(&u32::try_from(plain.len() + 16).unwrap().to_be_bytes());
+    record[12..].copy_from_slice(&u32::try_from(fvar.len()).unwrap().to_be_bytes());
+    records.push(record);
+    records.sort_unstable_by_key(|r| [r[0], r[1], r[2], r[3]]);
+    let mut bytes = plain[..12].to_vec();
+    bytes[4..6].copy_from_slice(&u16::try_from(count + 1).unwrap().to_be_bytes());
+    bytes.extend(records.concat());
+    bytes.extend_from_slice(&plain[old..]);
+    bytes.extend(&fvar);
+    assert!(crate::embedding::validate(&bytes).unwrap_err().contains("variable"), "the face made here varies");
+
+    let mut doc = Document::new_empty();
+    let program = doc.add(Object::Stream(Stream::flate(Dict::new(), &bytes)));
+    let mut descriptor = Dict::new();
+    descriptor.set(b"FontFile2".to_vec(), Object::Ref(program));
+    let source = font(&mut doc, vec![("FontDescriptor", Object::Dict(descriptor))]);
+    let read = embedded_sfnt(&doc, &source).unwrap();
+    crate::embedding::validate(&read).unwrap();
+    assert_eq!(&read[4..12], &plain[4..12], "the header counts the tables left");
+    use skrifa::MetadataProvider as _;
+    let glyphs = |b: &[u8]| {
+        let f = skrifa::FontRef::new(b).unwrap();
+        "Aé ΩЖ €".chars().map(|c| f.charmap().map(c)).collect::<Vec<_>>()
+    };
+    assert_eq!(glyphs(&read), glyphs(plain));
+    assert!(crate::installed::same_outlines(plain, &read), "the same outlines and widths");
+}

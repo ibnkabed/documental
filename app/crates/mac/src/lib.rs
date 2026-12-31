@@ -115,11 +115,11 @@ fn dictionary(checker: &NSSpellChecker, language: &str) -> Option<Retained<NSStr
     name.or_else(|| known.into_iter().find(|k| k.split('_').next() == Some(primary))).map(|n| NSString::from_str(&n))
 }
 
-/// Whether the system has a dictionary for the language.
+/// Whether the system spells the language. A Mac lists languages whose dictionary it does not have (Arabic on a
+/// fresh one), and then finds nothing wrong in them, so it is asked about a word that is wrong.
 #[must_use]
 pub fn speaks(language: &str) -> bool {
-    // SAFETY: the shared checker is only asked for its list of languages.
-    autoreleasepool(|_| unsafe { dictionary(&NSSpellChecker::sharedSpellChecker(), language).is_some() })
+    !misspelled(if language.starts_with("ar") { "المدرسسة" } else { "sentense" }, language).is_empty()
 }
 
 /// The misspelled words of `text`, as places in UTF-16 units; nothing when the language has no dictionary.

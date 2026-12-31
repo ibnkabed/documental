@@ -12,7 +12,8 @@ pub struct FontFile {
 pub fn installed_directories() -> Vec<PathBuf> {
     let home = std::env::var_os("HOME").map(PathBuf::from);
     if cfg!(target_os = "macos") {
-        let mut dirs = vec![PathBuf::from("/Library/Fonts")];
+        let mut dirs = documental_fonts::installed::app_font_dir().into_iter().collect::<Vec<_>>();
+        dirs.push(PathBuf::from("/Library/Fonts"));
         if let Some(home) = home {
             dirs.push(home.join("Library/Fonts"));
         }

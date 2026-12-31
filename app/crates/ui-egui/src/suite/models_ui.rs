@@ -192,7 +192,11 @@ fn one(ui: &mut egui::Ui, t: &Tokens, model: &Value, wanted: Option<&str>, fetch
         ui.label(egui::RichText::new(crate::tl!(used)).font(theme::semibold(14.0)));
         // Each line is given its own height: a centred line takes the middle of all the room it is offered.
         ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 20.0), line(false).with_main_wrap(true), |ui| {
-            ui.label(egui::RichText::new(format!("{} · {} · {}", text(model, "name"), size(bytes("bytes")), text(model, "licence"))).color(t.text_muted).small());
+            ui.label(
+                egui::RichText::new(format!("{} · {} · {}", text(model, "name"), size(bytes("bytes")), text(model, "licence")))
+                    .color(t.text_muted)
+                    .small(),
+            );
             if ui.link(egui::RichText::new(crate::tl!("Its page")).small()).clicked() {
                 *press = Some(Press::Page(text(model, "page").to_string()));
             }
@@ -250,7 +254,8 @@ mod tests {
         for room in [160.0, 700.0] {
             let mut tall = 0.0;
             for _ in 0..3 {
-                let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(700.0, 900.0))), ..Default::default() };
+                let input =
+                    egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(700.0, 900.0))), ..Default::default() };
                 let output = ctx.run_ui(input, |ui| {
                     let t = Tokens::get(ui.ctx());
                     ui.set_max_height(room);

@@ -9,8 +9,7 @@ from pathlib import Path
 import pymupdf
 
 import pdf_shrink
-
-FONTS = Path("C:/Windows/Fonts")
+from faces import file
 
 
 def paper(faces=("arial.ttf", "calibri.ttf"), mark=False, unused=False):
@@ -18,10 +17,10 @@ def paper(faces=("arial.ttf", "calibri.ttf"), mark=False, unused=False):
     doc = pymupdf.open()
     page = doc.new_page()
     for i, face in enumerate(faces):
-        page.insert_font(fontname=f"PCFull{i}", fontfile=str(FONTS / face))
+        page.insert_font(fontname=f"PCFull{i}", fontfile=file(face))
         page.insert_text((72, 100 + 40 * i), "The students buried the time capsule 2015", fontname=f"PCFull{i}", fontsize=14)
     if unused:
-        page.insert_font(fontname="PCFull9", fontfile=str(FONTS / "times.ttf"))
+        page.insert_font(fontname="PCFull9", fontfile=file("times.ttf"))
     if mark:
         for f in page.get_fonts():
             doc.xref_set_key(pdf_shrink.parts(doc, f[0])[2], "PCFullFont", "true")

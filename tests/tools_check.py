@@ -9,6 +9,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import faces
 import pymupdf
 import suite
 
@@ -49,7 +50,7 @@ def check(name, cond, why=""):
 def make(work):
     d = pymupdf.open()
     css = "* {font-family: pf;} @font-face {font-family: pf; src: url(arial.ttf);}"
-    arch = pymupdf.Archive(r"C:\Windows\Fonts")
+    arch = faces.archive()
     for i in range(4):
         p = d.new_page()
         p.insert_htmlbox(pymupdf.Rect(60, 60, 540, 300),

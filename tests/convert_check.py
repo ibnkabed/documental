@@ -10,6 +10,7 @@ import unicodedata
 import zipfile
 from pathlib import Path
 
+import faces
 import pymupdf
 import suite
 from PIL import Image
@@ -37,7 +38,7 @@ def plain(text):
 def make(tmp):
     d = pymupdf.open()
     css = "* {font-family: pf;} @font-face {font-family: pf; src: url(arial.ttf);} @font-face {font-family: pf; src: url(arialbd.ttf); font-weight: bold;}"
-    arch = pymupdf.Archive(r"C:\Windows\Fonts")
+    arch = faces.archive()
     for i in range(3):
         p = d.new_page()
         p.insert_htmlbox(pymupdf.Rect(60, 60, 540, 400),

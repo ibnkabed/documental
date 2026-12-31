@@ -10,6 +10,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import faces
 import pymupdf
 import suite
 from PIL import Image, ImageDraw
@@ -71,7 +72,7 @@ def asking(tmp):
     import pdf_ai
     import pdf_ask
     css = "* {font-family: pf;} @font-face {font-family: pf; src: url(arial.ttf);}"
-    arch = pymupdf.Archive(r"C:\Windows\Fonts")
+    arch = faces.archive()
     said = ["The rent of the warehouse is 4200 riyals a month, paid on the first day.",
             "Boats are repaired in winter, when the harbour is quiet and the crews are at home.",
             "<span dir='rtl'>تُدفع رواتب البحّارة في اليوم الخامس من كل شهر، ومقدارها 3100 ريال.</span>",
@@ -204,7 +205,7 @@ def main():
             check("the code on a page is read with its page", out and out.read_text(encoding="utf-8-sig").strip() == "Page 2: INV-2031-0042", why)
 
         css = "* {font-family: pf;} @font-face {font-family: pf; src: url(arial.ttf);}"
-        arch = pymupdf.Archive(r"C:\Windows\Fonts")
+        arch = faces.archive()
         for name, said in (("one", "The harbour ledger names the boat Albatross and its captain for the whole season of the year."),
                            ("two", "Nothing about ships is written in this second file, only weather notes for a long winter month."),
                            ("three", "<span dir='rtl'>وصلَ القاربُ إلى الميناء عند الفجر، وكان البحّارة قد أنهوا الرحلة الطويلة بسلام هذا العام.</span>")):
