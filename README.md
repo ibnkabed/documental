@@ -4,6 +4,8 @@
 
 <p align="center"><b>Open, edit and convert PDF, Word, Excel, PowerPoint and pictures, on your own computer.</b></p>
 
+<p align="center"><img src=".github/readme/demo.gif" width="760" alt="Documental: a PDF opened and edited, a Word file, a picture, the PDF tools, a signature, and the same window in Arabic"></p>
+
 <p align="center">
   <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-1E5BD8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Documental for Windows"></a>
   <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><img src="https://img.shields.io/badge/Download-Mac-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Documental for Mac"></a>
@@ -22,6 +24,9 @@ Free and open source, in English and Arabic. No account, no ads, no upload: your
 - **Check writing** in English and Arabic: spelling and grammar.
 - **Search several files at once,** page by page, and have a file read aloud.
 - **Arabic done right:** joined letters, right-to-left pages and tables, and mixed lines stay as they should.
+
+<p align="center"><img src=".github/readme/window.png" width="760" alt="A PDF being edited in Documental, matching its original 100%"></p>
+<p align="center"><img src=".github/readme/window-ar.png" width="760" alt="The first page in Arabic"></p>
 
 ## Optional models, on your computer
 
