@@ -190,8 +190,8 @@ fn one(ui: &mut egui::Ui, t: &Tokens, model: &Value, wanted: Option<&str>, fetch
         ui.set_width(ui.available_width());
         let used = USES.iter().find(|(k, _)| *k == key).map_or("", |(_, u)| *u);
         ui.label(egui::RichText::new(crate::tl!(used)).font(theme::semibold(14.0)));
-        ui.with_layout(line(false).with_main_wrap(true), |ui| {
-            ui.set_max_height(20.0);
+        // Each line is given its own height: a centred line takes the middle of all the room it is offered.
+        ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 20.0), line(false).with_main_wrap(true), |ui| {
             ui.label(egui::RichText::new(format!("{} · {} · {}", text(model, "name"), size(bytes("bytes")), text(model, "licence"))).color(t.text_muted).small());
             if ui.link(egui::RichText::new(crate::tl!("Its page")).small()).clicked() {
                 *press = Some(Press::Page(text(model, "page").to_string()));
@@ -211,8 +211,7 @@ fn one(ui: &mut egui::Ui, t: &Tokens, model: &Value, wanted: Option<&str>, fetch
             }
             return;
         }
-        ui.with_layout(line(false), |ui| {
-            ui.set_max_height(34.0);
+        ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 34.0), line(false), |ui| {
             if is("ready") {
                 let (at, _) = ui.allocate_exact_size(egui::vec2(20.0, 20.0), egui::Sense::hover());
                 icons::paint(ui, at, "circle-check", 18.0, super::home::GREEN);
@@ -240,6 +239,29 @@ mod tests {
         assert_eq!(lacking("needs-model:write|Download it once"), Some(("write".into(), "Download it once".into())));
         assert_eq!(lacking("needs-model:other|x"), None);
         assert_eq!(lacking("The file is empty"), None);
+    }
+
+    #[test]
+    fn a_model_takes_only_the_room_its_lines_need() {
+        let ctx = egui::Context::default();
+        theme::install_fonts(&ctx);
+        theme::apply(&ctx, theme::ThemeKind::Light);
+        let model = json!({ "key": "translate", "name": "Hy-MT3 7B", "bytes": 5_145_531_232_u64, "licence": "Apache-2.0", "page": "" });
+        for room in [160.0, 700.0] {
+            let mut tall = 0.0;
+            for _ in 0..3 {
+                let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(700.0, 900.0))), ..Default::default() };
+                let output = ctx.run_ui(input, |ui| {
+                    let t = Tokens::get(ui.ctx());
+                    ui.set_max_height(room);
+                    let top = ui.cursor().top();
+                    one(ui, &t, &model, Some("translate"), None, &mut None);
+                    tall = ui.cursor().top() - top;
+                });
+                output.drop_without_applying_deltas();
+            }
+            assert!((80.0..140.0).contains(&tall), "{tall} points tall in a room of {room}");
+        }
     }
 
     #[test]
