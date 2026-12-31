@@ -18,7 +18,8 @@ LEAST = {"ar": 0.9, "en": 0.9}     # share of the wrong sentences caught with th
 
 
 def marks(text, code):
-    return json.loads(documental.grammar(text, code))
+    """Grammar alone: where the computer has no speller for the language, LanguageTool's own marks words too (test_writing)."""
+    return [m for m in json.loads(documental.grammar(text, code)) if not m["rule"].startswith(("HUNSPELL_", "MORFOLOGIK_"))]
 
 
 def bare(text):

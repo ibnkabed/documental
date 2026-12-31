@@ -725,7 +725,7 @@ def tesseract_words(img, tmp, n, language="eng"):
         except ValueError:
             continue
         if conf >= 0 and w > 0 and h > 0:
-            words.append({"x": x, "y": y, "w": w, "h": h, "text": f[11].strip()})
+            words.append({"x": x, "y": y, "w": w, "h": h, "text": f[11].strip(), "conf": conf})
     return words
 
 

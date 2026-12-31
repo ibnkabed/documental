@@ -79,7 +79,11 @@ def _carried(png, lang):
     if not (rebuild.TESSERACT / rebuild.TESSERACT_FILE).exists() or not (rebuild.TESSERACT / f"{data}.traineddata").exists():
         return None
     img = cv2.imdecode(np.fromfile(str(png), np.uint8), cv2.IMREAD_COLOR)
-    return [{**w, "text": tidy(w["text"])} for w in rebuild.tesseract_words(img, None, 0, data)]
+    words = [{**w, "text": tidy(w["text"])} for w in rebuild.tesseract_words(img, None, 0, data)]
+    if data == "ara":     # it reads Latin print as Arabic letters: where its English data is surer of the place, that is no Arabic
+        latin = [w for w in rebuild.tesseract_words(img, None, 0, "eng") if re.search(r"[A-Za-z0-9]", w["text"])]
+        words = [w for w in words if not any(v["conf"] > w["conf"] and overlap(v, w) > 0.3 for v in latin)]
+    return words
 
 
 def ocr(png, lang):

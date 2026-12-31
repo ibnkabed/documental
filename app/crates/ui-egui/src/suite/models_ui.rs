@@ -141,7 +141,9 @@ pub(super) fn show(app: &mut DocumentalApp, ctx: &egui::Context, w: ModelsWindow
                 ui.add(egui::Spinner::new());
             }
             Some(list) => {
-                egui::ScrollArea::vertical().max_height((ctx.content_rect().height() - 260.0).max(160.0)).show(ui, |ui| {
+                // The window is first measured with no list in it: the list asks for its own height, not for what was left.
+                let height = (ctx.content_rect().height() - 260.0).max(160.0);
+                egui::ScrollArea::vertical().max_height(height).min_scrolled_height(height).show(ui, |ui| {
                     for model in list {
                         one(ui, &t, model, w.wanted.as_deref(), fetching.as_ref(), &mut press);
                     }
