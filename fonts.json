@@ -1,0 +1,6838 @@
+{
+ "ABeeZee": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "ABeeZee/ABeeZee-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "ABeeZee/ABeeZee-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/ABeeZee",
+  "licence": "OFL-1.1"
+ },
+ "Aclonica": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Aclonica/Aclonica-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Aclonica",
+  "licence": "Apache-2.0"
+ },
+ "Advent Pro": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Advent Pro/AdventPro-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Advent Pro/AdventPro-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Advent Pro/AdventPro-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Advent Pro/AdventPro-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Advent+Pro",
+  "licence": "OFL-1.1"
+ },
+ "Afacad": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Afacad/Afacad-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Afacad/Afacad-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Afacad/Afacad-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Afacad/Afacad-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Afacad",
+  "licence": "OFL-1.1"
+ },
+ "Afacad Flux": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Afacad Flux/AfacadFlux-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Afacad Flux/AfacadFlux-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Afacad+Flux",
+  "licence": "OFL-1.1"
+ },
+ "Alan Sans": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alan Sans/AlanSans-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Alan Sans/AlanSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alan Sans/AlanSans-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Alan Sans/AlanSans-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Alan Sans/AlanSans-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Alan Sans/AlanSans-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Alan Sans/AlanSans-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alan+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Alata": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alata/Alata-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alata",
+  "licence": "OFL-1.1"
+ },
+ "Alegreya": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Alegreya/Alegreya-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Alegreya/Alegreya-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Alegreya/Alegreya-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alegreya/Alegreya-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alegreya",
+  "licence": "OFL-1.1"
+ },
+ "Alegreya Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alegreya Sans/AlegreyaSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Alegreya Sans/AlegreyaSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Alegreya Sans/AlegreyaSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alegreya Sans/AlegreyaSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alegreya+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Alegreya Sans SC": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alegreya Sans SC/AlegreyaSansSC-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Alegreya Sans SC/AlegreyaSansSC-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Alegreya Sans SC/AlegreyaSansSC-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alegreya Sans SC/AlegreyaSansSC-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alegreya+Sans+SC",
+  "licence": "OFL-1.1"
+ },
+ "Alex Brush": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Alex Brush/AlexBrush-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alex+Brush",
+  "licence": "OFL-1.1"
+ },
+ "Alexandria": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alexandria/Alexandria-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Alexandria/Alexandria-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Alexandria/Alexandria-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Alexandria/Alexandria-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alexandria/Alexandria-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Alexandria/Alexandria-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Alexandria/Alexandria-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Alexandria/Alexandria-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Alexandria/Alexandria-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alexandria",
+  "licence": "OFL-1.1"
+ },
+ "Alfa Slab One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Alfa Slab One/AlfaSlabOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alfa+Slab+One",
+  "licence": "OFL-1.1"
+ },
+ "Alice": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Alice/Alice-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alice",
+  "licence": "OFL-1.1"
+ },
+ "Alien Block": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Alien Block/AlienBlock-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alien+Block",
+  "licence": "OFL-1.1"
+ },
+ "Alkalami": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Alkalami/Alkalami-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alkalami",
+  "licence": "OFL-1.1"
+ },
+ "Almarai": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Almarai/Almarai-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Almarai/Almarai-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Almarai/Almarai-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Almarai/Almarai-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Almarai",
+  "licence": "OFL-1.1"
+ },
+ "Alumni Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Alumni Sans/AlumniSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Alumni Sans/AlumniSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Alumni Sans/AlumniSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alumni Sans/AlumniSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alumni+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Alyamama": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Alyamama/Alyamama-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Alyamama/Alyamama-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Alyamama/Alyamama-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Alyamama/Alyamama-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Alyamama/Alyamama-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Alyamama/Alyamama-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Alyamama/Alyamama-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Alyamama",
+  "licence": "OFL-1.1"
+ },
+ "Amiri": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Amiri/Amiri-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Amiri/Amiri-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Amiri",
+  "licence": "OFL-1.1"
+ },
+ "Amiri Quran": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Amiri Quran/AmiriQuran-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Amiri+Quran",
+  "licence": "OFL-1.1"
+ },
+ "Andika": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Andika/Andika-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Andika/Andika-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Andika/Andika-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Andika/Andika-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Andika",
+  "licence": "OFL-1.1"
+ },
+ "Anek Latin": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Anek Latin/AnekLatin-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Anek Latin/AnekLatin-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Anek+Latin",
+  "licence": "OFL-1.1"
+ },
+ "Anton": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Anton/Anton-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Anton",
+  "licence": "OFL-1.1"
+ },
+ "Antonio": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Antonio/Antonio-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Antonio/Antonio-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Antonio",
+  "licence": "OFL-1.1"
+ },
+ "Arapey": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Arapey/Arapey-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Arapey/Arapey-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Arapey",
+  "licence": "OFL-1.1"
+ },
+ "Archivo": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Archivo/Archivo-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Archivo/Archivo-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Archivo/Archivo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Archivo/Archivo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Archivo",
+  "licence": "OFL-1.1"
+ },
+ "Archivo Black": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Archivo Black/ArchivoBlack-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Archivo+Black",
+  "licence": "OFL-1.1"
+ },
+ "Archivo Narrow": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Archivo Narrow/ArchivoNarrow-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Archivo Narrow/ArchivoNarrow-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Archivo Narrow/ArchivoNarrow-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Archivo Narrow/ArchivoNarrow-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Archivo+Narrow",
+  "licence": "OFL-1.1"
+ },
+ "Aref Ruqaa": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Aref Ruqaa/ArefRuqaa-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Aref Ruqaa/ArefRuqaa-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Aref+Ruqaa",
+  "licence": "OFL-1.1"
+ },
+ "Aref Ruqaa Ink": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Aref Ruqaa Ink/ArefRuqaaInk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Aref Ruqaa Ink/ArefRuqaaInk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Aref+Ruqaa+Ink",
+  "licence": "OFL-1.1"
+ },
+ "Arimo": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Arimo/Arimo-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Arimo/Arimo-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Arimo/Arimo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Arimo/Arimo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Arimo",
+  "licence": "OFL-1.1"
+ },
+ "Arsenal SC": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Arsenal SC/ArsenalSC-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Arsenal SC/ArsenalSC-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Arsenal SC/ArsenalSC-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Arsenal SC/ArsenalSC-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Arsenal+SC",
+  "licence": "OFL-1.1"
+ },
+ "Arvo": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Arvo/Arvo-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Arvo/Arvo-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Arvo/Arvo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Arvo/Arvo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Arvo",
+  "licence": "OFL-1.1"
+ },
+ "Atkinson Hyperlegible": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Atkinson Hyperlegible/AtkinsonHyperlegible-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Atkinson Hyperlegible/AtkinsonHyperlegible-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Atkinson Hyperlegible/AtkinsonHyperlegible-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Atkinson Hyperlegible/AtkinsonHyperlegible-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Atkinson+Hyperlegible",
+  "licence": "OFL-1.1"
+ },
+ "Audiowide": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Audiowide/Audiowide-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Audiowide",
+  "licence": "OFL-1.1"
+ },
+ "B612 Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "B612 Mono/B612Mono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "B612 Mono/B612Mono-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "B612 Mono/B612Mono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "B612 Mono/B612Mono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/B612+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Badeen Display": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Badeen Display/BadeenDisplay-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Badeen+Display",
+  "licence": "OFL-1.1"
+ },
+ "Ballet": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Ballet/Ballet-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ballet",
+  "licence": "OFL-1.1"
+ },
+ "Baloo Bhaijaan 2": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Baloo Bhaijaan 2/BalooBhaijaan2-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Baloo Bhaijaan 2/BalooBhaijaan2-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Baloo Bhaijaan 2/BalooBhaijaan2-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Baloo Bhaijaan 2/BalooBhaijaan2-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Baloo Bhaijaan 2/BalooBhaijaan2-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Baloo+Bhaijaan+2",
+  "licence": "OFL-1.1"
+ },
+ "Barlow": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Barlow/Barlow-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Barlow/Barlow-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Barlow/Barlow-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Barlow/Barlow-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Barlow",
+  "licence": "OFL-1.1"
+ },
+ "Barlow Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Barlow Condensed/BarlowCondensed-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Barlow Condensed/BarlowCondensed-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Barlow Condensed/BarlowCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Barlow Condensed/BarlowCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Barlow+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Barriecito": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Barriecito/Barriecito-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Barriecito",
+  "licence": "OFL-1.1"
+ },
+ "Baskervville": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Baskervville/Baskervville-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Baskervville/Baskervville-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Baskervville/Baskervville-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Baskervville/Baskervville-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Baskervville",
+  "licence": "OFL-1.1"
+ },
+ "Bebas Neue": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Bebas Neue/BebasNeue-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bebas+Neue",
+  "licence": "OFL-1.1"
+ },
+ "Beiruti": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Beiruti/Beiruti-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Beiruti/Beiruti-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Beiruti/Beiruti-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Beiruti/Beiruti-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Beiruti/Beiruti-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Beiruti/Beiruti-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Beiruti/Beiruti-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Beiruti/Beiruti-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Beiruti",
+  "licence": "OFL-1.1"
+ },
+ "Belanosima": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Belanosima/Belanosima-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Belanosima/Belanosima-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Belanosima",
+  "licence": "OFL-1.1"
+ },
+ "Bellefair": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Bellefair/Bellefair-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bellefair",
+  "licence": "OFL-1.1"
+ },
+ "Betania Patmos": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Betania Patmos/BetaniaPatmos-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Betania+Patmos",
+  "licence": "OFL-1.1"
+ },
+ "Bevan": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Bevan/Bevan-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Bevan/Bevan-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bevan",
+  "licence": "OFL-1.1"
+ },
+ "Big Shoulders Display": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Big Shoulders Display/Big Shoulders Display-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Big Shoulders Display/Big Shoulders Display-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Big+Shoulders+Display",
+  "licence": "OFL-1.1"
+ },
+ "Bigelow Rules": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Bigelow Rules/BigelowRules-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bigelow+Rules",
+  "licence": "OFL-1.1"
+ },
+ "BioRhyme": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "BioRhyme/BioRhyme-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "BioRhyme/BioRhyme-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/BioRhyme",
+  "licence": "OFL-1.1"
+ },
+ "Bitcount Grid Single Ink": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Bitcount Grid Single Ink/BitcountGridSingleInk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Bitcount Grid Single Ink/BitcountGridSingleInk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bitcount+Grid+Single+Ink",
+  "licence": "OFL-1.1"
+ },
+ "Bitter": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Bitter/Bitter-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Bitter/Bitter-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Bitter/Bitter-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Bitter/Bitter-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bitter",
+  "licence": "OFL-1.1"
+ },
+ "Black Ops One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Black Ops One/BlackOpsOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Black+Ops+One",
+  "licence": "OFL-1.1"
+ },
+ "Blaka": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Blaka/Blaka-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Blaka",
+  "licence": "OFL-1.1"
+ },
+ "Blaka Hollow": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Blaka Hollow/BlakaHollow-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Blaka+Hollow",
+  "licence": "OFL-1.1"
+ },
+ "Blaka Ink": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Blaka Ink/BlakaInk-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Blaka+Ink",
+  "licence": "OFL-1.1"
+ },
+ "Boogaloo": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Boogaloo/Boogaloo-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Boogaloo",
+  "licence": "OFL-1.1"
+ },
+ "Bree Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Bree Serif/Bree Serif-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bree+Serif",
+  "licence": "OFL-1.1"
+ },
+ "Bricolage Grotesque": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Bricolage Grotesque/BricolageGrotesque-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Bricolage Grotesque/BricolageGrotesque-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+  "licence": "OFL-1.1"
+ },
+ "Brygada 1918": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Brygada 1918/Brygada1918-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Brygada 1918/Brygada1918-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Brygada 1918/Brygada1918-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Brygada 1918/Brygada1918-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Brygada+1918",
+  "licence": "OFL-1.1"
+ },
+ "Bubbler One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Bubbler One/BubblerOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bubbler+One",
+  "licence": "OFL-1.1"
+ },
+ "Bungee": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Bungee/Bungee-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Bungee",
+  "licence": "OFL-1.1"
+ },
+ "Cabin": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cabin/Cabin-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Cabin/Cabin-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Cabin/Cabin-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cabin/Cabin-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cabin",
+  "licence": "OFL-1.1"
+ },
+ "Cairo": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cairo/Cairo-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Cairo/Cairo-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Cairo/Cairo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cairo/Cairo-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Cairo/Cairo-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Cairo/Cairo-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Cairo/Cairo-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Cairo/Cairo-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cairo",
+  "licence": "OFL-1.1"
+ },
+ "Cairo Play": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cairo Play/CairoPlay-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Cairo Play/CairoPlay-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cairo+Play",
+  "licence": "OFL-1.1"
+ },
+ "Caladea": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Caladea/Caladea-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Caladea/Caladea-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Caladea/Caladea-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Caladea/Caladea-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Caladea",
+  "licence": "OFL-1.1"
+ },
+ "Calistoga": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Calistoga/Calistoga-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Calistoga",
+  "licence": "OFL-1.1"
+ },
+ "Cantarell": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cantarell/Cantarell-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Cantarell/Cantarell-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Cantarell/Cantarell-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cantarell/Cantarell-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cantarell",
+  "licence": "OFL-1.1"
+ },
+ "Cantata One": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Cantata One/CantataOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cantata+One",
+  "licence": "OFL-1.1"
+ },
+ "Carlito": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Carlito/Carlito-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Carlito/Carlito-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Carlito/Carlito-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Carlito/Carlito-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Carlito",
+  "licence": "OFL-1.1"
+ },
+ "Cascadia Code": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cascadia Code/CascadiaCode-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Cascadia Code/CascadiaCode-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Cascadia Code/CascadiaCode-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cascadia Code/CascadiaCode-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Cascadia Code/CascadiaCode-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Cascadia Code/CascadiaCode-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cascadia+Code",
+  "licence": "OFL-1.1"
+ },
+ "Cascadia Mono": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Cascadia Mono/CascadiaMono-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Cascadia Mono/CascadiaMono-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Cascadia Mono/CascadiaMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cascadia Mono/CascadiaMono-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Cascadia Mono/CascadiaMono-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Cascadia Mono/CascadiaMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cascadia+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Caveat": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Caveat/Caveat-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Caveat/Caveat-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Caveat",
+  "licence": "OFL-1.1"
+ },
+ "Changa": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Changa/Changa-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Changa/Changa-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Changa/Changa-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Changa/Changa-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Changa/Changa-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Changa/Changa-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Changa/Changa-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Changa",
+  "licence": "OFL-1.1"
+ },
+ "Changa One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Changa One/ChangaOne-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Changa One/ChangaOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Changa+One",
+  "licence": "OFL-1.1"
+ },
+ "Charis SIL": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Charis SIL/CharisSIL-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Charis SIL/CharisSIL-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Charis SIL/CharisSIL-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Charis SIL/CharisSIL-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Charis+SIL",
+  "licence": "OFL-1.1"
+ },
+ "Cherry Cream Soda": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Cherry Cream Soda/CherryCreamSoda-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cherry+Cream+Soda",
+  "licence": "Apache-2.0"
+ },
+ "Cinzel": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Cinzel/Cinzel-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cinzel/Cinzel-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cinzel",
+  "licence": "OFL-1.1"
+ },
+ "Comfortaa": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Comfortaa/Comfortaa-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Comfortaa/Comfortaa-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Comfortaa",
+  "licence": "OFL-1.1"
+ },
+ "Commissioner": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Commissioner/Commissioner-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Commissioner/Commissioner-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Commissioner",
+  "licence": "OFL-1.1"
+ },
+ "Cormorant Garamond": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Cormorant Garamond/CormorantGaramond-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Cormorant Garamond/CormorantGaramond-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Cormorant Garamond/CormorantGaramond-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cormorant Garamond/CormorantGaramond-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cormorant+Garamond",
+  "licence": "OFL-1.1"
+ },
+ "Cousine": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Cousine/Cousine-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Cousine/Cousine-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Cousine/Cousine-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Cousine/Cousine-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Cousine",
+  "licence": "OFL-1.1"
+ },
+ "Crafty Girls": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Crafty Girls/CraftyGirls-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Crafty+Girls",
+  "licence": "Apache-2.0"
+ },
+ "Creepster": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Creepster/Creepster-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Creepster",
+  "licence": "OFL-1.1"
+ },
+ "Crete Round": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Crete Round/CreteRound-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Crete Round/CreteRound-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Crete+Round",
+  "licence": "OFL-1.1"
+ },
+ "Crimson Pro": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Crimson Pro/CrimsonPro-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Crimson Pro/CrimsonPro-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Crimson Pro/CrimsonPro-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Crimson Pro/CrimsonPro-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Crimson+Pro",
+  "licence": "OFL-1.1"
+ },
+ "Crimson Text": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Crimson Text/CrimsonText-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Crimson Text/CrimsonText-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Crimson Text/CrimsonText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Crimson Text/CrimsonText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Crimson+Text",
+  "licence": "OFL-1.1"
+ },
+ "DM Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "DM Mono/DMMono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "DM Mono/DMMono-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/DM+Mono",
+  "licence": "OFL-1.1"
+ },
+ "DM Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "DM Sans/DMSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "DM Sans/DMSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "DM Sans/DMSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "DM Sans/DMSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/DM+Sans",
+  "licence": "OFL-1.1"
+ },
+ "DM Serif Display": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "DM Serif Display/DMSerifDisplay-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "DM Serif Display/DMSerifDisplay-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/DM+Serif+Display",
+  "licence": "OFL-1.1"
+ },
+ "Dancing Script": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Dancing Script/DancingScript-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Dancing Script/DancingScript-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Dancing+Script",
+  "licence": "OFL-1.1"
+ },
+ "Darker Grotesque": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Darker Grotesque/DarkerGrotesque-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Darker Grotesque/DarkerGrotesque-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Darker+Grotesque",
+  "licence": "OFL-1.1"
+ },
+ "Days One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Days One/DaysOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Days+One",
+  "licence": "OFL-1.1"
+ },
+ "Delius": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Delius/Delius-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Delius",
+  "licence": "OFL-1.1"
+ },
+ "Denk One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Denk One/DenkOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Denk+One",
+  "licence": "OFL-1.1"
+ },
+ "Domine": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Domine/Domine-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Domine/Domine-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Domine",
+  "licence": "OFL-1.1"
+ },
+ "Doppio One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Doppio One/DoppioOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Doppio+One",
+  "licence": "OFL-1.1"
+ },
+ "Dosis": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Dosis/Dosis-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Dosis/Dosis-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Dosis",
+  "licence": "OFL-1.1"
+ },
+ "DynaPuff": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "DynaPuff/DynaPuff-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "DynaPuff/DynaPuff-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/DynaPuff",
+  "licence": "OFL-1.1"
+ },
+ "EB Garamond": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "EB Garamond/EBGaramond-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "EB Garamond/EBGaramond-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "EB Garamond/EBGaramond-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "EB Garamond/EBGaramond-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/EB+Garamond",
+  "licence": "OFL-1.1"
+ },
+ "Eater": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Eater/Eater-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Eater",
+  "licence": "OFL-1.1"
+ },
+ "Economica": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Economica/Economica-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Economica/Economica-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Economica/Economica-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Economica/Economica-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Economica",
+  "licence": "OFL-1.1"
+ },
+ "Edu AU VIC WA NT Hand": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Edu AU VIC WA NT Hand/EduAUVICWANTHand-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Edu AU VIC WA NT Hand/EduAUVICWANTHand-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Edu+AU+VIC+WA+NT+Hand",
+  "licence": "OFL-1.1"
+ },
+ "Edu AU VIC WA NT Pre": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Edu AU VIC WA NT Pre/EduAUVICWANTPre-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Edu AU VIC WA NT Pre/EduAUVICWANTPre-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Edu+AU+VIC+WA+NT+Pre",
+  "licence": "OFL-1.1"
+ },
+ "El Messiri": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "El Messiri/ElMessiri-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "El Messiri/ElMessiri-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "El Messiri/ElMessiri-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "El Messiri/ElMessiri-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/El+Messiri",
+  "licence": "OFL-1.1"
+ },
+ "Electrolize": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Electrolize/Electrolize-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Electrolize",
+  "licence": "OFL-1.1"
+ },
+ "Encode Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Encode Sans/EncodeSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Encode Sans/EncodeSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Encode+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Encode Sans Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Encode Sans Condensed/EncodeSansCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Encode Sans Condensed/EncodeSansCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Encode+Sans+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Enriqueta": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Enriqueta/Enriqueta-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Enriqueta/Enriqueta-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Enriqueta",
+  "licence": "OFL-1.1"
+ },
+ "Epilogue": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Epilogue/Epilogue-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Epilogue/Epilogue-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Epilogue/Epilogue-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Epilogue/Epilogue-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Epilogue",
+  "licence": "OFL-1.1"
+ },
+ "Estedad": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Estedad/Estedad-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Estedad/Estedad-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Estedad/Estedad-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Estedad/Estedad-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Estedad/Estedad-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Estedad/Estedad-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Estedad/Estedad-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Estedad/Estedad-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Estedad/Estedad-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Estedad",
+  "licence": "OFL-1.1"
+ },
+ "Exo": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Exo/Exo-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Exo/Exo-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Exo/Exo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Exo/Exo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Exo",
+  "licence": "OFL-1.1"
+ },
+ "Expletus Sans": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Expletus Sans/ExpletusSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Expletus Sans/ExpletusSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Expletus Sans/ExpletusSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Expletus Sans/ExpletusSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Expletus+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Figtree": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Figtree/Figtree-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Figtree/Figtree-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Figtree/Figtree-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Figtree/Figtree-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Figtree",
+  "licence": "OFL-1.1"
+ },
+ "Fira Code": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Fira Code/FiraCode-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fira Code/FiraCode-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fira+Code",
+  "licence": "OFL-1.1"
+ },
+ "Fira Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Fira Mono/FiraMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fira Mono/FiraMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fira+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Fira Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fira Sans/FiraSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Fira Sans/FiraSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Fira Sans/FiraSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fira Sans/FiraSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fira+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Fira Sans Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fira Sans Condensed/FiraSansCondensed-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Fira Sans Condensed/FiraSansCondensed-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Fira Sans Condensed/FiraSansCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fira Sans Condensed/FiraSansCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fira+Sans+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Fira Sans Extra Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fira Sans Extra Condensed/FiraSansExtraCondensed-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Fira Sans Extra Condensed/FiraSansExtraCondensed-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Fira Sans Extra Condensed/FiraSansExtraCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fira Sans Extra Condensed/FiraSansExtraCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fira+Sans+Extra+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Firjar": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Firjar/Firjar-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Firjar/Firjar-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Firjar/Firjar-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Firjar/Firjar-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Firjar/Firjar-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Firjar/Firjar-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Firjar/Firjar-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Firjar/Firjar-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Firjar",
+  "licence": "OFL-1.1"
+ },
+ "Fjalla One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fjalla One/FjallaOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fjalla+One",
+  "licence": "OFL-1.1"
+ },
+ "Forum": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Forum/Forum-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Forum",
+  "licence": "OFL-1.1"
+ },
+ "Fraunces": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Fraunces/Fraunces-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Fraunces/Fraunces-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Fraunces/Fraunces-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fraunces/Fraunces-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fraunces",
+  "licence": "OFL-1.1"
+ },
+ "Fredericka the Great": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Fredericka the Great/FrederickatheGreat-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fredericka+the+Great",
+  "licence": "OFL-1.1"
+ },
+ "Fredoka": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fredoka/Fredoka-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fredoka/Fredoka-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fredoka",
+  "licence": "OFL-1.1"
+ },
+ "Funnel Display": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Funnel Display/FunnelDisplay-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Funnel Display/FunnelDisplay-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Funnel+Display",
+  "licence": "OFL-1.1"
+ },
+ "Funnel Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Funnel Sans/FunnelSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Funnel Sans/FunnelSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Funnel Sans/FunnelSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Funnel Sans/FunnelSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Funnel+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Fustat": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Fustat/Fustat-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Fustat/Fustat-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Fustat/Fustat-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Fustat/Fustat-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Fustat/Fustat-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Fustat/Fustat-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Fustat/Fustat-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Fustat",
+  "licence": "OFL-1.1"
+ },
+ "Gabarito": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Gabarito/Gabarito-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Gabarito/Gabarito-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gabarito",
+  "licence": "OFL-1.1"
+ },
+ "Gabriela": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Gabriela/Gabriela-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gabriela",
+  "licence": "OFL-1.1"
+ },
+ "Gantari": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Gantari/Gantari-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Gantari/Gantari-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Gantari/Gantari-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Gantari/Gantari-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gantari",
+  "licence": "OFL-1.1"
+ },
+ "Geist": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Geist/Geist-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Geist/Geist-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Geist/Geist-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Geist/Geist-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Geist",
+  "licence": "OFL-1.1"
+ },
+ "Geist Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Geist Mono/GeistMono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Geist Mono/GeistMono-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Geist Mono/GeistMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Geist Mono/GeistMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Geist+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Geologica": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Geologica/Geologica-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Geologica/Geologica-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Geologica",
+  "licence": "OFL-1.1"
+ },
+ "Gilda Display": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Gilda Display/GildaDisplay-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gilda+Display",
+  "licence": "OFL-1.1"
+ },
+ "Gloock": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Gloock/Gloock-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gloock",
+  "licence": "OFL-1.1"
+ },
+ "Gloria Hallelujah": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Gloria Hallelujah/GloriaHallelujah-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gloria+Hallelujah",
+  "licence": "OFL-1.1"
+ },
+ "Golos Text": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Golos Text/GolosText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Golos Text/GolosText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Golos+Text",
+  "licence": "OFL-1.1"
+ },
+ "Google Sans": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Google Sans/GoogleSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Google Sans/GoogleSans-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Google Sans/GoogleSans-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Google Sans/GoogleSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Google+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Google Sans Code": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Google Sans Code/GoogleSansCode-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Google Sans Code/GoogleSansCode-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Google Sans Code/GoogleSansCode-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Google Sans Code/GoogleSansCode-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Google+Sans+Code",
+  "licence": "OFL-1.1"
+ },
+ "Google Sans Flex": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Google Sans Flex/GoogleSansFlex-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Google Sans Flex/GoogleSansFlex-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Google+Sans+Flex",
+  "licence": "OFL-1.1"
+ },
+ "Grand Hotel": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Grand Hotel/GrandHotel-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Grand+Hotel",
+  "licence": "OFL-1.1"
+ },
+ "Gravitas One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Gravitas One/GravitasOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gravitas+One",
+  "licence": "OFL-1.1"
+ },
+ "Grenze Gotisch": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Grenze Gotisch/GrenzeGotisch-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Grenze Gotisch/GrenzeGotisch-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Grenze+Gotisch",
+  "licence": "OFL-1.1"
+ },
+ "Grey Qo": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Grey Qo/GreyQo-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Grey+Qo",
+  "licence": "OFL-1.1"
+ },
+ "Gulzar": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Gulzar/Gulzar-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gulzar",
+  "licence": "OFL-1.1"
+ },
+ "Gwendolyn": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Gwendolyn/Gwendolyn-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Gwendolyn/Gwendolyn-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Gwendolyn",
+  "licence": "OFL-1.1"
+ },
+ "Handjet": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Handjet/Handjet-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Handjet/Handjet-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Handjet/Handjet-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Handjet/Handjet-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Handjet/Handjet-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Handjet/Handjet-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Handjet/Handjet-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Handjet/Handjet-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Handjet/Handjet-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Handjet",
+  "licence": "OFL-1.1"
+ },
+ "Handlee": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Handlee/Handlee-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Handlee",
+  "licence": "OFL-1.1"
+ },
+ "Hanken Grotesk": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Hanken Grotesk/HankenGrotesk-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Hanken Grotesk/HankenGrotesk-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Hanken Grotesk/HankenGrotesk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Hanken Grotesk/HankenGrotesk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Hanken+Grotesk",
+  "licence": "OFL-1.1"
+ },
+ "Harmattan": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Harmattan/Harmattan-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Harmattan/Harmattan-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Harmattan/Harmattan-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Harmattan/Harmattan-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Harmattan",
+  "licence": "OFL-1.1"
+ },
+ "Hedvig Letters Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Hedvig Letters Sans/HedvigLettersSans-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Hedvig+Letters+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Hedvig Letters Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Hedvig Letters Serif/HedvigLettersSerif-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Hedvig+Letters+Serif",
+  "licence": "OFL-1.1"
+ },
+ "Hepta Slab": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Hepta Slab/HeptaSlab-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Hepta Slab/HeptaSlab-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Hepta+Slab",
+  "licence": "OFL-1.1"
+ },
+ "Host Grotesk": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Host Grotesk/HostGrotesk-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Host Grotesk/HostGrotesk-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Host Grotesk/HostGrotesk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Host Grotesk/HostGrotesk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Host+Grotesk",
+  "licence": "OFL-1.1"
+ },
+ "Hurricane": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Hurricane/Hurricane-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Hurricane",
+  "licence": "OFL-1.1"
+ },
+ "IBM Plex Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "IBM Plex Mono/IBMPlexMono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "IBM Plex Mono/IBMPlexMono-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "IBM Plex Mono/IBMPlexMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "IBM Plex Mono/IBMPlexMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+  "licence": "OFL-1.1"
+ },
+ "IBM Plex Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "IBM Plex Sans/IBMPlexSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "IBM Plex Sans/IBMPlexSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "IBM Plex Sans/IBMPlexSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "IBM Plex Sans/IBMPlexSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+  "licence": "OFL-1.1"
+ },
+ "IBM Plex Sans Arabic": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "IBM Plex Sans Arabic/IBMPlexSansArabic-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic",
+  "licence": "OFL-1.1"
+ },
+ "IBM Plex Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "IBM Plex Serif/IBMPlexSerif-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "IBM Plex Serif/IBMPlexSerif-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "IBM Plex Serif/IBMPlexSerif-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "IBM Plex Serif/IBMPlexSerif-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IBM+Plex+Serif",
+  "licence": "OFL-1.1"
+ },
+ "IM Fell Double Pica": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "IM Fell Double Pica/IMFellDoublePica-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "IM Fell Double Pica/IMFellDoublePica-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IM+Fell+Double+Pica",
+  "licence": "OFL-1.1"
+ },
+ "IM Fell French Canon": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "IM Fell French Canon/IMFellFrenchCanon-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "IM Fell French Canon/IMFellFrenchCanon-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/IM+Fell+French+Canon",
+  "licence": "OFL-1.1"
+ },
+ "Imprima": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Imprima/Imprima-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Imprima",
+  "licence": "OFL-1.1"
+ },
+ "Inconsolata": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Inconsolata/Inconsolata-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Inconsolata/Inconsolata-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Inconsolata",
+  "licence": "OFL-1.1"
+ },
+ "Indie Flower": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Indie Flower/IndieFlower-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Indie+Flower",
+  "licence": "OFL-1.1"
+ },
+ "Inria Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Inria Sans/InriaSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Inria Sans/InriaSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Inria Sans/InriaSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Inria Sans/InriaSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Inria+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Instrument Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Instrument Sans/InstrumentSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Instrument Sans/InstrumentSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Instrument Sans/InstrumentSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Instrument Sans/InstrumentSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Instrument+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Instrument Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Instrument Serif/InstrumentSerif-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Instrument Serif/InstrumentSerif-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Instrument+Serif",
+  "licence": "OFL-1.1"
+ },
+ "Inter": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Inter/Inter-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Inter/Inter-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Inter/Inter-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Inter/Inter-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Inter",
+  "licence": "OFL-1.1"
+ },
+ "Inter Tight": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Inter Tight/InterTight-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Inter Tight/InterTight-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Inter Tight/InterTight-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Inter Tight/InterTight-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Inter+Tight",
+  "licence": "OFL-1.1"
+ },
+ "Island Moments": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Island Moments/IslandMoments-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Island+Moments",
+  "licence": "OFL-1.1"
+ },
+ "Italianno": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Italianno/Italianno-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Italianno",
+  "licence": "OFL-1.1"
+ },
+ "Jacquarda Bastarda 9": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Jacquarda Bastarda 9/JacquardaBastarda9-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Jacquarda+Bastarda+9",
+  "licence": "OFL-1.1"
+ },
+ "JetBrains Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "JetBrains Mono/JetBrainsMono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "JetBrains Mono/JetBrainsMono-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "JetBrains Mono/JetBrainsMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "JetBrains Mono/JetBrainsMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/JetBrains+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Jomhuria": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Jomhuria/Jomhuria-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Jomhuria",
+  "licence": "OFL-1.1"
+ },
+ "Josefin Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Josefin Sans/JosefinSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Josefin Sans/JosefinSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Josefin Sans/JosefinSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Josefin Sans/JosefinSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Josefin+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Jost": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Jost/Jost-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Jost/Jost-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Jost/Jost-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Jost/Jost-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Jost",
+  "licence": "OFL-1.1"
+ },
+ "Judson": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Judson/Judson-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Judson/Judson-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Judson/Judson-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Judson",
+  "licence": "OFL-1.1"
+ },
+ "Just Another Hand": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Just Another Hand/JustAnotherHand-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Just+Another+Hand",
+  "licence": "Apache-2.0"
+ },
+ "Karla": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Karla/Karla-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Karla/Karla-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Karla/Karla-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Karla/Karla-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Karla",
+  "licence": "OFL-1.1"
+ },
+ "Katibeh": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Katibeh/Katibeh-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Katibeh",
+  "licence": "OFL-1.1"
+ },
+ "Kreon": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Kreon/Kreon-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Kreon/Kreon-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Kreon",
+  "licence": "OFL-1.1"
+ },
+ "Kristi": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Kristi/Kristi-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Kristi",
+  "licence": "OFL-1.1"
+ },
+ "Krona One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Krona One/KronaOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Krona+One",
+  "licence": "OFL-1.1"
+ },
+ "Kufam": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Kufam/Kufam-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Kufam/Kufam-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Kufam/Kufam-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Kufam/Kufam-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Kufam/Kufam-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Kufam/Kufam-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Kufam",
+  "licence": "OFL-1.1"
+ },
+ "La Belle Aurore": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "La Belle Aurore/LaBelleAurore-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/La+Belle+Aurore",
+  "licence": "OFL-1.1"
+ },
+ "Lalezar": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Lalezar/Lalezar-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lalezar",
+  "licence": "OFL-1.1"
+ },
+ "Lateef": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Lateef/Lateef-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Lateef/Lateef-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Lateef/Lateef-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lateef/Lateef-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Lateef/Lateef-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Lateef/Lateef-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Lateef/Lateef-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lateef",
+  "licence": "OFL-1.1"
+ },
+ "Lato": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Lato/Lato-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Lato/Lato-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Lato/Lato-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lato/Lato-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lato",
+  "licence": "OFL-1.1"
+ },
+ "Ledger": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Ledger/Ledger-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ledger",
+  "licence": "OFL-1.1"
+ },
+ "Lemon": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Lemon/Lemon-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lemon",
+  "licence": "OFL-1.1"
+ },
+ "Lemonada": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Lemonada/Lemonada-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Lemonada/Lemonada-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lemonada/Lemonada-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Lemonada/Lemonada-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Lemonada/Lemonada-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lemonada",
+  "licence": "OFL-1.1"
+ },
+ "Lexend": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Lexend/Lexend-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lexend/Lexend-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lexend",
+  "licence": "OFL-1.1"
+ },
+ "Lexend Exa": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Lexend Exa/LexendExa-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lexend Exa/LexendExa-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lexend+Exa",
+  "licence": "OFL-1.1"
+ },
+ "Libre Barcode 39": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Libre Barcode 39/LibreBarcode39-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Libre+Barcode+39",
+  "licence": "OFL-1.1"
+ },
+ "Libre Baskerville": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Libre Baskerville/LibreBaskerville-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Libre Baskerville/LibreBaskerville-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Libre Baskerville/LibreBaskerville-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Libre Baskerville/LibreBaskerville-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Libre+Baskerville",
+  "licence": "OFL-1.1"
+ },
+ "Libre Franklin": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Libre Franklin/LibreFranklin-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Libre Franklin/LibreFranklin-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Libre Franklin/LibreFranklin-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Libre Franklin/LibreFranklin-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Libre+Franklin",
+  "licence": "OFL-1.1"
+ },
+ "Lobster Two": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Lobster Two/LobsterTwo-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Lobster Two/LobsterTwo-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Lobster Two/LobsterTwo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lobster Two/LobsterTwo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lobster+Two",
+  "licence": "OFL-1.1"
+ },
+ "Lora": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Lora/Lora-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Lora/Lora-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Lora/Lora-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Lora/Lora-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Lora",
+  "licence": "OFL-1.1"
+ },
+ "Mada": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Mada/Mada-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Mada/Mada-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Mada/Mada-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Mada/Mada-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Mada/Mada-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Mada/Mada-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Mada/Mada-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Mada/Mada-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Mada",
+  "licence": "OFL-1.1"
+ },
+ "Manrope": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Manrope/Manrope-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Manrope/Manrope-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Manrope",
+  "licence": "OFL-1.1"
+ },
+ "Marcellus": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Marcellus/Marcellus-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Marcellus",
+  "licence": "OFL-1.1"
+ },
+ "Marcellus SC": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Marcellus SC/MarcellusSC-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Marcellus+SC",
+  "licence": "OFL-1.1"
+ },
+ "Marhey": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Marhey/Marhey-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Marhey/Marhey-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Marhey/Marhey-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Marhey/Marhey-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Marhey/Marhey-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Marhey",
+  "licence": "OFL-1.1"
+ },
+ "Markazi Text": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Markazi Text/MarkaziText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Markazi Text/MarkaziText-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Markazi Text/MarkaziText-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Markazi Text/MarkaziText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Markazi+Text",
+  "licence": "OFL-1.1"
+ },
+ "Martian Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Martian Mono/MartianMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Martian Mono/MartianMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Martian+Mono",
+  "licence": "OFL-1.1"
+ },
+ "MedievalSharp": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "MedievalSharp/MedievalSharp-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/MedievalSharp",
+  "licence": "OFL-1.1"
+ },
+ "Meie Script": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Meie Script/MeieScript-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Meie+Script",
+  "licence": "OFL-1.1"
+ },
+ "Merriweather": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Merriweather/Merriweather-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Merriweather/Merriweather-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Merriweather/Merriweather-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Merriweather/Merriweather-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Merriweather",
+  "licence": "OFL-1.1"
+ },
+ "Merriweather Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Merriweather Sans/MerriweatherSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Merriweather Sans/MerriweatherSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Merriweather Sans/MerriweatherSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Merriweather Sans/MerriweatherSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Merriweather+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Metal Mania": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Metal Mania/MetalMania-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Metal+Mania",
+  "licence": "OFL-1.1"
+ },
+ "Mirza": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Mirza/Mirza-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Mirza/Mirza-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Mirza/Mirza-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Mirza/Mirza-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Mirza",
+  "licence": "OFL-1.1"
+ },
+ "Mona Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Mona Sans/MonaSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Mona Sans/MonaSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Mona Sans/MonaSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Mona Sans/MonaSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Mona+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Monda": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Monda/Monda-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Monda/Monda-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Monda",
+  "licence": "OFL-1.1"
+ },
+ "Monoton": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Monoton/Monoton-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Monoton",
+  "licence": "OFL-1.1"
+ },
+ "Montaga": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Montaga/Montaga-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Montaga",
+  "licence": "OFL-1.1"
+ },
+ "Montserrat": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Montserrat/Montserrat-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Montserrat/Montserrat-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Montserrat/Montserrat-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Montserrat/Montserrat-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Montserrat",
+  "licence": "OFL-1.1"
+ },
+ "Montserrat Alternates": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Montserrat Alternates/MontserratAlternates-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Montserrat Alternates/MontserratAlternates-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Montserrat Alternates/MontserratAlternates-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Montserrat Alternates/MontserratAlternates-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Montserrat+Alternates",
+  "licence": "OFL-1.1"
+ },
+ "Mrs Saint Delafield": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Mrs Saint Delafield/MrsSaintDelafield-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Mrs+Saint+Delafield",
+  "licence": "OFL-1.1"
+ },
+ "Ms Madi": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Ms Madi/MsMadi-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ms+Madi",
+  "licence": "OFL-1.1"
+ },
+ "Mulish": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Mulish/Mulish-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Mulish/Mulish-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Mulish/Mulish-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Mulish/Mulish-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Mulish",
+  "licence": "OFL-1.1"
+ },
+ "Newsreader": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Newsreader/Newsreader-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Newsreader/Newsreader-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Newsreader/Newsreader-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Newsreader/Newsreader-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Newsreader",
+  "licence": "OFL-1.1"
+ },
+ "Noticia Text": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Noticia Text/NoticiaText-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Noticia Text/NoticiaText-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Noticia Text/NoticiaText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Noticia Text/NoticiaText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Noticia+Text",
+  "licence": "OFL-1.1"
+ },
+ "Noto Kufi Arabic": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Noto Kufi Arabic/Noto Kufi Arabic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Noto Kufi Arabic/Noto Kufi Arabic-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Noto+Kufi+Arabic",
+  "licence": "OFL-1.1"
+ },
+ "Noto Naskh Arabic": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Noto Naskh Arabic/Noto Naskh Arabic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Noto Naskh Arabic/Noto Naskh Arabic-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Noto+Naskh+Arabic",
+  "licence": "OFL-1.1"
+ },
+ "Nova Oval": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Nova Oval/NovaOval-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Nova+Oval",
+  "licence": "OFL-1.1"
+ },
+ "Nunito": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Nunito/Nunito-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Nunito/Nunito-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Nunito/Nunito-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Nunito/Nunito-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Nunito",
+  "licence": "OFL-1.1"
+ },
+ "Nunito Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Nunito Sans/NunitoSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Nunito Sans/NunitoSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Nunito Sans/NunitoSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Nunito Sans/NunitoSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Nunito+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Oi": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Oi/Oi-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Oi",
+  "licence": "OFL-1.1"
+ },
+ "Open Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Open Sans/OpenSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Open Sans/OpenSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Open Sans/OpenSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Open Sans/OpenSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Open+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Oranienbaum": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Oranienbaum/Oranienbaum-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Oranienbaum",
+  "licence": "OFL-1.1"
+ },
+ "Oregano": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Oregano/Oregano-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Oregano/Oregano-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Oregano",
+  "licence": "OFL-1.1"
+ },
+ "Oswald": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Oswald/Oswald-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Oswald/Oswald-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Oswald",
+  "licence": "OFL-1.1"
+ },
+ "Outfit": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Outfit/Outfit-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Outfit/Outfit-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Outfit",
+  "licence": "OFL-1.1"
+ },
+ "Overpass": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Overpass/Overpass-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Overpass/Overpass-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Overpass/Overpass-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Overpass/Overpass-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Overpass",
+  "licence": "OFL-1.1"
+ },
+ "Overpass Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Overpass Mono/OverpassMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Overpass Mono/OverpassMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Overpass+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Ovo": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Ovo/Ovo-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ovo",
+  "licence": "OFL-1.1"
+ },
+ "Oxygen": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Oxygen/Oxygen-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Oxygen/Oxygen-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Oxygen",
+  "licence": "OFL-1.1"
+ },
+ "PT Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "PT Mono/PTMono-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/PT+Mono",
+  "licence": "OFL-1.1"
+ },
+ "PT Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "PT Sans/PTSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "PT Sans/PTSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "PT Sans/PTSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "PT Sans/PTSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/PT+Sans",
+  "licence": "OFL-1.1"
+ },
+ "PT Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "PT Serif/PTSerif-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "PT Serif/PTSerif-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "PT Serif/PTSerif-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "PT Serif/PTSerif-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/PT+Serif",
+  "licence": "OFL-1.1"
+ },
+ "Pangolin": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Pangolin/Pangolin-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Pangolin",
+  "licence": "OFL-1.1"
+ },
+ "Paprika": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Paprika/Paprika-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Paprika",
+  "licence": "OFL-1.1"
+ },
+ "Parastoo": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Parastoo/Parastoo-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Parastoo/Parastoo-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Parastoo/Parastoo-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Parastoo/Parastoo-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Parastoo",
+  "licence": "OFL-1.1"
+ },
+ "Parisienne": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Parisienne/Parisienne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Parisienne",
+  "licence": "OFL-1.1"
+ },
+ "Pathway Gothic One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Pathway Gothic One/PathwayGothicOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Pathway+Gothic+One",
+  "licence": "OFL-1.1"
+ },
+ "Patrick Hand": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Patrick Hand/PatrickHand-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Patrick+Hand",
+  "licence": "OFL-1.1"
+ },
+ "Paytone One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Paytone One/PaytoneOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Paytone+One",
+  "licence": "OFL-1.1"
+ },
+ "Petit Formal Script": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Petit Formal Script/PetitFormalScript-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Petit+Formal+Script",
+  "licence": "OFL-1.1"
+ },
+ "Philosopher": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Philosopher/Philosopher-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Philosopher/Philosopher-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Philosopher/Philosopher-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Philosopher/Philosopher-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Philosopher",
+  "licence": "OFL-1.1"
+ },
+ "Pixelify Sans": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Pixelify Sans/PixelifySans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Pixelify Sans/PixelifySans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Pixelify+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Playball": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Playball/Playball-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Playball",
+  "licence": "OFL-1.1"
+ },
+ "Playfair": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Playfair/Playfair-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Playfair/Playfair-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Playfair/Playfair-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Playfair/Playfair-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Playfair",
+  "licence": "OFL-1.1"
+ },
+ "Playfair Display": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Playfair Display/PlayfairDisplay-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Playfair Display/PlayfairDisplay-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Playfair Display/PlayfairDisplay-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Playfair Display/PlayfairDisplay-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Playfair+Display",
+  "licence": "OFL-1.1"
+ },
+ "Playfair Display SC": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Playfair Display SC/PlayfairDisplaySC-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Playfair Display SC/PlayfairDisplaySC-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Playfair Display SC/PlayfairDisplaySC-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Playfair Display SC/PlayfairDisplaySC-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Playfair+Display+SC",
+  "licence": "OFL-1.1"
+ },
+ "Playpen Sans Arabic": {
+  "script": "a",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Playpen Sans Arabic/PlaypenSansArabic-800.ttf",
+    "style": "800"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Playpen+Sans+Arabic",
+  "licence": "OFL-1.1"
+ },
+ "Plus Jakarta Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Plus Jakarta Sans/PlusJakartaSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Plus Jakarta Sans/PlusJakartaSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Plus Jakarta Sans/PlusJakartaSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Plus Jakarta Sans/PlusJakartaSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Podkova": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Podkova/Podkova-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Podkova/Podkova-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Podkova",
+  "licence": "OFL-1.1"
+ },
+ "Poiret One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Poiret One/PoiretOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Poiret+One",
+  "licence": "OFL-1.1"
+ },
+ "Poller One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Poller One/PollerOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Poller+One",
+  "licence": "OFL-1.1"
+ },
+ "Poppins": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Poppins/Poppins-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Poppins/Poppins-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Poppins",
+  "licence": "OFL-1.1"
+ },
+ "Press Start 2P": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Press Start 2P/PressStart2P-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Press+Start+2P",
+  "licence": "OFL-1.1"
+ },
+ "Prociono": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Prociono/Prociono-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Prociono",
+  "licence": "OFL-1.1"
+ },
+ "Protest Guerrilla": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Protest Guerrilla/ProtestGuerrilla-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Protest+Guerrilla",
+  "licence": "OFL-1.1"
+ },
+ "Public Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Public Sans/PublicSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Public Sans/PublicSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Public Sans/PublicSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Public Sans/PublicSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Public+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Qahiri": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Qahiri/Qahiri-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Qahiri",
+  "licence": "OFL-1.1"
+ },
+ "Quattrocento Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Quattrocento Sans/QuattrocentoSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Quattrocento Sans/QuattrocentoSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Quattrocento Sans/QuattrocentoSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Quattrocento Sans/QuattrocentoSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Quattrocento+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Questrial": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Questrial/Questrial-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Questrial",
+  "licence": "OFL-1.1"
+ },
+ "Quicksand": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Quicksand/Quicksand-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Quicksand/Quicksand-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Quicksand",
+  "licence": "OFL-1.1"
+ },
+ "Racing Sans One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Racing Sans One/RacingSansOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Racing+Sans+One",
+  "licence": "OFL-1.1"
+ },
+ "Radio Canada Big": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Radio Canada Big/RadioCanadaBig-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Radio Canada Big/RadioCanadaBig-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Radio Canada Big/RadioCanadaBig-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Radio Canada Big/RadioCanadaBig-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Radio+Canada+Big",
+  "licence": "OFL-1.1"
+ },
+ "Radley": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Radley/Radley-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Radley/Radley-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Radley",
+  "licence": "OFL-1.1"
+ },
+ "Rakkas": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Rakkas/Rakkas-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rakkas",
+  "licence": "OFL-1.1"
+ },
+ "Raleway": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Raleway/Raleway-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Raleway/Raleway-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Raleway/Raleway-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Raleway/Raleway-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Raleway",
+  "licence": "OFL-1.1"
+ },
+ "Rammetto One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Rammetto One/RammettoOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rammetto+One",
+  "licence": "OFL-1.1"
+ },
+ "Readex Pro": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Readex Pro/ReadexPro-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Readex Pro/ReadexPro-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Readex Pro/ReadexPro-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Readex Pro/ReadexPro-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Readex Pro/ReadexPro-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Readex Pro/ReadexPro-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Readex+Pro",
+  "licence": "OFL-1.1"
+ },
+ "Red Hat Text": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Red Hat Text/RedHatText-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Red Hat Text/RedHatText-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Red Hat Text/RedHatText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Red Hat Text/RedHatText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Red+Hat+Text",
+  "licence": "OFL-1.1"
+ },
+ "Reem Kufi": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Reem Kufi/ReemKufi-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Reem Kufi/ReemKufi-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Reem Kufi/ReemKufi-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Reem Kufi/ReemKufi-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Reem+Kufi",
+  "licence": "OFL-1.1"
+ },
+ "Reem Kufi Fun": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Reem Kufi Fun/ReemKufiFun-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Reem Kufi Fun/ReemKufiFun-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Reem Kufi Fun/ReemKufiFun-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Reem Kufi Fun/ReemKufiFun-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Reem+Kufi+Fun",
+  "licence": "OFL-1.1"
+ },
+ "Reem Kufi Ink": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Reem Kufi Ink/ReemKufiInk-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Reem+Kufi+Ink",
+  "licence": "OFL-1.1"
+ },
+ "Rethink Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Rethink Sans/RethinkSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Rethink Sans/RethinkSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Rethink Sans/RethinkSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Rethink Sans/RethinkSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rethink+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Ribeye": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Ribeye/Ribeye-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ribeye",
+  "licence": "OFL-1.1"
+ },
+ "Righteous": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Righteous/Righteous-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Righteous",
+  "licence": "OFL-1.1"
+ },
+ "Roboto": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Roboto/Roboto-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Roboto/Roboto-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Roboto/Roboto-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Roboto/Roboto-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto",
+  "licence": "OFL-1.1"
+ },
+ "Roboto Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Roboto Condensed/RobotoCondensed-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Roboto Condensed/RobotoCondensed-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Roboto Condensed/RobotoCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Roboto Condensed/RobotoCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto+Condensed",
+  "licence": "Apache-2.0"
+ },
+ "Roboto Flex": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Roboto Flex/RobotoFlex-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto+Flex",
+  "licence": "OFL-1.1"
+ },
+ "Roboto Mono": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Roboto Mono/RobotoMono-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Roboto Mono/RobotoMono-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Roboto Mono/RobotoMono-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Roboto Mono/RobotoMono-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto+Mono",
+  "licence": "OFL-1.1"
+ },
+ "Roboto Serif": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Roboto Serif/RobotoSerif-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Roboto Serif/RobotoSerif-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Roboto Serif/RobotoSerif-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Roboto Serif/RobotoSerif-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto+Serif",
+  "licence": "OFL-1.1"
+ },
+ "Roboto Slab": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Roboto Slab/RobotoSlab-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Roboto Slab/RobotoSlab-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Roboto+Slab",
+  "licence": "Apache-2.0"
+ },
+ "Rock Salt": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Rock Salt/RockSalt-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rock+Salt",
+  "licence": "Apache-2.0"
+ },
+ "Rubik": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Rubik/Rubik-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Rubik/Rubik-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Rubik/Rubik-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Rubik/Rubik-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Rubik/Rubik-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Rubik/Rubik-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Rubik/Rubik-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rubik",
+  "licence": "OFL-1.1"
+ },
+ "Rubik Lines": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Rubik Lines/RubikLines-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rubik+Lines",
+  "licence": "OFL-1.1"
+ },
+ "Ruda": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Ruda/Ruda-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Ruda/Ruda-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ruda",
+  "licence": "OFL-1.1"
+ },
+ "Russo One": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Russo One/RussoOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Russo+One",
+  "licence": "OFL-1.1"
+ },
+ "Ruwudu": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Ruwudu/Ruwudu-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Ruwudu/Ruwudu-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Ruwudu/Ruwudu-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Ruwudu/Ruwudu-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ruwudu",
+  "licence": "OFL-1.1"
+ },
+ "Rye": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Rye/Rye-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Rye",
+  "licence": "OFL-1.1"
+ },
+ "Sacramento": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Sacramento/Sacramento-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sacramento",
+  "licence": "OFL-1.1"
+ },
+ "Saira": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Saira/Saira-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Saira/Saira-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Saira/Saira-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Saira/Saira-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Saira",
+  "licence": "OFL-1.1"
+ },
+ "Saira Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Saira Condensed/Saira Condensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Saira+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Saira Semi Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Saira Semi Condensed/SairaSemiCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Saira Semi Condensed/SairaSemiCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Saira+Semi+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Sancreek": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Sancreek/Sancreek-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sancreek",
+  "licence": "OFL-1.1"
+ },
+ "Scheherazade New": {
+  "script": "a",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Scheherazade New/ScheherazadeNew-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Scheherazade New/ScheherazadeNew-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Scheherazade New/ScheherazadeNew-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Scheherazade New/ScheherazadeNew-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Scheherazade+New",
+  "licence": "OFL-1.1"
+ },
+ "Schibsted Grotesk": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Schibsted Grotesk/SchibstedGrotesk-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Schibsted Grotesk/SchibstedGrotesk-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Schibsted Grotesk/SchibstedGrotesk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Schibsted Grotesk/SchibstedGrotesk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Schibsted+Grotesk",
+  "licence": "OFL-1.1"
+ },
+ "Schoolbell": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Schoolbell/Schoolbell-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Schoolbell",
+  "licence": "Apache-2.0"
+ },
+ "Science Gothic": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Science Gothic/ScienceGothic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Science Gothic/ScienceGothic-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Science+Gothic",
+  "licence": "OFL-1.1"
+ },
+ "Scoutie Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Scoutie Sans/ScoutieSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Scoutie Sans/ScoutieSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Scoutie Sans/ScoutieSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Scoutie Sans/ScoutieSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Scoutie+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Sedgwick Ave Display": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Sedgwick Ave Display/SedgwickAveDisplay-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sedgwick+Ave+Display",
+  "licence": "OFL-1.1"
+ },
+ "Sen": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Sen/Sen-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Sen/Sen-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sen",
+  "licence": "OFL-1.1"
+ },
+ "Shadows Into Light Two": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Shadows Into Light Two/ShadowsIntoLightTwo-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Shadows+Into+Light+Two",
+  "licence": "OFL-1.1"
+ },
+ "Shantell Sans": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Shantell Sans/ShantellSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Shantell Sans/ShantellSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Shantell Sans/ShantellSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Shantell Sans/ShantellSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Shantell+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Share Tech": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Share Tech/ShareTech-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Share+Tech",
+  "licence": "OFL-1.1"
+ },
+ "Signika": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Signika/Signika-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Signika/Signika-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Signika",
+  "licence": "OFL-1.1"
+ },
+ "Smooch Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Smooch Sans/SmoochSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Smooch Sans/SmoochSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Smooch+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Sofia": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Sofia/Sofia-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sofia",
+  "licence": "OFL-1.1"
+ },
+ "Sofia Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Sofia Sans/SofiaSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Sofia Sans/SofiaSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Sofia Sans/SofiaSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Sofia Sans/SofiaSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sofia+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Sofia Sans Condensed": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Sofia Sans Condensed/SofiaSansCondensed-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Sofia Sans Condensed/SofiaSansCondensed-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Sofia Sans Condensed/SofiaSansCondensed-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Sofia Sans Condensed/SofiaSansCondensed-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sofia+Sans+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Sora": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Sora/Sora-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Sora/Sora-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Sora",
+  "licence": "OFL-1.1"
+ },
+ "Source Code Pro": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "Source Code Pro/SourceCodePro-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Source Code Pro/SourceCodePro-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Source Code Pro/SourceCodePro-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Source Code Pro/SourceCodePro-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Source+Code+Pro",
+  "licence": "OFL-1.1"
+ },
+ "Source Sans 3": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Source Sans 3/SourceSans3-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Source Sans 3/SourceSans3-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Source Sans 3/SourceSans3-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Source Sans 3/SourceSans3-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Source+Sans+3",
+  "licence": "OFL-1.1"
+ },
+ "Source Serif 4": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Source Serif 4/SourceSerif4-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Source Serif 4/SourceSerif4-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Source Serif 4/SourceSerif4-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Source Serif 4/SourceSerif4-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Source+Serif+4",
+  "licence": "OFL-1.1"
+ },
+ "Space Grotesk": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Space Grotesk/SpaceGrotesk-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Space Grotesk/SpaceGrotesk-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Space+Grotesk",
+  "licence": "OFL-1.1"
+ },
+ "Special Gothic": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Special Gothic/SpecialGothic-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Special Gothic/SpecialGothic-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Special+Gothic",
+  "licence": "OFL-1.1"
+ },
+ "Spectral SC": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Spectral SC/SpectralSC-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Spectral SC/SpectralSC-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Spectral SC/SpectralSC-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Spectral SC/SpectralSC-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Spectral+SC",
+  "licence": "OFL-1.1"
+ },
+ "Spline Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Spline Sans/SplineSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Spline Sans/SplineSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Spline+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Staatliches": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Staatliches/Staatliches-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Staatliches",
+  "licence": "OFL-1.1"
+ },
+ "Stardos Stencil": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Stardos Stencil/StardosStencil-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Stardos Stencil/StardosStencil-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Stardos+Stencil",
+  "licence": "OFL-1.1"
+ },
+ "Stint Ultra Condensed": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Stint Ultra Condensed/StintUltraCondensed-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Stint+Ultra+Condensed",
+  "licence": "OFL-1.1"
+ },
+ "Style Script": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Style Script/StyleScript-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Style+Script",
+  "licence": "OFL-1.1"
+ },
+ "Syncopate": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Syncopate/Syncopate-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Syncopate/Syncopate-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Syncopate",
+  "licence": "Apache-2.0"
+ },
+ "Tajawal": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Tajawal/Tajawal-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Tajawal/Tajawal-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Tajawal/Tajawal-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tajawal/Tajawal-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Tajawal/Tajawal-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Tajawal/Tajawal-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Tajawal/Tajawal-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tajawal",
+  "licence": "OFL-1.1"
+ },
+ "Tangerine": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Tangerine/Tangerine-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tangerine/Tangerine-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tangerine",
+  "licence": "OFL-1.1"
+ },
+ "Teko": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Teko/Teko-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Teko/Teko-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Teko",
+  "licence": "OFL-1.1"
+ },
+ "Tektur": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Tektur/Tektur-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tektur/Tektur-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tektur",
+  "licence": "OFL-1.1"
+ },
+ "Tenor Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Tenor Sans/TenorSans-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tenor+Sans",
+  "licence": "OFL-1.1"
+ },
+ "The Nautigal": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "The Nautigal/TheNautigal-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "The Nautigal/TheNautigal-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/The+Nautigal",
+  "licence": "OFL-1.1"
+ },
+ "Tilt Warp": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Tilt Warp/TiltWarp-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tilt+Warp",
+  "licence": "OFL-1.1"
+ },
+ "Tinos": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Tinos/Tinos-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tinos/Tinos-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tinos",
+  "licence": "OFL-1.1"
+ },
+ "Tiny5": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Tiny5/Tiny5-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Tiny5/Tiny5-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Tiny5/Tiny5-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tiny5/Tiny5-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tiny5",
+  "licence": "OFL-1.1"
+ },
+ "Titan One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Titan One/TitanOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Titan+One",
+  "licence": "OFL-1.1"
+ },
+ "Titillium Web": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Titillium Web/TitilliumWeb-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Titillium Web/TitilliumWeb-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Titillium Web/TitilliumWeb-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Titillium Web/TitilliumWeb-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Titillium+Web",
+  "licence": "OFL-1.1"
+ },
+ "Tomorrow": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Tomorrow/Tomorrow-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Tomorrow/Tomorrow-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Tomorrow/Tomorrow-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Tomorrow/Tomorrow-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Tomorrow",
+  "licence": "OFL-1.1"
+ },
+ "Trocchi": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Trocchi/Trocchi-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Trocchi",
+  "licence": "OFL-1.1"
+ },
+ "Ubuntu": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Ubuntu/Ubuntu-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Ubuntu/Ubuntu-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Ubuntu/Ubuntu-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Ubuntu/Ubuntu-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Ubuntu",
+  "licence": "UFL-1.0"
+ },
+ "Unica One": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Unica One/UnicaOne-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Unica+One",
+  "licence": "OFL-1.1"
+ },
+ "Urbanist": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Urbanist/Urbanist-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Urbanist/Urbanist-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Urbanist/Urbanist-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Urbanist/Urbanist-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Urbanist",
+  "licence": "OFL-1.1"
+ },
+ "VT323": {
+  "script": "l",
+  "category": "Monospace",
+  "faces": [
+   {
+    "file": "VT323/VT323-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/VT323",
+  "licence": "OFL-1.1"
+ },
+ "Valley Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Valley Sans/ValleySans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Valley Sans/ValleySans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Valley Sans/ValleySans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Valley Sans/ValleySans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Valley+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Varela": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Varela/Varela-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Varela",
+  "licence": "OFL-1.1"
+ },
+ "Vazirmatn": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Vazirmatn/Vazirmatn-100.ttf",
+    "style": "100"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-500.ttf",
+    "style": "500"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-600.ttf",
+    "style": "600"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Vazirmatn/Vazirmatn-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Vazirmatn",
+  "licence": "OFL-1.1"
+ },
+ "Vibes": {
+  "script": "a",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Vibes/Vibes-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Vibes",
+  "licence": "OFL-1.1"
+ },
+ "Vina Sans": {
+  "script": "l",
+  "category": "Display",
+  "faces": [
+   {
+    "file": "Vina Sans/VinaSans-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Vina+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Vollkorn": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Vollkorn/Vollkorn-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Vollkorn/Vollkorn-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Vollkorn/Vollkorn-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Vollkorn/Vollkorn-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Vollkorn",
+  "licence": "OFL-1.1"
+ },
+ "Wellfleet": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Wellfleet/Wellfleet-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Wellfleet",
+  "licence": "OFL-1.1"
+ },
+ "Whisper": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Whisper/Whisper-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Whisper",
+  "licence": "OFL-1.1"
+ },
+ "Wix Madefor Text": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Wix Madefor Text/WixMadeforText-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Wix Madefor Text/WixMadeforText-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Wix Madefor Text/WixMadeforText-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Wix Madefor Text/WixMadeforText-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Wix+Madefor+Text",
+  "licence": "OFL-1.1"
+ },
+ "Work Sans": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Work Sans/WorkSans-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Work Sans/WorkSans-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Work Sans/WorkSans-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Work Sans/WorkSans-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Work+Sans",
+  "licence": "OFL-1.1"
+ },
+ "Xmind": {
+  "script": "l",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Xmind/Xmind-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Xmind/Xmind-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Xmind/Xmind-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Xmind/Xmind-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Xmind",
+  "licence": "OFL-1.1"
+ },
+ "Yellowtail": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Yellowtail/Yellowtail-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Yellowtail",
+  "licence": "Apache-2.0"
+ },
+ "Yrsa": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Yrsa/Yrsa-400i.ttf",
+    "style": "400i"
+   },
+   {
+    "file": "Yrsa/Yrsa-700i.ttf",
+    "style": "700i"
+   },
+   {
+    "file": "Yrsa/Yrsa-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Yrsa/Yrsa-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Yrsa",
+  "licence": "OFL-1.1"
+ },
+ "Zain": {
+  "script": "a",
+  "category": "Sans Serif",
+  "faces": [
+   {
+    "file": "Zain/Zain-200.ttf",
+    "style": "200"
+   },
+   {
+    "file": "Zain/Zain-300.ttf",
+    "style": "300"
+   },
+   {
+    "file": "Zain/Zain-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Zain/Zain-700.ttf",
+    "style": "700"
+   },
+   {
+    "file": "Zain/Zain-800.ttf",
+    "style": "800"
+   },
+   {
+    "file": "Zain/Zain-900.ttf",
+    "style": "900"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Zain",
+  "licence": "OFL-1.1"
+ },
+ "Zeyada": {
+  "script": "l",
+  "category": "Handwriting",
+  "faces": [
+   {
+    "file": "Zeyada/Zeyada-400.ttf",
+    "style": "400"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Zeyada",
+  "licence": "OFL-1.1"
+ },
+ "Zilla Slab": {
+  "script": "l",
+  "category": "Serif",
+  "faces": [
+   {
+    "file": "Zilla Slab/Zilla Slab-400.ttf",
+    "style": "400"
+   },
+   {
+    "file": "Zilla Slab/Zilla Slab-700.ttf",
+    "style": "700"
+   }
+  ],
+  "source": "https://fonts.google.com/specimen/Zilla+Slab",
+  "licence": "OFL-1.1"
+ }
+}
