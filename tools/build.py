@@ -118,8 +118,17 @@ def signed(app):
             with open(f, "rb") as opened:
                 if opened.read(4) in (b"\xcf\xfa\xed\xfe", b"\xca\xfe\xba\xbe"):
                     code.append(f)
+    subprocess.run(["xattr", "-cr", app], check=True)
+    subprocess.run(["chmod", "-R", "u+w", app], check=True)
+    sign, unsigned = ["codesign", "--force", "--sign", "-", "--timestamp=none"], []
     for i in range(0, len(code), 60):
-        subprocess.run(["codesign", "--force", "--sign", "-", "--timestamp=none", *code[i:i + 60]], check=True, stderr=subprocess.DEVNULL)
+        if subprocess.run([*sign, *code[i:i + 60]], capture_output=True).returncode:
+            for f in code[i:i + 60]:        # one by one, to name what it refuses
+                one = subprocess.run([*sign, f], capture_output=True, text=True)
+                if one.returncode:
+                    unsigned.append(f"{f.relative_to(app)}: {one.stderr.strip()}")
+    if unsigned:
+        raise SystemExit("not signed:\n" + "\n".join(unsigned))
     for f in (app / "Contents/MacOS/documental-cli", app):
         subprocess.run(["codesign", "--force", "--sign", "-", "--timestamp=none", f], check=True)
     subprocess.run(["codesign", "--verify", "--strict", app], check=True)
