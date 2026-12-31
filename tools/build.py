@@ -125,6 +125,12 @@ def signed(app):
         if subprocess.run([*sign, *code[i:i + 60]], capture_output=True).returncode:
             for f in code[i:i + 60]:        # one by one, to name what it refuses
                 one = subprocess.run([*sign, f], capture_output=True, text=True)
+                if one.returncode and subprocess.run(["codesign", "--verify", "--strict", f], capture_output=True).returncode == 0:
+                    print("kept its maker's signature:", f.name)      # OpenVINO's own libraries: valid, and codesign will not replace it
+                    continue
+                if one.returncode:      # a signature that no longer holds: off, then a new one
+                    subprocess.run(["codesign", "--remove-signature", f], capture_output=True)
+                    one = subprocess.run([*sign, f], capture_output=True, text=True)
                 if one.returncode:
                     unsigned.append(f"{f.relative_to(app)}: {one.stderr.strip()}")
     if unsigned:
