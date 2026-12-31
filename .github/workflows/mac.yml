@@ -20,16 +20,18 @@ jobs:
 
       - name: Rust
         run: |
-          command -v cargo || curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
-          . "$HOME/.cargo/env" 2>/dev/null || true
-          (cd app && rustc --version)
+          command -v rustup || curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          export PATH="$PATH:$HOME/.cargo/bin"
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustc --version
 
       - name: Bring the parts it carries
         run: python3 tools/fetch_parts.py
 
       - name: Build the app and its disk image
         run: |
-          . "$HOME/.cargo/env" 2>/dev/null || true
+          export PATH="$PATH:$HOME/.cargo/bin"
           python3 tools/build.py --package
 
       - name: Check the version inside the app
