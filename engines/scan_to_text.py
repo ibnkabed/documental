@@ -197,10 +197,44 @@ def vote(words, second, third, tess=()):
     return words
 
 
+def on_ink(img, words):
+    """The words with boxes that hold their own ink. Apple's reader gives a word a share of its line, not its place:
+    on a page a little askew the box begins in the word before. Each line's ink is cut at its widest gaps, one fewer
+    than its words, and every word takes the piece it covers; a line that does not part so keeps its boxes."""
+    ink = ink_mask(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) if img.ndim == 3 else img) > 0
+    lines = []
+    for w in sorted(words, key=lambda w: w["y"]):
+        mate = next((n for n in lines if abs(n[0]["y"] + n[0]["h"] / 2 - w["y"] - w["h"] / 2) < 0.3 * min(n[0]["h"], w["h"])), None)
+        mate.append(w) if mate else lines.append([w])
+    for line in lines:
+        line.sort(key=lambda w: w["x"])
+        tall = statistics.median(w["h"] for w in line)
+        y0, y1 = int(max(0, min(w["y"] for w in line) - 0.15 * tall)), int(max(w["y"] + w["h"] for w in line) + 0.15 * tall)
+        x0, x1 = int(max(0, line[0]["x"] - 0.5 * tall)), int(line[-1]["x"] + line[-1]["w"] + 0.5 * tall)
+        band = ink[y0:y1, x0:x1]
+        full = np.nonzero(band.any(0))[0]
+        if not len(full):
+            continue
+        steps = np.diff(full)
+        cuts = sorted(np.argsort(steps, kind="stable")[::-1][:len(line) - 1])
+        if len(cuts) < len(line) - 1 or any(steps[c] < 0.12 * tall for c in cuts):
+            continue
+        edges = [0, *(c + 1 for c in cuts), len(full)]
+        pieces = [(full[a], full[b - 1] + 1) for a, b in zip(edges, edges[1:])]
+        if any(min(x0 + b, w["x"] + w["w"]) - max(x0 + a, w["x"]) < 0.5 * min(b - a, w["w"]) for (a, b), w in zip(pieces, line)):
+            continue
+        for (a, b), w in zip(pieces, line):
+            rows = np.nonzero(band[:, a:b].any(1))[0]
+            w.update(x=float(x0 + a), w=float(b - a), y=float(y0 + rows[0]), h=float(rows[-1] + 1 - rows[0]))
+    return words
+
+
 def reading(img, path, scale=1.0):
     """Both languages read from `img` (saved to `path`), boxes scaled by `scale`."""
     cv2.imwrite(str(path), img)
     words = merge(ocr(path, "ar-SA"), ocr(path, "en-US"))
+    if places.MAC:
+        words = on_ink(img, words)
     for w in words:
         for key in ("x", "y", "w", "h"):
             w[key] *= scale

@@ -569,7 +569,8 @@ class Sheet(Package):
 
 class Line:
     def __init__(self, page, d):
-        self.page, self.rect, self.text = page, d["rect"], shown(d["text"]).strip()
+        self.page, self.rect, self.raw, self.font = page, d["rect"], shown(d["text"]), d.get("font")
+        self.text = self.raw.strip()
         self.words = self.text.split()
         self.bare = bare(self.text)
 
@@ -601,7 +602,12 @@ def pages_of(data):
 
 def touching(lines):
     """A line of two directions is listed in pieces («1» and «. وصل»): pieces that touch are one line again.
-    Two words that touch are two words: an edited line may be listed with its spaces inside its pieces."""
+    Two words that touch are two words: an edited line may be listed with its spaces inside its pieces. But a letter
+    typed in another font, because the page's own has none, is a piece of its word: no space stands at either side."""
+    def one_word(a, b):
+        return (a.font != b.font and not a.raw[-1:].isspace() and not b.raw[:1].isspace()
+                and b.rect[0] - a.rect[2] < 0.04 * min(a.tall, b.tall)
+                and all(c.isalnum() and not re.match(r"[\u0590-\u08ff]", c) for c in (a.text[-1], b.text[0])))
     out = []
     for n in lines:
         last = out[-1] if out else None
@@ -611,7 +617,8 @@ def touching(lines):
             rtl = re.search(r"[\u0590-\u08ff]", last.text + n.text)
             a, b = (right, left) if rtl else (left, right)
             box = [min(last.rect[0], n.rect[0]), min(last.rect[1], n.rect[1]), max(last.rect[2], n.rect[2]), max(last.rect[3], n.rect[3])]
-            out[-1] = Line(n.page, {"rect": box, "text": a.text + ("" if b.text[0] in ".,:;!?)]}»%،؛؟" or a.text[-1] in "([{«" else " ") + b.text})
+            glued = not rtl and one_word(a, b)
+            out[-1] = Line(n.page, {"rect": box, "font": b.font, "text": a.raw + b.raw if glued else a.text + ("" if b.text[0] in ".,:;!?)]}»%،؛؟" or a.text[-1] in "([{«" else " ") + b.text})
         else:
             out.append(n)
     return out
@@ -811,10 +818,22 @@ def core(text):
     return (at[0], at[-1] + 1) if at else (0, len(text))
 
 
+POINTS = set("•▪◦‣■●○□▫❖➢✓")        # what stands before the points of a list
+
+
 def edits_in(change, drawn_text, at, after):
     """`at`: the place of every word of the document that `drawn_text` shows; `after`: what the user made of it."""
     new, skip = after.split(), sum(s[1] for s in at if s[0] is None)
     head, drawn_words = at, drawn_text.split()
+    # The mark of a list is the document's own, not a word of its text; a rewritten paragraph may show it elsewhere.
+    points = [w for w in drawn_words[:skip] if w in POINTS]
+    if skip and len(points) == skip and new[:skip] != points and all(w in new for w in points):
+        for w in points:
+            new.remove(w)
+        new = points + new
+    elif not skip:
+        said = {w for s in head if s[1] is not None for w, _, _ in s[0].words()}
+        new = [w for w in new if w not in POINTS or w in said]
     if skip:                                       # the list's own number, before the text
         if [bare(w) for w in new[:skip]] != [bare(w) for w in drawn_words[:skip]]:
             raise NotFollowed(say("a list number or its mark: {0}", change.said()))

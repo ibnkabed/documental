@@ -12,7 +12,8 @@ glyphs, and only the text behind them is named. Nothing here raises into a conve
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from fontTools.ttLib import TTFont
+from PIL import Image, ImageDraw
 
 import places
 
@@ -148,7 +149,8 @@ _faces, _refs = {}, {}
 def _face(file):
     if file not in _faces:
         try:
-            _faces[file] = ImageFont.truetype(str(places.font(file)), PX)
+            tt = TTFont(str(places.font(file)), lazy=True)
+            _faces[file] = tt, tt.getBestCmap()
         except Exception:
             _faces[file] = None
     return _faces[file]
@@ -166,27 +168,19 @@ def forms_of(text):
 
 
 def references(text):
-    """The letter drawn in the reference fonts, every form: [bool masks]."""
+    """The letter drawn in the reference fonts, every form: [(mask, top, bottom, dots)]. They are filled from their
+    outlines as the glyph is, so a glyph of one of these fonts is the very same drawing on every system."""
     if text not in _refs:
         got = []
         for file in REFS:
             face = _face(file)
             if face is None:
                 continue
+            tt, cmap = face
             for ch in forms_of(text):
-                try:
-                    img = Image.new("L", (4 * PX, 3 * PX), 0)
-                    base = 2 * PX
-                    ImageDraw.Draw(img).text((PX // 2, base), ch, font=face, fill=255, anchor="ls")
-                    a = np.array(img) > 127
-                    m = crop_ink(a)
-                    rows = np.nonzero(a.any(1))[0]
-                except Exception:
-                    m = None
-                # a font without the letter draws its "missing" box: a box has one mark and
-                # fills its frame's edges; skip what looks like one
-                if m is not None and m.shape[0] > 3 and not _is_box(m):
-                    got.append((m, (base - rows.min()) / PX, (base - rows.max() - 1) / PX, dots(m)))
+                drawn = glyph_mask(tt, tt.getGlyphID(cmap[ord(ch)])) if ord(ch) in cmap else None
+                if drawn is not None and drawn[0].shape[0] > 3 and not _is_box(drawn[0]):
+                    got.append((*drawn, dots(drawn[0])))
         _refs[text] = got
     return _refs[text]
 

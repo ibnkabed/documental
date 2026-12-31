@@ -169,6 +169,14 @@ def words(tmp):
     one_word(tmp / "en.xlsx", "Item", "Thing", tmp, 1)         # a shared text of two cells
     one_word(tmp / "ar.pptx", "الظهر", "المساء", tmp, 1)
     one_word(tmp / "en.pptx", "noon", "night", tmp)
+    # a new letter the page's own font does not hold, and a list's point in the text's font
+    for lang, old, new in (("en", "noon", "night"), ("ar", "الظهر", "المساء")):
+        q = Presentation(tmp / f"{lang}.pptx")
+        for page in q.slides:
+            for r in (r for s in page.shapes for p in s.text_frame.paragraphs for r in p.runs):
+                r.font.name = "Carlito"
+        q.save(tmp / f"{lang}-carlito.pptx")
+        one_word(tmp / f"{lang}-carlito.pptx", old, new, tmp)
 
 
 def rules(tmp):
