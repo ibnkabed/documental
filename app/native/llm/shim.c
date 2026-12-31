@@ -5,7 +5,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#ifdef _WIN32
 #define API __declspec(dllexport)
+#else
+#define API __attribute__((visibility("default")))
+#endif
 struct one { struct llama_model *m; struct llama_context *c; int nctx, nbatch; char device[256]; };
 static char last_error[512];
 static void keep(enum ggml_log_level level, const char *text, void *user) { (void)user; if (level == GGML_LOG_LEVEL_ERROR) { strncpy(last_error, text, 511); } }
