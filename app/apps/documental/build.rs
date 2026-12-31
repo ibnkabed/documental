@@ -14,6 +14,7 @@ fn main() {
         // Python's library lies in the bundle's Resources, or in the project's own folder while it is developed.
         let own = std::env::var("CARGO_MANIFEST_DIR").unwrap_or_default();
         println!("cargo:rustc-link-arg=-Wl,-rpath,@executable_path/../Resources/runtime/python/lib");
+        println!("cargo:rustc-link-search=native={own}/../../../runtime/python/lib");
         println!("cargo:rustc-link-arg=-Wl,-rpath,{own}/../../../runtime/python/lib");
     }
     println!("cargo:rerun-if-changed=build.rs");

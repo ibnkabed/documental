@@ -117,6 +117,10 @@ def python(tmp):
         for gone in ("lib/python3.12/test", "lib/python3.12/idlelib", "lib/python3.12/ensurepip", "lib/python3.12/tkinter", "lib/tcl8.6", "lib/tk8.6",
                      "lib/tcl9.0", "lib/tk9.0", "share", "include"):
             shutil.rmtree(to / gone, ignore_errors=True)
+        # the programs find it beside them (their rpath), wherever the app is put
+        library = to / "lib" / "libpython3.12.dylib"
+        subprocess.run(["install_name_tool", "-id", "@rpath/libpython3.12.dylib", library], check=True)
+        subprocess.run(["codesign", "--force", "--sign", "-", library], check=True)
 
 
 def compiler():
