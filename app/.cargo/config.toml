@@ -1,0 +1,6 @@
+[alias]
+xtask = "run -p xtask --"
+
+[env]
+CRAFT_FONTS_DIR = { value = "build-inputs/craft-fonts", relative = true }
+CRAFT_FONTS_REQUIRED = "1"

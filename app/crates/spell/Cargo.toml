@@ -1,0 +1,17 @@
+[package]
+name = "documental-spell"
+description = "Spell checking through the operating system: Windows' spell checker and the grammar checker the program carries, for English and Arabic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# Not the workspace lints: Windows' spell checker is a COM interface, called with `unsafe`.
+# This crate is the only one that does, and keeps it to the calls themselves.
+
+[dependencies]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+documental-mac = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", default-features = false, features = ["std", "Win32_Globalization", "Win32_System_Com"] }

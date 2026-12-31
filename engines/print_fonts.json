@@ -1,0 +1,567 @@
+{
+"Alexandria/Alexandria-400.ttf": {
+"family": "Alexandria",
+"bold": false,
+"scripts": "la"
+},
+"Alexandria/Alexandria-700.ttf": {
+"family": "Alexandria",
+"bold": true,
+"scripts": "la"
+},
+"Alfa Slab One/AlfaSlabOne-400.ttf": {
+"family": "Alfa Slab One",
+"bold": false,
+"scripts": "l"
+},
+"Almarai/Almarai-400.ttf": {
+"family": "Almarai",
+"bold": false,
+"scripts": "la"
+},
+"Almarai/Almarai-700.ttf": {
+"family": "Almarai",
+"bold": true,
+"scripts": "la"
+},
+"Amiri/Amiri-400.ttf": {
+"family": "Amiri",
+"bold": false,
+"scripts": "la"
+},
+"Amiri/Amiri-700.ttf": {
+"family": "Amiri",
+"bold": true,
+"scripts": "la"
+},
+"Anton/Anton-400.ttf": {
+"family": "Anton",
+"bold": false,
+"scripts": "l"
+},
+"Antonio/Antonio-400.ttf": {
+"family": "Antonio",
+"bold": false,
+"scripts": "l"
+},
+"Antonio/Antonio-700.ttf": {
+"family": "Antonio",
+"bold": true,
+"scripts": "l"
+},
+"Archivo Narrow/ArchivoNarrow-400.ttf": {
+"family": "Archivo Narrow",
+"bold": false,
+"scripts": "l"
+},
+"Archivo Narrow/ArchivoNarrow-700.ttf": {
+"family": "Archivo Narrow",
+"bold": true,
+"scripts": "l"
+},
+"Arimo/Arimo-400.ttf": {
+"family": "Arimo",
+"bold": false,
+"scripts": "l"
+},
+"Arimo/Arimo-700.ttf": {
+"family": "Arimo",
+"bold": true,
+"scripts": "l"
+},
+"Baloo Bhaijaan 2/BalooBhaijaan2-400.ttf": {
+"family": "Baloo Bhaijaan 2",
+"bold": false,
+"scripts": "la"
+},
+"Baloo Bhaijaan 2/BalooBhaijaan2-700.ttf": {
+"family": "Baloo Bhaijaan 2",
+"bold": true,
+"scripts": "la"
+},
+"Barlow Condensed/BarlowCondensed-400.ttf": {
+"family": "Barlow Condensed",
+"bold": false,
+"scripts": "l"
+},
+"Barlow Condensed/BarlowCondensed-700.ttf": {
+"family": "Barlow Condensed",
+"bold": true,
+"scripts": "l"
+},
+"Bebas Neue/BebasNeue-400.ttf": {
+"family": "Bebas Neue",
+"bold": false,
+"scripts": "l"
+},
+"Big Shoulders Display/Big Shoulders Display-400.ttf": {
+"family": "Big Shoulders Display",
+"bold": false,
+"scripts": "l"
+},
+"Big Shoulders Display/Big Shoulders Display-700.ttf": {
+"family": "Big Shoulders Display",
+"bold": true,
+"scripts": "l"
+},
+"Bree Serif/Bree Serif-400.ttf": {
+"family": "Bree Serif",
+"bold": false,
+"scripts": "l"
+},
+"Cairo/Cairo-400.ttf": {
+"family": "Cairo",
+"bold": false,
+"scripts": "la"
+},
+"Cairo/Cairo-700.ttf": {
+"family": "Cairo",
+"bold": true,
+"scripts": "la"
+},
+"Caladea/Caladea-400.ttf": {
+"family": "Caladea",
+"bold": false,
+"scripts": "l"
+},
+"Caladea/Caladea-700.ttf": {
+"family": "Caladea",
+"bold": true,
+"scripts": "l"
+},
+"Carlito/Carlito-400.ttf": {
+"family": "Carlito",
+"bold": false,
+"scripts": "l"
+},
+"Carlito/Carlito-700.ttf": {
+"family": "Carlito",
+"bold": true,
+"scripts": "l"
+},
+"Changa/Changa-400.ttf": {
+"family": "Changa",
+"bold": false,
+"scripts": "la"
+},
+"Changa/Changa-700.ttf": {
+"family": "Changa",
+"bold": true,
+"scripts": "la"
+},
+"Cousine/Cousine-400.ttf": {
+"family": "Cousine",
+"bold": false,
+"scripts": "l"
+},
+"Cousine/Cousine-700.ttf": {
+"family": "Cousine",
+"bold": true,
+"scripts": "l"
+},
+"Crimson Text/CrimsonText-400.ttf": {
+"family": "Crimson Text",
+"bold": false,
+"scripts": "l"
+},
+"Crimson Text/CrimsonText-700.ttf": {
+"family": "Crimson Text",
+"bold": true,
+"scripts": "l"
+},
+"EB Garamond/EBGaramond-400.ttf": {
+"family": "EB Garamond",
+"bold": false,
+"scripts": "l"
+},
+"EB Garamond/EBGaramond-700.ttf": {
+"family": "EB Garamond",
+"bold": true,
+"scripts": "l"
+},
+"El Messiri/ElMessiri-400.ttf": {
+"family": "El Messiri",
+"bold": false,
+"scripts": "la"
+},
+"El Messiri/ElMessiri-700.ttf": {
+"family": "El Messiri",
+"bold": true,
+"scripts": "la"
+},
+"Fjalla One/FjallaOne-400.ttf": {
+"family": "Fjalla One",
+"bold": false,
+"scripts": "l"
+},
+"Harmattan/Harmattan-400.ttf": {
+"family": "Harmattan",
+"bold": false,
+"scripts": "la"
+},
+"Harmattan/Harmattan-700.ttf": {
+"family": "Harmattan",
+"bold": true,
+"scripts": "la"
+},
+"IBM Plex Sans Arabic/IBMPlexSansArabic-400.ttf": {
+"family": "IBM Plex Sans Arabic",
+"bold": false,
+"scripts": "la"
+},
+"IBM Plex Sans Arabic/IBMPlexSansArabic-700.ttf": {
+"family": "IBM Plex Sans Arabic",
+"bold": true,
+"scripts": "la"
+},
+"Inter/Inter-400.ttf": {
+"family": "Inter",
+"bold": false,
+"scripts": "l"
+},
+"Inter/Inter-700.ttf": {
+"family": "Inter",
+"bold": true,
+"scripts": "l"
+},
+"Kufam/Kufam-400.ttf": {
+"family": "Kufam",
+"bold": false,
+"scripts": "la"
+},
+"Kufam/Kufam-700.ttf": {
+"family": "Kufam",
+"bold": true,
+"scripts": "la"
+},
+"Lalezar/Lalezar-400.ttf": {
+"family": "Lalezar",
+"bold": false,
+"scripts": "la"
+},
+"Lateef/Lateef-400.ttf": {
+"family": "Lateef",
+"bold": false,
+"scripts": "la"
+},
+"Lateef/Lateef-700.ttf": {
+"family": "Lateef",
+"bold": true,
+"scripts": "la"
+},
+"Lato/Lato-400.ttf": {
+"family": "Lato",
+"bold": false,
+"scripts": "l"
+},
+"Lato/Lato-700.ttf": {
+"family": "Lato",
+"bold": true,
+"scripts": "l"
+},
+"Libre Baskerville/LibreBaskerville-400.ttf": {
+"family": "Libre Baskerville",
+"bold": false,
+"scripts": "l"
+},
+"Libre Baskerville/LibreBaskerville-700.ttf": {
+"family": "Libre Baskerville",
+"bold": true,
+"scripts": "l"
+},
+"Libre Franklin/LibreFranklin-400.ttf": {
+"family": "Libre Franklin",
+"bold": false,
+"scripts": "l"
+},
+"Libre Franklin/LibreFranklin-700.ttf": {
+"family": "Libre Franklin",
+"bold": true,
+"scripts": "l"
+},
+"Lora/Lora-400.ttf": {
+"family": "Lora",
+"bold": false,
+"scripts": "l"
+},
+"Lora/Lora-700.ttf": {
+"family": "Lora",
+"bold": true,
+"scripts": "l"
+},
+"Mada/Mada-400.ttf": {
+"family": "Mada",
+"bold": false,
+"scripts": "la"
+},
+"Mada/Mada-700.ttf": {
+"family": "Mada",
+"bold": true,
+"scripts": "la"
+},
+"Markazi Text/MarkaziText-400.ttf": {
+"family": "Markazi Text",
+"bold": false,
+"scripts": "la"
+},
+"Markazi Text/MarkaziText-700.ttf": {
+"family": "Markazi Text",
+"bold": true,
+"scripts": "la"
+},
+"Montserrat/Montserrat-400.ttf": {
+"family": "Montserrat",
+"bold": false,
+"scripts": "l"
+},
+"Montserrat/Montserrat-700.ttf": {
+"family": "Montserrat",
+"bold": true,
+"scripts": "l"
+},
+"Noto Kufi Arabic/Noto Kufi Arabic-400.ttf": {
+"family": "Noto Kufi Arabic",
+"bold": false,
+"scripts": "la"
+},
+"Noto Kufi Arabic/Noto Kufi Arabic-700.ttf": {
+"family": "Noto Kufi Arabic",
+"bold": true,
+"scripts": "la"
+},
+"Noto Naskh Arabic/Noto Naskh Arabic-400.ttf": {
+"family": "Noto Naskh Arabic",
+"bold": false,
+"scripts": "la"
+},
+"Noto Naskh Arabic/Noto Naskh Arabic-700.ttf": {
+"family": "Noto Naskh Arabic",
+"bold": true,
+"scripts": "la"
+},
+"Oswald/Oswald-400.ttf": {
+"family": "Oswald",
+"bold": false,
+"scripts": "l"
+},
+"Oswald/Oswald-700.ttf": {
+"family": "Oswald",
+"bold": true,
+"scripts": "l"
+},
+"PT Sans/PTSans-400.ttf": {
+"family": "PT Sans",
+"bold": false,
+"scripts": "l"
+},
+"PT Sans/PTSans-700.ttf": {
+"family": "PT Sans",
+"bold": true,
+"scripts": "l"
+},
+"PT Serif/PTSerif-400.ttf": {
+"family": "PT Serif",
+"bold": false,
+"scripts": "l"
+},
+"PT Serif/PTSerif-700.ttf": {
+"family": "PT Serif",
+"bold": true,
+"scripts": "l"
+},
+"Pathway Gothic One/PathwayGothicOne-400.ttf": {
+"family": "Pathway Gothic One",
+"bold": false,
+"scripts": "l"
+},
+"Playfair Display/PlayfairDisplay-400.ttf": {
+"family": "Playfair Display",
+"bold": false,
+"scripts": "l"
+},
+"Playfair Display/PlayfairDisplay-700.ttf": {
+"family": "Playfair Display",
+"bold": true,
+"scripts": "l"
+},
+"Poppins/Poppins-400.ttf": {
+"family": "Poppins",
+"bold": false,
+"scripts": "l"
+},
+"Poppins/Poppins-700.ttf": {
+"family": "Poppins",
+"bold": true,
+"scripts": "l"
+},
+"Questrial/Questrial-400.ttf": {
+"family": "Questrial",
+"bold": false,
+"scripts": "l"
+},
+"Rakkas/Rakkas-400.ttf": {
+"family": "Rakkas",
+"bold": false,
+"scripts": "la"
+},
+"Raleway/Raleway-400.ttf": {
+"family": "Raleway",
+"bold": false,
+"scripts": "l"
+},
+"Raleway/Raleway-700.ttf": {
+"family": "Raleway",
+"bold": true,
+"scripts": "l"
+},
+"Readex Pro/ReadexPro-400.ttf": {
+"family": "Readex Pro",
+"bold": false,
+"scripts": "la"
+},
+"Readex Pro/ReadexPro-700.ttf": {
+"family": "Readex Pro",
+"bold": true,
+"scripts": "la"
+},
+"Reem Kufi/ReemKufi-400.ttf": {
+"family": "Reem Kufi",
+"bold": false,
+"scripts": "la"
+},
+"Reem Kufi/ReemKufi-700.ttf": {
+"family": "Reem Kufi",
+"bold": true,
+"scripts": "la"
+},
+"Roboto Condensed/RobotoCondensed-400.ttf": {
+"family": "Roboto Condensed",
+"bold": false,
+"scripts": "l"
+},
+"Roboto Condensed/RobotoCondensed-700.ttf": {
+"family": "Roboto Condensed",
+"bold": true,
+"scripts": "l"
+},
+"Roboto Mono/RobotoMono-400.ttf": {
+"family": "Roboto Mono",
+"bold": false,
+"scripts": "l"
+},
+"Roboto Mono/RobotoMono-700.ttf": {
+"family": "Roboto Mono",
+"bold": true,
+"scripts": "l"
+},
+"Roboto Slab/RobotoSlab-400.ttf": {
+"family": "Roboto Slab",
+"bold": false,
+"scripts": "l"
+},
+"Roboto Slab/RobotoSlab-700.ttf": {
+"family": "Roboto Slab",
+"bold": true,
+"scripts": "l"
+},
+"Rubik/Rubik-400.ttf": {
+"family": "Rubik",
+"bold": false,
+"scripts": "la"
+},
+"Rubik/Rubik-700.ttf": {
+"family": "Rubik",
+"bold": true,
+"scripts": "la"
+},
+"Saira Condensed/Saira Condensed-700.ttf": {
+"family": "Saira Condensed",
+"bold": true,
+"scripts": "l"
+},
+"Saira Condensed/SairaCondensed-400.ttf": {
+"family": "Saira Condensed",
+"bold": false,
+"scripts": "l"
+},
+"Scheherazade New/ScheherazadeNew-400.ttf": {
+"family": "Scheherazade New",
+"bold": false,
+"scripts": "la"
+},
+"Scheherazade New/ScheherazadeNew-700.ttf": {
+"family": "Scheherazade New",
+"bold": true,
+"scripts": "la"
+},
+"Source Sans 3/SourceSans3-400.ttf": {
+"family": "Source Sans 3",
+"bold": false,
+"scripts": "l"
+},
+"Source Sans 3/SourceSans3-700.ttf": {
+"family": "Source Sans 3",
+"bold": true,
+"scripts": "l"
+},
+"Tajawal/Tajawal-400.ttf": {
+"family": "Tajawal",
+"bold": false,
+"scripts": "la"
+},
+"Tajawal/Tajawal-700.ttf": {
+"family": "Tajawal",
+"bold": true,
+"scripts": "la"
+},
+"Teko/Teko-400.ttf": {
+"family": "Teko",
+"bold": false,
+"scripts": "l"
+},
+"Teko/Teko-700.ttf": {
+"family": "Teko",
+"bold": true,
+"scripts": "l"
+},
+"Tinos/Tinos-400.ttf": {
+"family": "Tinos",
+"bold": false,
+"scripts": "l"
+},
+"Tinos/Tinos-700.ttf": {
+"family": "Tinos",
+"bold": true,
+"scripts": "l"
+},
+"Vazirmatn/Vazirmatn-400.ttf": {
+"family": "Vazirmatn",
+"bold": false,
+"scripts": "la"
+},
+"Vazirmatn/Vazirmatn-700.ttf": {
+"family": "Vazirmatn",
+"bold": true,
+"scripts": "la"
+},
+"Work Sans/WorkSans-400.ttf": {
+"family": "Work Sans",
+"bold": false,
+"scripts": "l"
+},
+"Work Sans/WorkSans-700.ttf": {
+"family": "Work Sans",
+"bold": true,
+"scripts": "l"
+},
+"Zilla Slab/Zilla Slab-400.ttf": {
+"family": "Zilla Slab",
+"bold": false,
+"scripts": "l"
+},
+"Zilla Slab/Zilla Slab-700.ttf": {
+"family": "Zilla Slab",
+"bold": true,
+"scripts": "l"
+}
+}

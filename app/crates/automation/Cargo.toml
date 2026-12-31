@@ -1,0 +1,37 @@
+[package]
+name = "documental-automation"
+description = "Agent control for Documental: a headless tool set over the engine and an MCP server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+documental-engine = { workspace = true }
+documental-cos = { workspace = true }
+documental-render = { workspace = true }
+documental-organize = { workspace = true }
+documental-platform = { workspace = true }
+serde_json = { workspace = true }
+sha2 = "0.11"
+tempfile = "3.27"
+base64 = { version = "0.23", optional = true }
+
+
+[features]
+default = ["mcp"]
+# The MCP server module. Opt-in at run time either way; disable to leave it out of the build.
+mcp = ["dep:base64"]
+
+[dev-dependencies]
+documental-fonts = { workspace = true }
+png = "0.18"
+flate2.workspace = true
+documental-model = { workspace = true }
+documental-xfa = { workspace = true }
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+rustix = { version = "1", features = ["fs"] }

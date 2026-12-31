@@ -1,0 +1,8 @@
+{
+  "Desktop": {
+    "version": [
+      ["app/Cargo.toml", "\\[workspace\\.package\\]\\s+version = \"([^\"]+)\""]
+    ],
+    "paths": ["app", "engines", "grammar", "models", "packaging", "requirements.txt", "tools/build.py", "tools/fetch_parts.py"]
+  }
+}

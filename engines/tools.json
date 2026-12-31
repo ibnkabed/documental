@@ -1,0 +1,1292 @@
+{
+ "pdf": [
+  {
+   "group": "Organize",
+   "tools": [
+    {
+     "key": "merge",
+     "name": "Merge files",
+     "module": "pdf_tools",
+     "takes": "pdf+pictures",
+     "min": 2,
+     "hint": "Joins the files in the order shown into one file, each a bookmark in the contents. Takes pictures too."
+    },
+    {
+     "key": "split",
+     "name": "Split a file",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "A folder comes out beside the file with the parts in it.",
+     "options": [
+      {
+       "key": "@mode",
+       "label": "How to split",
+       "names": [
+        "Each page a file",
+        "Every number of pages",
+        "Groups I type"
+       ],
+       "values": [
+        "--each",
+        "--every={every}",
+        "--pages={groups}"
+       ]
+      },
+      {
+       "key": "_every",
+       "label": "Pages in each part",
+       "text": "2"
+      },
+      {
+       "key": "_groups",
+       "label": "Groups (such as 1-3,4-6,7-)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "organize",
+     "name": "Reorder or delete pages",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Type the whole new order, or the numbers of the pages to delete.",
+     "options": [
+      {
+       "key": "@how",
+       "label": "Action",
+       "names": [
+        "New order",
+        "Delete pages"
+       ],
+       "values": [
+        "--order={list}",
+        "--delete={list}"
+       ]
+      },
+      {
+       "key": "_list",
+       "label": "Page numbers (such as 3,1,2,4-)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "rotate",
+     "name": "Rotate pages",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "options": [
+      {
+       "key": "angle",
+       "label": "Direction",
+       "names": [
+        "Quarter turn right",
+        "Half turn",
+        "Quarter turn left"
+       ],
+       "values": [
+        "90",
+        "180",
+        "270"
+       ]
+      },
+      {
+       "key": "pages",
+       "label": "Pages (empty = all, such as 1-3,5)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "crop",
+     "name": "Crop margins",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Automatic trims the white around the content and leaves a small margin.",
+     "options": [
+      {
+       "key": "@how",
+       "label": "Method",
+       "names": [
+        "Automatic, around the content",
+        "Margins in millimetres"
+       ],
+       "values": [
+        "--auto",
+        "--mm={mm}"
+       ]
+      },
+      {
+       "key": "_mm",
+       "label": "Top,right,bottom,left in millimetres",
+       "text": "10,10,10,10"
+      },
+      {
+       "key": "pages",
+       "label": "Pages (empty = all, such as 1-3,5)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "compress",
+     "name": "Compress a file",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Makes it smaller by compressing pictures and dropping what is not needed; the text stays as it is.",
+     "options": [
+      {
+       "key": "level",
+       "label": "Strength",
+       "names": [
+        "Medium (recommended)",
+        "Strong (lower picture quality)",
+        "Light (pictures untouched)"
+       ],
+       "values": [
+        "medium",
+        "strong",
+        "light"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "repair",
+     "name": "Repair a damaged file",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Rebuilds a file that does not open, or opens incomplete."
+    },
+    {
+     "key": "blank",
+     "name": "Delete empty pages",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "A page with no text and no ink is deleted, such as the blank back of a scanned sheet. What was deleted is reported."
+    },
+    {
+     "key": "pagesize",
+     "name": "Even out page sizes and margins",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "Every page whole and in shape on the chosen size, wide pages on their side.",
+     "options": [
+      {
+       "key": "size",
+       "label": "Size",
+       "names": [
+        "A4",
+        "A5",
+        "A3",
+        "Letter",
+        "Legal",
+        "As it is (margin only)"
+       ],
+       "values": [
+        "a4",
+        "a5",
+        "a3",
+        "letter",
+        "legal",
+        "same"
+       ]
+      },
+      {
+       "key": "margin",
+       "label": "White margin added around (mm)",
+       "text": "0"
+      }
+     ]
+    },
+    {
+     "key": "nup",
+     "name": "Several pages per sheet",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "Saves paper when printing.",
+     "options": [
+      {
+       "key": "per",
+       "label": "Pages on each sheet",
+       "names": [
+        "2",
+        "4",
+        "6",
+        "9"
+       ],
+       "values": [
+        "2",
+        "4",
+        "6",
+        "9"
+       ]
+      },
+      {
+       "key": "order",
+       "label": "Page order",
+       "names": [
+        "From the left (English)",
+        "From the right (Arabic)"
+       ],
+       "values": [
+        "ltr",
+        "rtl"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "booklet",
+     "name": "Booklet to print and fold",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "Print on both sides, flipped on the short edge, then fold the sheets in the middle.",
+     "options": [
+      {
+       "key": "order",
+       "label": "Page order",
+       "names": [
+        "From the left (English)",
+        "From the right (Arabic)"
+       ],
+       "values": [
+        "ltr",
+        "rtl"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Convert",
+   "tools": [
+    {
+     "key": "word",
+     "name": "PDF to Word",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Scanned pages stay pictures: open the file in Documental first and they become text by themselves."
+    },
+    {
+     "key": "excel",
+     "name": "PDF to Excel",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Each table is a sheet in the workbook; with no drawn table, each line becomes a row."
+    },
+    {
+     "key": "pptx",
+     "name": "PDF to PowerPoint",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Each page is a slide whose text can be edited."
+    },
+    {
+     "key": "images",
+     "name": "PDF to pictures",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "A folder comes out beside the file with a picture of every page.",
+     "options": [
+      {
+       "key": "format",
+       "label": "Format",
+       "names": [
+        "PNG",
+        "JPG"
+       ],
+       "values": [
+        "png",
+        "jpg"
+       ]
+      },
+      {
+       "key": "dpi",
+       "label": "Resolution",
+       "names": [
+        "150 (for screens)",
+        "300 (for printing)",
+        "100 (smaller)"
+       ],
+       "values": [
+        "150",
+        "300",
+        "100"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "frompics",
+     "name": "Pictures to PDF",
+     "module": "pdf_tools",
+     "takes": "pictures",
+     "together": true,
+     "hint": "As they are, not cleaned, in the order shown. To clean a photo of a sheet use “Clean a sheet photo”.",
+     "options": [
+      {
+       "key": "size",
+       "label": "Page size",
+       "names": [
+        "A4",
+        "Picture size"
+       ],
+       "values": [
+        "a4",
+        "image"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "pdfa",
+     "name": "PDF to PDF/A for archiving",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "As PDF/A-2b, and the result is checked against the standard."
+    },
+    {
+     "key": "totext",
+     "name": "PDF to text",
+     "module": "convert_more",
+     "takes": "pdf",
+     "hint": "The text in reading order; scanned pages are read first.",
+     "options": [
+      {
+       "key": "to",
+       "label": "Format",
+       "names": [
+        "Plain text (txt)",
+        "Markdown",
+        "Web page (html)"
+       ],
+       "values": [
+        "txt",
+        "md",
+        "html"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "epub",
+     "name": "PDF to EPUB book",
+     "module": "convert_more",
+     "takes": "pdf",
+     "hint": "A book whose text flows on a phone or reader screen, a chapter for each heading."
+    },
+    {
+     "key": "long",
+     "name": "PDF to one long picture",
+     "module": "convert_more",
+     "takes": "pdf",
+     "hint": "Each page under the one before it in a PNG picture."
+    },
+    {
+     "key": "tiff",
+     "name": "PDF to multi-page TIFF",
+     "module": "convert_more",
+     "takes": "pdf"
+    },
+    {
+     "key": "svg",
+     "name": "PDF to SVG drawings",
+     "module": "convert_more",
+     "takes": "pdf",
+     "hint": "A folder beside the file with a drawing of every page."
+    },
+    {
+     "key": "pictures",
+     "name": "Extract the pictures inside a file",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "The pictures as stored in the file, in their own quality, in a folder beside it."
+    },
+    {
+     "key": "gray",
+     "name": "Turn colours to grey",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "For printing in black alone."
+    }
+   ]
+  },
+  {
+   "group": "Add and protect",
+   "tools": [
+    {
+     "key": "numbers",
+     "name": "Number the pages",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "options": [
+      {
+       "key": "position",
+       "label": "Place",
+       "names": [
+        "Bottom centre",
+        "Bottom right",
+        "Bottom left",
+        "Top centre",
+        "Top right",
+        "Top left"
+       ],
+       "values": [
+        "bottom-center",
+        "bottom-right",
+        "bottom-left",
+        "top-center",
+        "top-right",
+        "top-left"
+       ]
+      },
+      {
+       "key": "format",
+       "label": "Style",
+       "names": [
+        "1",
+        "1 / 5",
+        "Page 1 of 5",
+        "Page 1 of 5"
+       ],
+       "values": [
+        "{n}",
+        "{n} / {total}",
+        "Page {n} of {total}",
+        "Page {n} of {total}"
+       ]
+      },
+      {
+       "key": "start",
+       "label": "Start counting from",
+       "text": "1"
+      },
+      {
+       "key": "skip",
+       "label": "First pages left without a number",
+       "text": "0"
+      }
+     ]
+    },
+    {
+     "key": "watermark",
+     "name": "Watermark",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "See-through text across the middle of every page.",
+     "options": [
+      {
+       "key": "text",
+       "label": "Text",
+       "text": "COPY",
+       "needed": "Type the watermark text"
+      },
+      {
+       "key": "opacity",
+       "label": "Visibility",
+       "names": [
+        "Faint",
+        "Medium",
+        "Clearly visible"
+       ],
+       "values": [
+        "0.12",
+        "0.25",
+        "0.45"
+       ]
+      },
+      {
+       "key": "angle",
+       "label": "Slant",
+       "names": [
+        "Slanted",
+        "Level"
+       ],
+       "values": [
+        "45",
+        "0"
+       ]
+      },
+      {
+       "key": "pages",
+       "label": "Pages (empty = all, such as 1-3,5)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "protect",
+     "name": "Lock with a password",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "The password is not saved anywhere; if you forget it the file cannot be opened.",
+     "options": [
+      {
+       "key": "_password",
+       "label": "Password",
+       "password": true
+      },
+      {
+       "key": "_confirm",
+       "label": "Type it again",
+       "password": true
+      }
+     ]
+    },
+    {
+     "key": "unlock",
+     "name": "Unlock a file",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "hint": "Needs the opening password if the file asks for one; print and copy limits are lifted without one.",
+     "options": [
+      {
+       "key": "_password",
+       "label": "Password (if there is one)",
+       "password": true
+      }
+     ]
+    },
+    {
+     "key": "compare",
+     "name": "Compare two files",
+     "module": "pdf_tools",
+     "takes": "pdf",
+     "min": 2,
+     "max": 2,
+     "hint": "Pages side by side: what was removed is red in the first, what was added is green in the second."
+    },
+    {
+     "key": "codes",
+     "name": "Read QR codes and barcodes",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "hint": "The codes on the pages, in a text file with the page number of each."
+    },
+    {
+     "key": "search",
+     "name": "Search several files",
+     "module": "pdf_more",
+     "takes": "pdf",
+     "together": true,
+     "hint": "A report of where the words appear, file by file and page by page. Arabic matches without vowel marks or hamzas, and scanned pages are read first.",
+     "options": [
+      {
+       "key": "text",
+       "label": "What to look for",
+       "text": "",
+       "needed": "Type what to look for"
+      }
+     ]
+    },
+    {
+     "key": "scan",
+     "name": "Scan paper from the scanner",
+     "module": "pdf_ask",
+     "takes": "none",
+     "hint": "What is in the scanner becomes a PDF in the Documents folder, then opens to be edited.",
+     "options": [
+      {
+       "key": "source",
+       "label": "Source",
+       "names": [
+        "Automatic",
+        "Glass",
+        "Feeder (several sheets)"
+       ],
+       "values": [
+        "auto",
+        "flatbed",
+        "feeder"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "With a model on this device (no internet)",
+   "tools": [
+    {
+     "key": "summarize",
+     "name": "Summarize",
+     "module": "pdf_ai",
+     "takes": "pdf",
+     "hint": "Any PDF, however large; scanned pages are read first. A large file is summarized part by part, then joined. Check important numbers against the original.",
+     "options": [
+      {
+       "key": "pages",
+       "label": "Summary length in pages (1 to 25)",
+       "text": "2"
+      },
+      {
+       "key": "range",
+       "label": "Pages to summarize (empty = all)",
+       "text": ""
+      },
+      {
+       "key": "lang",
+       "label": "Language of the summary",
+       "names": [
+        "Arabic",
+        "English",
+        "Language of the file"
+       ],
+       "values": [
+        "ar",
+        "en",
+        "same"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "translate",
+     "name": "Translate",
+     "module": "pdf_ai",
+     "takes": "pdf",
+     "hint": "A full translation page by page, tables as tables, in a new PDF. Scanned pages are read first.",
+     "options": [
+      {
+       "key": "to",
+       "label": "Into",
+       "names": [
+        "Arabic",
+        "English",
+        "Français",
+        "Español",
+        "Deutsch",
+        "Türkçe",
+        "Urdu",
+        "Persian",
+        "Bahasa Indonesia",
+        "Italiano",
+        "Русский",
+        "中文",
+        "हिन्दी"
+       ],
+       "values": [
+        "ar",
+        "en",
+        "fr",
+        "es",
+        "de",
+        "tr",
+        "ur",
+        "fa",
+        "id",
+        "it",
+        "ru",
+        "zh",
+        "hi"
+       ]
+      },
+      {
+       "key": "range",
+       "label": "Pages (empty = all)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "key": "ask",
+     "name": "Ask the file",
+     "module": "pdf_ask",
+     "takes": "pdf",
+     "max": 1,
+     "hint": "An answer from the file alone with its page numbers, and under it what the model read, so you can check. Check important numbers against the original.",
+     "options": [
+      {
+       "key": "question",
+       "label": "Your question",
+       "text": "",
+       "needed": "Type your question"
+      },
+      {
+       "key": "range",
+       "label": "Pages to search (empty = all)",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "With the system's voices (no internet)",
+   "tools": [
+    {
+     "key": "speak",
+     "name": "Read the file aloud",
+     "module": "pdf_ask",
+     "takes": "pdf",
+     "hint": "A WAV audio file beside the document, shown in its folder for you to play, with the system's Arabic voice for Arabic and English voice for English.",
+     "options": [
+      {
+       "key": "range",
+       "label": "Pages (empty = all)",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pictures": [
+  {
+   "group": "Size and format",
+   "tools": [
+    {
+     "key": "resize",
+     "name": "Resize",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "The picture keeps its shape.",
+     "options": [
+      {
+       "key": "@how",
+       "label": "Method",
+       "names": [
+        "Percentage",
+        "Width in pixels"
+       ],
+       "values": [
+        "--percent={p}",
+        "--width={w}"
+       ]
+      },
+      {
+       "key": "_p",
+       "label": "Percent (50 = half the size)",
+       "text": "50"
+      },
+      {
+       "key": "_w",
+       "label": "Width in pixels",
+       "text": "1600"
+      }
+     ]
+    },
+    {
+     "key": "enlarge",
+     "name": "Enlarge a picture",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "Enlarged with sharpened edges, with no model: it invents no detail that was not in the picture.",
+     "options": [
+      {
+       "key": "times",
+       "label": "Enlarge by",
+       "names": [
+        "Two times",
+        "Three times",
+        "Four times"
+       ],
+       "values": [
+        "2",
+        "3",
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "convert",
+     "name": "Convert the format",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "HEIC phone pictures too. ICO is an icon in every size Windows asks for.",
+     "options": [
+      {
+       "key": "to",
+       "label": "Into",
+       "names": [
+        "JPG",
+        "PNG",
+        "WEBP",
+        "BMP",
+        "TIFF",
+        "GIF",
+        "ICO (icon)",
+        "AVIF"
+       ],
+       "values": [
+        "jpg",
+        "png",
+        "webp",
+        "bmp",
+        "tiff",
+        "gif",
+        "ico",
+        "avif"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "compress",
+     "name": "Compress pictures",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "A smaller file to send. A see-through picture stays PNG.",
+     "options": [
+      {
+       "key": "level",
+       "label": "Strength",
+       "names": [
+        "Medium (recommended)",
+        "Strong",
+        "Light"
+       ],
+       "values": [
+        "medium",
+        "strong",
+        "light"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Edit",
+   "tools": [
+    {
+     "key": "crop",
+     "name": "Crop a picture",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "To crop by hand open “Crop a picture” from the home page or the picture's tasks.",
+     "options": [
+      {
+       "key": "@how",
+       "label": "Method",
+       "names": [
+        "Remove the empty border",
+        "Square 1:1",
+        "4:3",
+        "3:4",
+        "16:9",
+        "9:16",
+        "A ratio I type"
+       ],
+       "values": [
+        "--trim",
+        "--ratio=1:1",
+        "--ratio=4:3",
+        "--ratio=3:4",
+        "--ratio=16:9",
+        "--ratio=9:16",
+        "--ratio={ratio}"
+       ]
+      },
+      {
+       "key": "_ratio",
+       "label": "Ratio (width:height, such as 3:2)",
+       "text": "3:2"
+      }
+     ]
+    },
+    {
+     "key": "rotate",
+     "name": "Rotate",
+     "module": "image_tools",
+     "takes": "pictures",
+     "options": [
+      {
+       "key": "angle",
+       "label": "Direction",
+       "names": [
+        "Quarter turn right",
+        "Half turn",
+        "Quarter turn left",
+        "As the phone took it"
+       ],
+       "values": [
+        "90",
+        "180",
+        "270",
+        "auto"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "adjust",
+     "name": "Brightness, contrast and colours",
+     "module": "image_tools",
+     "takes": "pictures",
+     "options": [
+      {
+       "key": "@auto",
+       "label": "Automatic improvement",
+       "names": [
+        "No",
+        "Yes"
+       ],
+       "values": [
+        "",
+        "--auto"
+       ]
+      },
+      {
+       "key": "brightness",
+       "label": "Brightness",
+       "names": [
+        "As it is",
+        "A little lighter",
+        "Lighter",
+        "A little darker",
+        "Darker"
+       ],
+       "values": [
+        "",
+        "15",
+        "30",
+        "-15",
+        "-30"
+       ]
+      },
+      {
+       "key": "contrast",
+       "label": "Contrast",
+       "names": [
+        "As it is",
+        "A little stronger",
+        "Stronger",
+        "Softer"
+       ],
+       "values": [
+        "",
+        "15",
+        "30",
+        "-15"
+       ]
+      },
+      {
+       "key": "color",
+       "label": "Colours",
+       "names": [
+        "As they are",
+        "Livelier",
+        "Calmer",
+        "No colours (grey)"
+       ],
+       "values": [
+        "",
+        "25",
+        "-25",
+        "-100"
+       ]
+      },
+      {
+       "key": "sharp",
+       "label": "Sharpness",
+       "names": [
+        "As they are",
+        "A little sharper",
+        "Sharper",
+        "Smoother"
+       ],
+       "values": [
+        "",
+        "40",
+        "80",
+        "-40"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "watermark",
+     "name": "Watermark",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "See-through text over the picture, Arabic or Latin.",
+     "options": [
+      {
+       "key": "text",
+       "label": "Text",
+       "text": "COPY",
+       "needed": "Type the watermark text"
+      },
+      {
+       "key": "place",
+       "label": "Place",
+       "names": [
+        "In the middle",
+        "Repeated over the whole picture",
+        "Bottom right",
+        "Bottom left",
+        "Top right",
+        "Top left"
+       ],
+       "values": [
+        "center",
+        "tile",
+        "bottom-right",
+        "bottom-left",
+        "top-right",
+        "top-left"
+       ]
+      },
+      {
+       "key": "size",
+       "label": "Size",
+       "names": [
+        "Medium",
+        "Small",
+        "Large"
+       ],
+       "values": [
+        "medium",
+        "small",
+        "large"
+       ]
+      },
+      {
+       "key": "color",
+       "label": "Colour",
+       "names": [
+        "White",
+        "Black",
+        "Red",
+        "Grey"
+       ],
+       "values": [
+        "white",
+        "black",
+        "red",
+        "gray"
+       ]
+      },
+      {
+       "key": "opacity",
+       "label": "Visibility",
+       "names": [
+        "Medium",
+        "Faint",
+        "Clearly visible"
+       ],
+       "values": [
+        "0.35",
+        "0.18",
+        "0.6"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "nodata",
+     "name": "Remove hidden picture data",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "Where and when it was taken and the phone model, before you send it. The picture itself does not change."
+    },
+    {
+     "key": "paper",
+     "name": "Crop to the sheet's edges",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "A photo of a sheet: the sheet is cropped and straightened at its size, with no cleaning. To clean it like a scan: “Clean a sheet photo”."
+    }
+   ]
+  },
+  {
+   "group": "Several pictures",
+   "tools": [
+    {
+     "key": "join",
+     "name": "Join pictures into one",
+     "module": "image_tools",
+     "takes": "pictures",
+     "min": 2,
+     "hint": "In the order shown.",
+     "options": [
+      {
+       "key": "how",
+       "label": "Arrangement",
+       "names": [
+        "Side by side",
+        "One under the other",
+        "Grid"
+       ],
+       "values": [
+        "row",
+        "column",
+        "grid"
+       ]
+      },
+      {
+       "key": "gap",
+       "label": "White gap between them in pixels",
+       "text": "0"
+      }
+     ]
+    },
+    {
+     "key": "gif",
+     "name": "Animated GIF",
+     "module": "image_tools",
+     "takes": "pictures",
+     "min": 2,
+     "hint": "Each picture is a frame, in the order shown.",
+     "options": [
+      {
+       "key": "seconds",
+       "label": "Seconds for each frame",
+       "text": "0.7"
+      }
+     ]
+    },
+    {
+     "key": "tiff",
+     "name": "Multi-page TIFF",
+     "module": "image_tools",
+     "takes": "pictures",
+     "together": true,
+     "hint": "Each picture is a page, in the order shown."
+    },
+    {
+     "key": "frompics",
+     "name": "Pictures to PDF",
+     "module": "pdf_tools",
+     "takes": "pictures",
+     "together": true,
+     "hint": "As they are, in the order shown.",
+     "options": [
+      {
+       "key": "size",
+       "label": "Page size",
+       "names": [
+        "A4",
+        "Picture size"
+       ],
+       "values": [
+        "a4",
+        "image"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Reading and codes",
+   "tools": [
+    {
+     "key": "text",
+     "name": "Copy the text of a picture",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "Arabic and Latin text is read by the system's reader, saved as a text file beside the picture and copied to the clipboard. Check the numbers against the picture."
+    },
+    {
+     "key": "table",
+     "name": "Picture of a table to Excel",
+     "module": "convert_more",
+     "takes": "pictures",
+     "hint": "The sheet is read first, then its tables become Excel sheets. Check the numbers against the picture."
+    },
+    {
+     "key": "codes",
+     "name": "Read a QR code or barcode",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "What the code holds is saved as text beside the picture and copied to the clipboard."
+    },
+    {
+     "key": "qr",
+     "name": "Make a QR code",
+     "module": "image_tools",
+     "takes": "none",
+     "hint": "A PNG picture in the Documents folder, tested for reading before it is saved.",
+     "options": [
+      {
+       "key": "text",
+       "label": "Text or link",
+       "text": "",
+       "needed": "Type the text or link the code carries"
+      }
+     ]
+    },
+    {
+     "key": "barcode",
+     "name": "Make a barcode",
+     "module": "image_tools",
+     "takes": "none",
+     "hint": "A PNG picture in the Documents folder, tested for reading before it is saved. The check digit of EAN, UPC and ITF-14 is worked out if missing, and refused if wrong.",
+     "options": [
+      {
+       "key": "kind",
+       "label": "Type",
+       "names": [
+        "Code 128 (letters and digits)",
+        "Code 39 (capital letters and digits)",
+        "EAN-13 (products)",
+        "EAN-8 (small products)",
+        "UPC-A (products, America)",
+        "ITF (cartons)"
+       ],
+       "values": [
+        "code128",
+        "code39",
+        "ean13",
+        "ean8",
+        "upca",
+        "itf"
+       ]
+      },
+      {
+       "key": "text",
+       "label": "Number or text",
+       "text": "",
+       "needed": "Type the number or text the barcode carries"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "With a model on this device (no internet)",
+   "tools": [
+    {
+     "key": "nobg",
+     "name": "Remove the background",
+     "module": "image_tools",
+     "takes": "pictures",
+     "hint": "A PNG with a see-through background: signature, stamp, person, product. About half a minute for a picture."
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "group": "Convert documents",
+   "tools": [
+    {
+     "key": "topdf",
+     "name": "Document to PDF",
+     "module": "convert_more",
+     "takes": "documents",
+     "hint": "Word, Excel, PowerPoint and their old types, OpenDocument, books, web pages and messages."
+    },
+    {
+     "key": "modern",
+     "name": "To modern Word or Excel",
+     "module": "convert_more",
+     "takes": "documents",
+     "hint": "An old document, OpenDocument, text, web page or message becomes docx, and a table becomes xlsx."
+    },
+    {
+     "key": "plain",
+     "name": "Document to text",
+     "module": "convert_more",
+     "takes": "documents",
+     "hint": "The document becomes txt, and each sheet of a workbook becomes csv."
+    }
+   ]
+  }
+ ]
+}

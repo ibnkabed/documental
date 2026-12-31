@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Documental's Arabic grammar rules, beside LanguageTool's own. The app
+     copies this file into LanguageTool as rules/ar/grammar_custom.xml at each start. Every rule has its
+     wrong and its right sentences in tests/grammar/ar.tsv; tests/grammar_check.py guards them.
+     Tags: LanguageTool/org/languagetool/resource/ar/arabic_tags_description.txt -->
+<!DOCTYPE rules [
+  <!ENTITY jarr "في|من|إلى|على|عن|مع|لدى|عند|بين|بعد|قبل|أمام|خلف|وفي|ومن|وإلى|وعلى|وعن|ومع|بدون|حول|تحت|فوق|مثل|غير|كل|بعض">
+  <!ENTITY jarr1 "في|من|إلى|على|عن|مع|وفي|ومن|وإلى|وعلى|وعن|ومع|لدى|عند">
+  <!ENTITY pron "ك|ه|ها|هم|هما|كم|كما|نا|هن|كن">
+  <!ENTITY inna "إن|أن|لأن|ولأن|لكن|ولكن|كأن|ليت|لعل|وإن|وأن|فإن|بأن">
+  <!ENTITY kana "كان|وكان|فكان|كانت|يكون|تكون|أصبح|أصبحت|يصبح|صار|صارت|يصير|ظل|يظل|بات|أمسى|أضحى|ليس|وليس|ليست|مازال|يزال|يزل|يكن">
+  <!ENTITY kanaw "كانوا|وكانوا|فكانوا|يكونون|يكونوا|أصبحوا|يصبحون|يصبحوا|صاروا|ظلوا|باتوا|ليسوا|وليسوا|زالوا|يزالون|يزالوا|كنا|أصبحنا|لسنا|كنتم|أصبحتم|لستم">
+  <!-- verbs with no object: the definite noun right after them is the subject -->
+  <!ENTITY qasir "جاء|وصل|سافر|مات|عاد|رجع|ذهب|قال|قام|حضر|نام|خرج|دخل|جلس|وقف|نجح|فشل|هرب|ضحك|بكى|حزن|فرح|غضب|اجتمع|اتفق|اختلف|انصرف|انطلق|شارك|تأخر|تقدم|وافق|يأتي|يصل|يسافر|يموت|يعود|يرجع|يذهب|يقول|يقوم|يحضر|ينام|يخرج|يجلس|يقف|ينجح|يجتمع|يشارك|يتأخر|سيأتي|سيصل|سيسافر|سيعود|سيحضر|سيذهب|سيجتمع|سيشارك">
+  <!ENTITY adj "كبير|صغير|جديد|قديم|جميل|طويل|قصير|سريع|بطيء|بعيد|قريب|سهل|صعب|مهم|واسع|ضيق|نظيف|قوي|ضعيف|جيد|سيئ|رائع|لذيذ|مفيد|حديث|كامل|واضح|خطير|حار|بارد|ثقيل|خفيف|عالي|مرتفع|منخفض|مشهور|مختلف|مناسب|أساسي|رئيسي|عام|خاص|رسمي|نهائي|أخير|ماضي|قادم|حالي|سابق|تالي|عربي|إنجليزي|سعودي|محلي|عالمي|وطني|دولي|علمي|أحمر">
+  <!ENTITY mplural "أيام|كتب|أشهر|شهور|أعوام|رجال|أولاد|طلاب|أقلام|بيوت|دروس|أبواب|أشخاص|أطفال|آلاف|ملايين|أسابيع|فصول|أجزاء|أسئلة|أنواع|أقسام|أفلام|كيلومترات|أمتار|ريالات|دولارات|مشاريع|مواعيد|أسباب|أصدقاء|موظفين|معلمين|أبناء|إخوة|عناصر|مفاتيح|حروف|أسطر|ملفات|اجتماعات|اختبارات|قرارات|مستويات|اقتراحات|تقارير|أماكن|مواقع|مبان|مكاتب|شوارع|أهداف|أرقام|أسماء|أعمال|ألوان|مبالغ|عقود|برامج|تطبيقات|أنظمة|قوانين|مؤتمرات|كراسي|مقاعد|أطباء|علماء|شعراء|وزراء|لاعبين|زملاء|شركاء|جيران|كلاب|فنادق|مطاعم|مصانع|متاجر|أجهزة|هواتف|أحياء|فروع|خيارات|إجراءات|اتجاهات|حلول|عروض|أسعار|منتجات|مقالات|أخبار|أحداث|آباء|أعمدة|صفوف|مهندسين|مسافرين|عمال|جنود|مرضى|أفراد|أعضاء|أمثلة|بنوك|حقول|أسواق|طوابق|أدوار|جدران|صباحات">
+  <!ENTITY fplural "سنوات|ساعات|مرات|ليال|ليالي|مدن|غرف|قصص|صور|دول|فرص|جمل|سيارات|صفحات|كلمات|دقائق|بنات|نساء|طالبات|معلمات|لوحات|رسائل|مدارس|شركات|مراحل|خطوات|نقاط|روايات|وظائف|نسخ|رحلات|قواعد|حلقات|أفكار|مشكلات|مشاكل|حدائق|جزر|قرى|حجرات|شقق|حقائب|فتيات|سور|آيات|جامعات|لجان|عيون|نوافذ|زيارات|محاولات|أوراق|رحل|شاشات|تجارب|حالات|عبارات|زوايا|هدايا|لغات|طاولات|ممرضات|طبيبات|سيدات|قطع|درجات|نتائج|جرائد|مجلات|شهادات">
+  <!ENTITY tamyiz "كتاب|طالب|يوم|عام|شهر|رجل|ولد|كيلومتر|متر|ريال|دولار|شخص|طفل|موظف|معلم|عضو|باب|بيت|درس|سؤال|مشروع|ملف|قلم|فصل|جهاز|لاعب|مريض|ضيف|أسبوع|مقعد|سطر|حرف|كرسي|سجين|جندي|عامل|مليم|درهم|دينار|جنيه|مهندس|طبيب">
+  <!ENTITY ajwaf "كون|قول|عود|قوم|زور|ذوق|صوم|موت|فوز|دور|طوف|لوم|نام|خاف|زال|نال|كاد|هاب|بيع|سير|عيش|غيب|ميل|زيد|فيد|جيب|ريد|صيب|طيع|قيم|ضيف|عيد|جيز|ثير|شير|دير|ضيع|بيت|غير">
+  <!-- feminine without a mark, or both -->
+  <!ENTITY fem "شمس|أرض|حرب|نار|يد|عين|سوق|طريق|بئر|روح|نفس|دار|ريح|رياح|كأس|سماء|قدم|أذن|ساق|بطن|حال|سن|فأس|كتف|إصبع|نحل|خيل|إبل|غنم|عصا|بلد|لسان|سلاح|سكين|خمر|ملح|درب|سبيل|عنق|عقرب|أرنب|ذراع|عروس|عجوز|حامل|ميم|أنا|عاصم">
+  <!ENTITY mascta "خليفة|علامة|طاغية|داعية|رحالة|نابغة|راوية|أسامة|حمزة|طلحة">
+  <!ENTITY mnoun "كتاب|رجل|يوم|بيت|باب|عام|شهر|أسبوع|مشروع|درس|قلم|ملف|تقرير|مكان|وقت|شخص|أمر|عمل|موضوع|سؤال|جواب|قرار|مبلغ|عقد|قسم|فريق|برنامج|تطبيق|موقع|جهاز|هاتف|مكتب|شارع|حي|طعام|كرسي|نص|فصل|مقال|خبر|سبب|حل|طلب|رقم|اسم|نظام|قانون|اجتماع|مؤتمر|مستند|جدول|رأي|خطاب|عرض|سعر|منتج|طفل|ولد|طالب|معلم|مهندس|طبيب|مريض|موظف|مدير|رئيس|وزير|كاتب">
+  <!ENTITY noq "[?؟]">
+]>
+<rules lang="ar" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+<category id="PDFFIX_AR_VERB" name="إعراب الفعل" type="grammar" prio="20">
+  <rulegroup id="PDFFIX_NASB" name="نصب الأفعال الخمسة">
+    <rule><pattern><token regexp="yes">لن|أن|بأن|كي|لكي|ولن|فلن|وأن|ألا|لئلا|كيلا</token>
+      <marker><token regexp="yes" postag="V[^;]*;.3[HY]-f.[UM].*" postag_regexp="yes">[يت].+ون<exception regexp="yes">[يت](كون|صون|خون|هون|عاون|تعاون|دون|لون|مون|كوّن|دوّن|لوّن|موّن|تكون|تهاون|تلون)</exception></token></marker></pattern>
+      <message>الفعل بعد «<match no="1"/>» منصوب، فتُحذف نونه: <suggestion><match no="2" regexp_match="(.+)ون" regexp_replace="$1وا"/></suggestion></message><short>الفعل منصوب</short></rule>
+    <rule><pattern><token regexp="yes">لن|أن|بأن|كي|لكي|ولن|فلن|وأن|ألا|لئلا|كيلا</token>
+      <marker><token regexp="yes" postag="V[^;]*;.2[HY]-f.U.*" postag_regexp="yes">[يت].+ان<exception postag="V[^;]*;.1[HY]-f.*" postag_regexp="yes"/></token></marker></pattern>
+      <message>الفعل بعد «<match no="1"/>» منصوب، فتُحذف نونه: <suggestion><match no="2" regexp_match="(.+)ان" regexp_replace="$1ا"/></suggestion></message><short>الفعل منصوب</short></rule>
+    <rule><pattern><token regexp="yes">لن|أن|بأن|كي|لكي|لم|ولم|ولن</token>
+      <marker><token regexp="yes" postag="V[^;]*;F1Y-f.U.*" postag_regexp="yes">ت.+ين<exception postag="V[^;]*;.1[HYI]-f.[0A].*" postag_regexp="yes"/></token></marker></pattern>
+      <message>تُحذف نون الفعل بعد «<match no="1"/>»: <suggestion><match no="2" regexp_match="(.+)ين" regexp_replace="$1ي"/></suggestion></message><short>حذف النون</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_JAZM_AJWAF" name="جزم الفعل الأجوف">
+    <antipattern><token regexp="yes">لم|ولم</token><token skip="-1"/><token regexp="yes">&noq;</token></antipattern>
+    <rule><pattern><token regexp="yes">لم|ولم|فلم</token><marker><token regexp="yes">[يتنأ](&ajwaf;)<exception>يغير</exception><exception>تغير</exception><exception>نغير</exception><exception>أغير</exception><exception>يبيت</exception></token></marker></pattern>
+      <message>الفعل بعد «لم» مجزوم، فيُحذف حرف العلة من وسطه: <suggestion><match no="2" regexp_match="(..)[وايي](.)" regexp_replace="$1$2"/></suggestion></message><short>الفعل مجزوم</short></rule>
+    <rule><pattern><token regexp="yes">لم|ولم|فلم</token><marker><token regexp="yes">[يتنأ](ستطيع|ستفيد|ستعيد|ستجيب|ستعين|ستقيل|ستشير|ستقيم|حتاج|ختار|زداد|عتاد|غتال|صطاد|ستعير)</token></marker></pattern>
+      <message>الفعل بعد «لم» مجزوم، فيُحذف حرف العلة قبل آخره: <suggestion><match no="2" regexp_match="(.+)[اي](.)" regexp_replace="$1$2"/></suggestion></message><short>الفعل مجزوم</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_LA_TANSA" name="لا الناهية"><pattern><token postag="SENT_START"/><token>لا</token><marker><token regexp="yes">تنسى|تخشى|تبقى|ترضى</token></marker><token regexp="yes">أن|من|في|على|إلى|.*[ء-ي]ك|هذا|هذه|أبدًا|أبدا</token></pattern>
+    <message>الفعل بعد «لا» الناهية مجزوم: <suggestion><match no="3" regexp_match="(.+)ى" regexp_replace="$1"/></suggestion></message><short>الفعل مجزوم</short></rule>
+  <rulegroup id="PDFFIX_VERB_FIRST" name="إفراد الفعل قبل الفاعل">
+    <rule><pattern><marker><token regexp="yes" postag="V[^;]*;.3H-f.U.*" postag_regexp="yes">ي.+ون<exception>يكون</exception></token></marker><token regexp="yes" postag="N[^;]*;M3.*" postag_regexp="yes">ال.+ون</token></pattern>
+      <message>الفعل قبل فاعله الظاهر يبقى مفردًا: <suggestion><match no="1" regexp_match="(.+)ون" regexp_replace="$1"/></suggestion></message><short>الفعل مفرد</short></rule>
+    <rule><pattern><marker><token regexp="yes">(س?ي(ذهب|حضر|خرج|جلس|رجع|سافر|نجح|لعب|ضحك|نام|عود|أتي|صل|دخل|شارك|جتمع))ون</token></marker><token regexp="yes">ال(طلاب|أولاد|رجال|أطفال|عمال|ناس|شباب|أصدقاء|جنود|أبناء|آباء|تلاميذ|أعضاء|لاعبون|ضيوف|جيران)</token></pattern>
+      <message>الفعل قبل فاعله الظاهر يبقى مفردًا: <suggestion><match no="1" regexp_match="(.+)ون" regexp_replace="$1"/></suggestion></message><short>الفعل مفرد</short></rule>
+    <rule><pattern><marker><token regexp="yes" postag="V[^;]*;.3H-p.*" postag_regexp="yes">.{3,}وا</token></marker><token regexp="yes" postag="N[^;]*;M3.*" postag_regexp="yes">ال.+ون</token></pattern>
+      <message>الفعل قبل فاعله الظاهر يبقى مفردًا: <suggestion><match no="1" regexp_match="(.+)وا" regexp_replace="$1"/></suggestion></message><short>الفعل مفرد</short></rule>
+    <rule><pattern><marker><token regexp="yes">(ذهب|حضر|خرج|جلس|رجع|سافر|نجح|لعب|ضحك|وصل|دخل|شارك|اجتمع)وا</token></marker><token regexp="yes">ال(طلاب|أولاد|رجال|أطفال|عمال|ناس|شباب|أصدقاء|جنود|أبناء|آباء|تلاميذ|أعضاء|ضيوف|جيران)</token></pattern>
+      <message>الفعل قبل فاعله الظاهر يبقى مفردًا: <suggestion><match no="1" regexp_match="(.+)وا" regexp_replace="$1"/></suggestion></message><short>الفعل مفرد</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_VERB_AFTER" name="مطابقة الفعل للمبتدأ">
+    <rule><pattern><token postag="SENT_START"/><token regexp="yes">ال(طلاب|أولاد|رجال|أطفال|عمال|شباب|أصدقاء|جنود|تلاميذ|أعضاء|معلمون|مهندسون|موظفون|لاعبون|مسافرون)|هم</token>
+      <marker><token regexp="yes" postag="V[^;]*;M1H-f.U.*" postag_regexp="yes">ي.+[^يىاو]<exception postag="V[^;]*;.3H-f.*" postag_regexp="yes"/></token></marker><token><exception regexp="yes">.*هم|من</exception></token></pattern>
+      <message>الفعل بعد الجمع يُجمع: <suggestion><match no="3" regexp_match="(.+)" regexp_replace="$1ون"/></suggestion></message><short>الفعل يُجمع</short></rule>
+    <rule><pattern><token>نحن</token><marker><token regexp="yes" postag="V[^;]*;.3H-p.*" postag_regexp="yes">.{3,}وا</token></marker></pattern>
+      <message>الفعل بعد «نحن» للمتكلمين: <suggestion><match no="2" regexp_match="(.+)وا" regexp_replace="$1نا"/></suggestion></message><short>الفعل للمتكلمين</short></rule>
+    <rule><pattern><token regexp="yes">أنتِ|انتِ|إنتي|أنتي</token><marker><token regexp="yes" postag="V[^;]*;M1Y-f.U.*" postag_regexp="yes">ت.+[^يىاون]</token></marker></pattern>
+      <message>الفعل للمخاطبة: <suggestion><match no="2" regexp_match="(.+)" regexp_replace="$1ين"/></suggestion></message><short>الفعل للمخاطبة</short></rule>
+  </rulegroup>
+</category>
+
+<category id="PDFFIX_AR_NOUN" name="إعراب الاسم" type="grammar" prio="20">
+  <rulegroup id="PDFFIX_RAF3" name="رفع الفاعل والمبتدأ">
+    <rule><pattern><token postag="SENT_START"/><marker><token regexp="yes" postag="N[^;]*;M3.*--L" postag_regexp="yes">ال.+ين<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/></token></marker><token regexp="yes" postag="V[^;]*;.3H-.*" postag_regexp="yes">.+(وا|ون)</token></pattern>
+      <message>المبتدأ مرفوع بالواو: <suggestion><match no="2" regexp_match="(.+)ين" regexp_replace="$1ون"/></suggestion></message><short>المبتدأ مرفوع</short></rule>
+    <rule><pattern><token regexp="yes">&qasir;</token><marker><token regexp="yes" postag="N[^;]*;M3.*--L" postag_regexp="yes">ال.+ين<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/></token></marker></pattern>
+      <message>الفاعل مرفوع بالواو: <suggestion><match no="2" regexp_match="(.+)ين" regexp_replace="$1ون"/></suggestion></message><short>الفاعل مرفوع</short></rule>
+    <rule><pattern><token regexp="yes">&kana;</token><marker><token regexp="yes" postag="N[^;]*;M3.*--L" postag_regexp="yes">ال.+ين<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/></token></marker></pattern>
+      <message>اسم «<match no="1"/>» مرفوع بالواو: <suggestion><match no="2" regexp_match="(.+)ين" regexp_replace="$1ون"/></suggestion></message><short>اسم كان مرفوع</short></rule>
+    <rule><pattern><token regexp="yes">إنهم|إننا|إنكم|لأنهم|لأننا|أنهم|أننا|أنكم|لكنهم|لكننا</token><marker><token regexp="yes" postag="N[AM][^;]*;M3.*;---" postag_regexp="yes">.{3,}ين<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/><exception postag="V.*" postag_regexp="yes"/></token></marker></pattern>
+      <message>خبر «إنّ» مرفوع بالواو: <suggestion><match no="2" regexp_match="(.+)ين" regexp_replace="$1ون"/></suggestion></message><short>خبر إن مرفوع</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_NASB_ISM" name="نصب المفعول وخبر كان">
+    <rule><pattern><token regexp="yes" postag="V.[1234].*;..[IYH]-pa.*" postag_regexp="yes">.{2,}(ت|نا|وا|تم)<exception postag="N.*" postag_regexp="yes"/></token>
+      <marker><token regexp="yes" postag="N[^;]*;M3.*--L" postag_regexp="yes">ال.+ون<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/></token></marker></pattern>
+      <message>المفعول به منصوب بالياء: <suggestion><match no="2" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>المفعول منصوب</short></rule>
+    <rule><pattern><token regexp="yes" postag="V.[1234].*;..[IYH]-pa.*" postag_regexp="yes">.{2,}(ت|نا|وا|تم)<exception postag="N.*" postag_regexp="yes"/></token>
+      <marker><token regexp="yes" postag="N[^;]*;M2U.*" postag_regexp="yes">.{3,}ان<exception postag="N[^;]*;(.[13]|F|-).*" postag_regexp="yes"/></token></marker></pattern>
+      <message>المفعول به المثنى منصوب بالياء: <suggestion><match no="2" regexp_match="(.+)ان" regexp_replace="$1ين"/></suggestion></message><short>المفعول منصوب</short></rule>
+    <rule><pattern><token regexp="yes">&kana;</token><token regexp="yes" postag="N[^;]*;M3.*" postag_regexp="yes">ال.+(ون|اء)|ال(طلاب|أولاد|رجال|أطفال|ناس|عمال)</token><marker><token regexp="yes" postag="N[^;]*;M3.*;---" postag_regexp="yes">.{3,}ون<exception postag="N[^;]*;M1.*" postag_regexp="yes"/><exception postag="V[^;]*;.3.*" postag_regexp="yes"/></token></marker></pattern>
+      <message>خبر «<match no="1"/>» منصوب بالياء: <suggestion><match no="3" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>خبر كان منصوب</short></rule>
+    <rule><pattern><token regexp="yes">&kana;</token><token regexp="yes" postag="N[^;]*;.2.*" postag_regexp="yes">ال.+ان</token><marker><token regexp="yes" postag="N[^;]*;.2U.*" postag_regexp="yes">.{3,}ان<exception postag="N[^;]*;.[13].*" postag_regexp="yes"/></token></marker></pattern>
+      <message>خبر «<match no="1"/>» منصوب بالياء: <suggestion><match no="3" regexp_match="(.+)ان" regexp_replace="$1ين"/></suggestion></message><short>خبر كان منصوب</short></rule>
+    <rule><pattern><token regexp="yes">&kana;</token><token regexp="yes">ال(طلاب|أولاد|رجال|أطفال|ناس|عمال|موظفون|أعضاء|لاعبون|شباب|جنود|ضيوف|آباء|أبناء)</token><marker><token regexp="yes" postag="N[^;]*;M3.*;---" postag_regexp="yes">.{3,}ون</token></marker></pattern>
+      <message>خبر «<match no="1"/>» منصوب بالياء: <suggestion><match no="3" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>خبر كان منصوب</short></rule>
+    <rule><pattern><token regexp="yes">&kanaw;</token><marker><token regexp="yes" postag="N[^;]*;M3.*;---" postag_regexp="yes">.{3,}ون<exception postag="N[^;]*;M1.*" postag_regexp="yes"/><exception postag="V.*" postag_regexp="yes"/></token></marker></pattern>
+      <message>خبر «<match no="1"/>» منصوب بالياء: <suggestion><match no="2" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>خبر كان منصوب</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_INNA" name="نصب اسم إنّ">
+    <rule><pattern><token regexp="yes">&inna;</token><marker><token regexp="yes" postag="N[^;]*;M3.*--L" postag_regexp="yes">ال.+ون<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/></token></marker></pattern>
+      <message>اسم «<match no="1"/>» منصوب بالياء: <suggestion><match no="2" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>اسم إن منصوب</short></rule>
+    <rule><pattern><token regexp="yes">&inna;</token><marker><token regexp="yes" postag="N[^;]*;.2.*--L" postag_regexp="yes">ال.+ان<exception postag="N[^;]*;.[13].*" postag_regexp="yes"/></token></marker></pattern>
+      <message>اسم «<match no="1"/>» منصوب بالياء: <suggestion><match no="2" regexp_match="(.+)ان" regexp_replace="$1ين"/></suggestion></message><short>اسم إن منصوب</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_JARR" name="جر الاسم بعد حرف الجر">
+    <rule><pattern><token regexp="yes">&jarr1;</token><marker><token regexp="yes" postag="N[^;]*;M3.*" postag_regexp="yes">.{3,}ون<exception postag="N[^;]*;(M1|F|-).*" postag_regexp="yes"/><exception postag="V.*|NNU.*" postag_regexp="yes"/></token></marker></pattern>
+      <message>الاسم بعد «<match no="1"/>» مجرور بالياء: <suggestion><match no="2" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>الاسم مجرور</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;</token><marker><token regexp="yes" postag="N[^;]*;.2.*--L" postag_regexp="yes">ال.+ان<exception postag="N[^;]*;.[13].*" postag_regexp="yes"/></token></marker></pattern>
+      <message>الاسم بعد «<match no="1"/>» مجرور بالياء: <suggestion><match no="2" regexp_match="(.+)ان" regexp_replace="$1ين"/></suggestion></message><short>الاسم مجرور</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?(بال|لل|كال).{2,}[يدرسلمبعفقكنحجتثخذزشصضطظغه]ون<exception regexp="yes">.*(قانون|عون|زيتون|مليون|تلفزيون|كربون|صابون|لون|كون|ديون|عيون|فنون|سجون|جنون|ظنون|بطون|حصون|غصون|شؤون|شئون|مضمون|مجنون|هارون|ليمون|بالون|صالون|فرعون|تعاون|تهاون|أفيون|بلون|طاعون|ماعون|حلزون|معجون|ميمون|هون|حنون|زبون|مخزون|مرهون|مدفون|مسنون|مديون|قرون|ذقون|متون|جفون|رون|تون)</exception></token></pattern>
+      <message>الاسم بعد حرف الجر مجرور بالياء: <suggestion suppress_misspelled="yes"><match no="1" regexp_match="(.+)ون" regexp_replace="$1ين"/></suggestion></message><short>الاسم مجرور</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_FIVE_NOUNS" name="الأسماء الخمسة">
+    <rule><pattern><token regexp="yes">&jarr1;</token><marker><token regexp="yes">(أب|أخ|حم)[وا](&pron;)</token></marker></pattern>
+      <message>الاسم بعد حرف الجر مجرور بالياء: <suggestion><match no="2" regexp_match="(..)[وا](.+)" regexp_replace="$1ي$2"/></suggestion></message><short>مجرور بالياء</short></rule>
+    <rule><pattern><token regexp="yes">&inna;</token><marker><token regexp="yes">(أب|أخ|حم)[وي](&pron;)</token></marker></pattern>
+      <message>اسم «<match no="1"/>» منصوب بالألف: <suggestion><match no="2" regexp_match="(..)[وي](.+)" regexp_replace="$1ا$2"/></suggestion></message><short>منصوب بالألف</short></rule>
+    <rule><pattern><token regexp="yes">&qasir;|كان|أصبح</token><marker><token regexp="yes">(أب|أخ|حم)[اي](&pron;)</token></marker></pattern>
+      <message>الفاعل مرفوع بالواو: <suggestion><match no="2" regexp_match="(..)[اي](.+)" regexp_replace="$1و$2"/></suggestion></message><short>مرفوع بالواو</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{2,}ني</token><marker><token regexp="yes">(أب|أخ|حم)[اي](&pron;)</token></marker></pattern>
+      <message>الفاعل مرفوع بالواو: <suggestion><match no="2" regexp_match="(..)[اي](.+)" regexp_replace="$1و$2"/></suggestion></message><short>مرفوع بالواو</short></rule>
+    <rule><pattern><token regexp="yes" postag="V[^;]*;..[IY]-pa.*" postag_regexp="yes">(رأي|شكر|قابل|زر|سأل|أخبر|ساعد|شاهد|أعطي|لقي)(ت|نا)</token><marker><token regexp="yes">(أب|أخ|حم)[وي](&pron;)</token></marker></pattern>
+      <message>المفعول به منصوب بالألف: <suggestion><match no="2" regexp_match="(..)[وي](.+)" regexp_replace="$1ا$2"/></suggestion></message><short>منصوب بالألف</short></rule>
+  </rulegroup>
+</category>
+
+<category id="PDFFIX_AR_NUMBER" name="العدد والمعدود" type="grammar" prio="20">
+  <rulegroup id="PDFFIX_NUM_3_10" name="تذكير العدد وتأنيثه">
+    <rule><pattern><marker><token regexp="yes">(و|ب|ل)?(ثلاث|أربع|خمس|ست|سبع|ثماني|تسع|عشر)</token></marker><token regexp="yes">&mplural;</token></pattern>
+      <message>العدد يخالف المعدود، والمعدود مذكر: <suggestion><match no="1" regexp_match="(.+)" regexp_replace="$1ة"/></suggestion></message><short>العدد يؤنَّث</short></rule>
+    <rule><pattern><marker><token regexp="yes">(و|ب|ل)?(ثلاث|أربع|خمس|ست|سبع|ثماني|تسع|عشر)ة</token></marker><token regexp="yes">&fplural;</token></pattern>
+      <message>العدد يخالف المعدود، والمعدود مؤنث: <suggestion><match no="1" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>العدد يذكَّر</short></rule>
+    <rule><pattern><marker><token regexp="yes">(و|ب|ل)?(ثلاث|أربع|خمس|ست|سبع|ثماني|تسع|عشر)ة</token></marker><token inflected="yes" regexp="yes" postag="N..;F3.*;---" postag_regexp="yes">.{2,}ة<exception regexp="yes">.*[^ت]|&mplural;</exception></token></pattern>
+      <message>العدد يخالف المعدود، والمعدود مؤنث: <suggestion><match no="1" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>العدد يذكَّر</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_NUM_11_19" name="الأعداد المركبة">
+    <rule><pattern><marker><token regexp="yes">(ثلاث|أربع|خمس|ست|سبع|ثماني|تسع)ة</token><token>عشر</token></marker><token regexp="yes" postag="N[^;]*;F1.*" postag_regexp="yes">.{2,}ة<exception regexp="yes">.*خليفة</exception></token></pattern>
+      <message>مع المعدود المؤنث: <suggestion><match no="1" regexp_match="(.+)ة" regexp_replace="$1"/> عشرة</suggestion></message><short>العدد المركب</short></rule>
+    <rule><pattern><marker><token regexp="yes">ثلاث|أربع|خمس|ست|سبع|ثماني|تسع</token><token>عشرة</token></marker><token regexp="yes" postag="N[^;]*;M1.*" postag_regexp="yes">.{2,}[^ةا](ًا|اً)</token></pattern>
+      <message>مع المعدود المذكر: <suggestion><match no="1" regexp_match="(.+)" regexp_replace="$1ة"/> عشر</suggestion></message><short>العدد المركب</short></rule>
+    <rule><pattern><marker><token regexp="yes">أحد|احد</token><token regexp="yes">عشرة?</token></marker><token regexp="yes" postag="N[^;]*;F1.*" postag_regexp="yes">.{2,}ة</token></pattern>
+      <message>مع المعدود المؤنث: <suggestion>إحدى عشرة</suggestion></message><short>العدد المركب</short></rule>
+    <rule><pattern><marker><token>إحدى</token><token regexp="yes">عشرة?</token></marker><token regexp="yes" postag="N[^;]*;M1.*" postag_regexp="yes">.{2,}[^ةا](ًا|اً)</token></pattern>
+      <message>مع المعدود المذكر: <suggestion>أحد عشر</suggestion></message><short>العدد المركب</short></rule>
+    <rule><pattern><marker><token regexp="yes">اثن[اي]</token><token regexp="yes">عشرة?</token></marker><token regexp="yes" postag="N[^;]*;F1.*" postag_regexp="yes">.{2,}ة</token></pattern>
+      <message>مع المعدود المؤنث: <suggestion><match no="1" regexp_match="اثن(.)" regexp_replace="اثنت$1"/> عشرة</suggestion></message><short>العدد المركب</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_NUM_TENS" name="تمييز ألفاظ العقود"><pattern><token regexp="yes">و?(ال)?(عشر|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع)(ون|ين)</token><marker><token regexp="yes">&tamyiz;</token></marker></pattern>
+    <message>المعدود بعد ألفاظ العقود منصوب: <suggestion><match no="2" regexp_match="(.+)" regexp_replace="$1ًا"/></suggestion></message><short>المعدود منصوب</short></rule>
+</category>
+
+<category id="PDFFIX_AR_AGREE" name="المطابقة" type="grammar" prio="20">
+  <rulegroup id="PDFFIX_DEMO" name="أسماء الإشارة">
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?هذا</token></marker><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token></pattern>
+      <message>الاسم بعده مؤنث: <suggestion><match no="1" regexp_match="(.*)هذا" regexp_replace="$1هذه"/></suggestion></message><short>الاسم مؤنث</short></rule>
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?هذه</token></marker><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token></pattern>
+      <message>الاسم بعده مذكر: <suggestion><match no="1" regexp_match="(.*)هذه" regexp_replace="$1هذا"/></suggestion></message><short>الاسم مذكر</short></rule>
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?ذلك</token></marker><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token></pattern>
+      <message>الاسم بعده مؤنث: <suggestion><match no="1" regexp_match="(.*)ذلك" regexp_replace="$1تلك"/></suggestion></message><short>الاسم مؤنث</short></rule>
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?تلك</token></marker><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token></pattern>
+      <message>الاسم بعده مذكر: <suggestion><match no="1" regexp_match="(.*)تلك" regexp_replace="$1ذلك"/></suggestion></message><short>الاسم مذكر</short></rule>
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?هذه</token></marker><token regexp="yes">ال(&mnoun;)</token></pattern>
+      <message>الاسم بعده مذكر: <suggestion><match no="1" regexp_match="(.*)هذه" regexp_replace="$1هذا"/></suggestion></message><short>الاسم مذكر</short></rule>
+    <rule><pattern><marker><token regexp="yes">[وفبلك]?تلك</token></marker><token regexp="yes">ال(&mnoun;)</token></pattern>
+      <message>الاسم بعده مذكر: <suggestion><match no="1" regexp_match="(.*)تلك" regexp_replace="$1ذلك"/></suggestion></message><short>الاسم مذكر</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_RELATIVE" name="الأسماء الموصولة">
+    <rule><pattern><token postag="SENT_START"/><token regexp="yes">ال(&mnoun;)</token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;|هذا|ذلك</token><token regexp="yes">ال(&mnoun;)</token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token postag="V.*" postag_regexp="yes"><exception postag="N.*" postag_regexp="yes"/></token><token regexp="yes">ال(&mnoun;)</token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token postag="[NV].*--H" postag_regexp="yes"/><token regexp="yes">ال(&mnoun;)</token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{3,}ني</token><token regexp="yes">ال(&mnoun;)</token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token postag="SENT_START"/><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token>الذي</token></marker></pattern>
+      <message>الاسم الموصوف مؤنث: <suggestion>التي</suggestion></message><short>الموصوف مؤنث</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;</token><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token>الذي</token></marker></pattern>
+      <message>الاسم الموصوف مؤنث: <suggestion>التي</suggestion></message><short>الموصوف مؤنث</short></rule>
+    <rule><pattern><token postag="V.*" postag_regexp="yes"><exception postag="N.*" postag_regexp="yes"/></token><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token>الذي</token></marker></pattern>
+      <message>الاسم الموصوف مؤنث: <suggestion>التي</suggestion></message><short>الموصوف مؤنث</short></rule>
+    <rule><pattern><token postag="[NV].*--H" postag_regexp="yes"/><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token>الذي</token></marker></pattern>
+      <message>الاسم الموصوف مؤنث: <suggestion>التي</suggestion></message><short>الموصوف مؤنث</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{3,}ني</token><token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token>الذي</token></marker></pattern>
+      <message>الاسم الموصوف مؤنث: <suggestion>التي</suggestion></message><short>الموصوف مؤنث</short></rule>
+    <rule><pattern><token postag="SENT_START"/><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;</token><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token postag="V.*" postag_regexp="yes"><exception postag="N.*" postag_regexp="yes"/></token><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token postag="[NV].*--H" postag_regexp="yes"/><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{3,}ني</token><token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token>التي</token></marker></pattern>
+      <message>الاسم الموصوف مذكر: <suggestion>الذي</suggestion></message><short>الموصوف مذكر</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_DUAL_DEMO" name="هذان وهاتان">
+    <rule><pattern><marker><token regexp="yes">هذان|هذين</token></marker><token regexp="yes" postag="N[^;]*;F2.*" postag_regexp="yes">ال.+ت(ان|ين)<exception postag="N[^;]*;M.*" postag_regexp="yes"/></token></pattern>
+      <message>المثنى مؤنث: <suggestion><match no="1" regexp_match="هذ(.+)" regexp_replace="هات$1"/></suggestion></message><short>المثنى مؤنث</short></rule>
+    <rule><pattern><marker><token regexp="yes">هاتان|هاتين</token></marker><token regexp="yes" postag="N[^;]*;M2.*" postag_regexp="yes">ال.+[^ت](ان|ين)<exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(عين|يد|أذن|قدم|دار|نفس|رجل|ساق)(ان|ين)</exception></token></pattern>
+      <message>المثنى مذكر: <suggestion><match no="1" regexp_match="هات(.+)" regexp_replace="هذ$1"/></suggestion></message><short>المثنى مذكر</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_KILA" name="كلا وكلتا">
+    <rule><pattern><marker><token regexp="yes">كلا|كلي</token></marker><token regexp="yes" postag="N[^;]*;F2.*" postag_regexp="yes">ال.+تين</token></pattern>
+      <message>«كلتا» للمؤنث: <suggestion>كلتا</suggestion></message><short>كلتا للمؤنث</short></rule>
+    <rule><pattern><marker><token>كلتا</token></marker><token regexp="yes" postag="N[^;]*;M2.*" postag_regexp="yes">ال.+[^ت]ين<exception regexp="yes">ال(عين|يد|أذن|قدم|دار|نفس|ساق)ين</exception></token></pattern>
+      <message>«كلا» للمذكر: <suggestion>كلا</suggestion></message><short>كلا للمذكر</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_ADJ_GENDER" name="مطابقة الصفة للموصوف">
+    <rule><pattern><token postag="SENT_START"/>
+      <token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token regexp="yes">ال(&adj;)</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المؤنث: <suggestion><match no="3" regexp_match="ال(.+)" regexp_replace="ال$1ة"/></suggestion></message><short>الصفة مؤنثة</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;</token>
+      <token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token regexp="yes">ال(&adj;)</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المؤنث: <suggestion><match no="3" regexp_match="ال(.+)" regexp_replace="ال$1ة"/></suggestion></message><short>الصفة مؤنثة</short></rule>
+    <rule><pattern><token postag="V.*" postag_regexp="yes"><exception postag="N.*" postag_regexp="yes"/></token>
+      <token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token regexp="yes">ال(&adj;)</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المؤنث: <suggestion><match no="3" regexp_match="ال(.+)" regexp_replace="ال$1ة"/></suggestion></message><short>الصفة مؤنثة</short></rule>
+    <rule><pattern><token postag="[NV].*--H" postag_regexp="yes"/>
+      <token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token regexp="yes">ال(&adj;)</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المؤنث: <suggestion><match no="3" regexp_match="ال(.+)" regexp_replace="ال$1ة"/></suggestion></message><short>الصفة مؤنثة</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{3,}ني</token>
+      <token regexp="yes" postag="N[^;]*;F1.*--L" postag_regexp="yes">ال.+ة<exception regexp="yes">ال(&mascta;)</exception></token><marker><token regexp="yes">ال(&adj;)</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المؤنث: <suggestion><match no="3" regexp_match="ال(.+)" regexp_replace="ال$1ة"/></suggestion></message><short>الصفة مؤنثة</short></rule>
+    <rule><pattern><token postag="SENT_START"/>
+      <token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token regexp="yes">ال(&adj;)ة</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المذكر: <suggestion><match no="3" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>الصفة مذكرة</short></rule>
+    <rule><pattern><token regexp="yes">&jarr1;</token>
+      <token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token regexp="yes">ال(&adj;)ة</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المذكر: <suggestion><match no="3" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>الصفة مذكرة</short></rule>
+    <rule><pattern><token postag="V.*" postag_regexp="yes"><exception postag="N[^;]*;.*" postag_regexp="yes"/></token>
+      <token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token regexp="yes">ال(&adj;)ة</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المذكر: <suggestion><match no="3" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>الصفة مذكرة</short></rule>
+    <rule><pattern><token postag="[NV].*--H" postag_regexp="yes"/>
+      <token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token regexp="yes">ال(&adj;)ة</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المذكر: <suggestion><match no="3" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>الصفة مذكرة</short></rule>
+    <rule><pattern><token regexp="yes">[ء-ي]{3,}ني</token>
+      <token regexp="yes" postag="N[^;]*;M1.*--L" postag_regexp="yes">ال.+[^ةىءا]<exception postag="N[^;]*;.[23].*" postag_regexp="yes"/><exception postag="N[^;]*;F.*" postag_regexp="yes"/><exception regexp="yes">ال(&fem;)</exception></token><marker><token regexp="yes">ال(&adj;)ة</token></marker></pattern>
+      <message>الصفة تطابق الموصوف المذكر: <suggestion><match no="3" regexp_match="(.+)ة" regexp_replace="$1"/></suggestion></message><short>الصفة مذكرة</short></rule>
+  </rulegroup>
+</category>
+
+<category id="PDFFIX_AR_WRITING" name="الإملاء النحوي" type="misspelling" prio="20">
+  <rule id="PDFFIX_LAKIN" name="لاكن"><pattern><token regexp="yes">(و|ف)?لاكن(ه|ها|هم|ني|نا|ك|كم)?</token></pattern>
+    <message>تُكتب بلا ألف: <suggestion><match no="1" regexp_match="(.?)لاكن(.*)" regexp_replace="$1لكن$2"/></suggestion></message><short>لكن بلا ألف</short></rule>
+  <rulegroup id="PDFFIX_WAW_ALIF" name="ألف واو الجماعة">
+    <rule><pattern><token regexp="yes">(و|ف)?(ذهب|كتب|قال|كان|قرأ|حضر|خرج|دخل|سافر|أكل|شرب|لعب|عمل|فعل|أخذ|وصل|جلس|بدأ|سأل|عرف|فهم|رجع|نجح|وضع|طلب|أرسل|شارك|اجتمع|اتفق|استخدم|حاول|وجد|سمع|ترك|نام|عاد|قام|صار|شاهد|أصبح|قرر|درس|رفض|وافق|فتح|حصل|باع|زار)و</token></pattern>
+      <message>تُكتب ألف بعد واو الجماعة: <suggestion><match no="1" regexp_match="(.+)" regexp_replace="$1ا"/></suggestion></message><short>ألف واو الجماعة</short></rule>
+    <rule><pattern><token regexp="yes" postag="N..;F3--;--X|UNKNOWN" postag_regexp="yes">[ء-ي]{2,}[^او]و<exception regexp="yes">ال.+|.*(عضو|نحو|عدو|جو|لو|هو|أو|ضوء|يو|ديو|لغو|سهو|حلو|محو|صفو|خطو|غزو|دلو|بدو|نمو|زهو|عفو)</exception><exception postag="N..;M.*;[-W]-X|V.*" postag_regexp="yes"/></token></pattern>
+      <message>تُكتب ألف بعد واو الجماعة: <suggestion suppress_misspelled="yes"><match no="1" regexp_match="(.+)" regexp_replace="$1ا"/></suggestion></message><short>ألف واو الجماعة</short></rule>
+    <rule><pattern><token regexp="yes">[ون]?[أن](رجو|دعو|شكو|بدو|سمو|علو|غزو|محو|تلو|عفو|صحو|خلو|دنو|نمو)ا</token></pattern>
+      <message>الواو أصلية في الفعل، فلا ألف بعدها: <suggestion><match no="1" regexp_match="(.+)ا" regexp_replace="$1"/></suggestion></message><short>بلا ألف</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_TANWIN_HAMZA" name="تنوين الهمزة بعد الألف"><pattern><token regexp="yes">[ء-ي]+(ائ(ًا|اً|ا)|اء(ًا|اً|ا))<exception regexp="yes">.*(رائا|جاءا|شاءا|ساءا|باءا|ناءا)</exception></token></pattern>
+    <message>لا تُزاد ألف بعد همزة قبلها ألف: <suggestion><match no="1" regexp_match="(.+ا)[ئء](ًا|اً|ا)" regexp_replace="$1ءً"/></suggestion></message><short>بلا ألف بعد الهمزة</short></rule>
+  <rule id="PDFFIX_ALGHAYR" name="الغير"><pattern><marker><token>الغير</token><token regexp="yes" postag="N.*" postag_regexp="yes">[ء-ي]{3,}<exception regexp="yes">ال.+|بال.+|من|في|على</exception></token></marker></pattern>
+    <message>تدخل «ال» على ما بعد «غير»: <suggestion>غير <match no="2" regexp_match="(.+)" regexp_replace="ال$1"/></suggestion></message><short>غير الـ</short></rule>
+  <rulegroup id="PDFFIX_HAMZA" name="همزة القطع الساقطة">
+    <rule><pattern><token regexp="yes">(و|ف|ب|ل|ك)?ا(نا|نت|نتم|نتما|نتن|مس|و|يضا|كثر|كبر|صغر|فضل|حد|حدهم|خرى|ول|ولى|خي|ختي|بي|مي|ين|ي|ية|قل|على|دنى|يام|طفال|طفالي|طفالنا|ولاد|ولادي|ولادنا|صدقاء|صدقائي|صدقاؤنا|عمال|عمالنا|مر|مور|سعار|مام|ثناء|كد|كدت|علن|علنت|راد|رادت|ريد|رسل|رسلت|رسلنا|خبر|خبرني|خبرته|صبح|صبحت|صبحنا|صبحوا|عطى|عطاني|عطيته|خذ|خذت|خذنا|كل|كلت|كلنا|حسن|بيض|سود|حمر|خضر|زرق|صفر|جمل|طول|قصر|قوى|قرب|بعد|سهل|صعب|سرع|حدث|هم|همية|هداف|ربعة|ربع|ربعون|ربعين|ربعاء|غسطس|بريل|كتوبر|فكار|شياء|سباب|خبار|ماكن|دوات|رقام|سماء|سئلة|زمة|ساس|ساسي|ساسية|سلوب|ستاذ|ستاذة|ساتذة|حيانا|بدا|هلا|خيرا|ولا|خير|خيرة|سبوع|سابيع|سرة|هل|هلي|هلنا|فراد|مراض|نواع|وراق|وقات|لوان|مثلة|بواب|سواق|حداث|حوال|عضاء|نحاء|غلب|مريكا|مريكي|مريكية|وروبا|فريقيا|منية|حب|حبك|عرف|ظن|شكرك|شكركم|رجو|تمنى|سكن|خت|خوات|بناء|بنائي|لف|ثر)<exception regexp="yes">[كبل]ا(نت|نا|نتم|نتن)|واحد|فاهم|واهم|باول|واي|باي|فاي|بابي|كابي|بامي|كامي|كاسرة|كاثر</exception></token></pattern>
+      <message>همزة قطع: <suggestion><match no="1" regexp_match="^([وفبلك]?)ا(.+)$" regexp_replace="$1أ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?(ال|بال|كال|لل)ا(كثر|كبر|صغر|فضل|حد|خرى|ول|ولى|خي|ختي|بي|مي|قل|على|دنى|يام|طفال|طفالي|طفالنا|ولاد|ولادي|ولادنا|صدقاء|صدقائي|صدقاؤنا|عمال|عمالنا|مر|مور|سعار|كد|كدت|علن|علنت|راد|رادت|رسل|رسلت|رسلنا|خبر|خبرني|خبرته|صبح|صبحت|صبحنا|صبحوا|عطى|عطاني|عطيته|خذ|خذت|خذنا|كل|كلت|كلنا|حسن|بيض|سود|حمر|خضر|زرق|صفر|جمل|طول|قصر|قوى|قرب|بعد|سهل|صعب|سرع|حدث|هم|همية|هداف|ربعة|ربع|ربعون|ربعين|ربعاء|غسطس|بريل|كتوبر|فكار|شياء|سباب|خبار|ماكن|دوات|رقام|سماء|سئلة|زمة|ساس|ساسي|ساسية|سلوب|ستاذ|ستاذة|ساتذة|خيرا|خير|خيرة|سبوع|سابيع|سرة|سر|هل|هلي|هلنا|جل|فراد|مراض|نواع|وراق|وقات|لوان|مثلة|بواب|سواق|حداث|حوال|عضاء|نحاء|غلب|مريكا|مريكي|مريكية|وروبا|فريقيا|دب|من|منية|مل|م|ب|خ|خت|خوات|بناء|بنائي|رض)</token></pattern>
+      <message>همزة قطع: <suggestion><match no="1" regexp_match="^([وف]?(?:بال|كال|ال|لل))ا(.+)$" regexp_replace="$1أ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف|ب|ل|ك|ال|وال|فال|بال|وبال|كال|لل|ولل)?ا(نسان|نسانية|نسانا|سلام|سلامي|سلامية|دارة|داري|دارية|جابة|جابات|رسال|ضافة|ضافي|عادة|يجار|جازة|صلاح|لغاء|شارة|صابة|قامة|مكانية|بداع|جمالي|نتاج|نجاز|نجازات|نشاء|حصائية|حصائيات|جراء|جراءات|ذاعة|علان|علانات|دخال|خراج|رشاد|سهام|شراف|صدار|قبال|قليم|يمان|يميل|ذا|ليه|ليك|ليها|ليهم|لينا|علام)<exception regexp="yes">[وفبلك]?باليه|باليه|كاليه|لاليه</exception></token></pattern>
+      <message>همزة قطع تحت الألف: <suggestion><match no="1" regexp_match="^((?:و|ف)?(?:بال|كال|ال|لل|ب|ل|ك)?)ا(.+)$" regexp_replace="$1إ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?(ان|انه|انها|انهم|انهما|انني|اننا|انك|انكم|اما)</token></pattern>
+      <message>همزة قطع: <suggestion><match no="1" regexp_match="^([وف]?)ا(.+)$" regexp_replace="$1أ$2"/></suggestion> <suggestion><match no="1" regexp_match="^([وف]?)ا(.+)$" regexp_replace="$1إ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?الا</token></pattern>
+      <message>همزة قطع: <suggestion><match no="1" regexp_match="^([وف]?)ا(.+)$" regexp_replace="$1إ$2"/></suggestion> <suggestion><match no="1" regexp_match="^([وف]?)ا(.+)$" regexp_replace="$1أ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?(ل|ب)ا(نه|نها|نهم|نهما|نني|ننا|نك|نكم)|(و|ف)?لان</token></pattern>
+      <message>همزة قطع: <suggestion><match no="1" regexp_match="^([وف]?[لب])ا(.+)$" regexp_replace="$1أ$2"/></suggestion></message><short>همزة قطع</short></rule>
+    <rule><pattern><token regexp="yes">(و|ف)?(الان|الاف|اسف|اسفة|اخرون|اخرين|الاخرون|الاخرين|للاخرين|الاف|الاثار)</token></pattern>
+      <message>تُكتب بالمدّة: <suggestion><match no="1" regexp_match="^([وف]?)(?:(ال|لل)ا(?=ن$|خر|ثار)|ا)(.+)$" regexp_replace="$1$2آ$3"/></suggestion></message><short>همزة مدّ</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_ILA" name="الى"><pattern><token regexp="yes">(و|ف)?الى</token></pattern>
+    <message>حرف الجر بهمزة تحت الألف: <suggestion><match no="1" regexp_match="(.?)الى" regexp_replace="$1إلى"/></suggestion></message><short>إلى</short></rule>
+  <rule id="PDFFIX_INSHALLAH" name="إن شاء الله"><pattern><token regexp="yes">إنشاء|انشاء|أنشاء</token><token>الله</token></pattern>
+    <message>تُكتب منفصلة: <suggestion>إن شاء الله</suggestion></message><short>إن شاء الله</short></rule>
+  <rulegroup id="PDFFIX_HADHA" name="كتابة أسماء الإشارة">
+    <rule><pattern><token regexp="yes">[وفبل]?هاذ[اهي]</token></pattern>
+      <message>الألف تُنطق ولا تُكتب: <suggestion><match no="1" regexp_match="(.?)هاذ(.)" regexp_replace="$1هذ$2"/></suggestion></message><short>بلا ألف</short></rule>
+    <rule><pattern><token regexp="yes">[وفبل]?هذة</token></pattern>
+      <message>تُكتب بالهاء: <suggestion><match no="1" regexp_match="(.?)هذة" regexp_replace="$1هذه"/></suggestion></message><short>هذه</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_WASL" name="ألف الوصل"><pattern><token regexp="yes">(و|ف)?(ال|بال|لل|ب|ل|كال)?إ(ست[ء-ي]{3,}|(جتم|ختب|حتر|حتف|عتذ|عتب|عتم|قتر|قتص|لتز|لتق|نتخ|نتظ|نتق|نته|نتش|رتب|رتف|شتر|كتش|كتس|متح|متل|تص|تف|تج|ستق|نفج|نفص|نطل|نقس|نخف|نضم|فتت|فتر|ختي|حتي|ختل|ختص|حتل|حتم)ا[ء-ي]+)<exception regexp="yes">.*(إستراتيجي|إستبرق|إستوني|إستنبول|إستاد|إستيك).*</exception></token></pattern>
+    <message>ألف وصل بلا همزة: <suggestion><match no="1" regexp_match="(.*)إ(.+)" regexp_replace="$1ا$2"/></suggestion></message><short>ألف وصل</short></rule>
+  <rule id="PDFFIX_MUSTASHFA" name="المستشفى"><pattern><token regexp="yes">(و|ف)?(ب|لل|ل)?(ال)?مستشفي</token></pattern>
+    <message>تُكتب بالألف المقصورة: <suggestion><match no="1" regexp_match="(.+)ي" regexp_replace="$1ى"/></suggestion></message><short>ألف مقصورة</short></rule>
+  <rule id="PDFFIX_ALA" name="علي وعلى"><pattern><token regexp="yes">مشى|يمشي|جلس|جلست|يجلس|وقع|يقع|حصل|حصلت|حصلنا|يحصل|اعتمد|يعتمد|تعتمد|وافق|وافقت|يوافق|حافظ|يحافظ|تعرف|يتعرف|اطلع|اطلعت|يطلع|بناء|وضع|وضعت|يدل|تدل|يحتوي|تحتوي|يشتمل</token><marker><token>علي</token></marker><token regexp="yes">ال.+|هذا|هذه|أن|كل</token></pattern>
+    <message>حرف الجر يُكتب بالألف المقصورة: <suggestion>على</suggestion></message><short>على</short></rule>
+</category>
+</rules>

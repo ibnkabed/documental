@@ -1,0 +1,90 @@
+# cargo-deny policy (M0.4). Run with `cargo xtask deny`; part of `cargo xtask ci`.
+# Code dependencies follow the same rule as assets: permissive licences only.
+# Copyleft (GPL, AGPL, LGPL) is never linked; such tools run only as external oracle processes.
+
+[graph]
+all-features = true
+
+[licenses]
+confidence-threshold = 0.9
+allow = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "Unicode-3.0",
+    "BSL-1.0",
+    "CC0-1.0",
+    "0BSD",
+]
+
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "allow"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+# Shared UI components and spooler; Cargo.toml pins the immutable revision. craft-print pins
+# storytold's winprint fork (Windows printing, #1107) to an immutable revision of its own.
+allow-git = [
+    "https://github.com/storytold/craft-libs",
+    "https://github.com/storytold/winprint.rs",
+    # The reviewed egui 0.37 and winit 0.30.13 fork revisions (immutable pins in Cargo.toml).
+    "https://github.com/storytold/egui",
+    "https://github.com/storytold/winit",
+]
+
+[advisories]
+yanked = "warn"
+ignore = [
+    # Marvin (RSA private-key timing side channel, no fixed `rsa` release). documental-sign uses
+    # `rsa` only for public-key signature verification, which the advisory does not affect; RSA
+    # private-key operations use aws-lc-rs on native targets and are refused in the browser
+    # (ADR-0009). Revisit when a fixed `rsa` ships.
+    { id = "RUSTSEC-2023-0071", reason = "rsa is used for verification only (ADR-0009)" },
+    # chrono is unmaintained (no vulnerability, no fixed release). It reaches the tree through
+    # lopdf. Revisit when lopdf moves to jiff or time.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; via lopdf" },
+    # quick-xml 0.38 (fixed in 0.41) reaches the tree only through citationberg, Typst's reader of
+    # citation styles, and no citationberg release has moved on. The two advisories need a hostile
+    # XML file; Documental hands Typst no bibliography and no style file, so that reader only ever sees
+    # the styles built into Typst. Every other quick-xml in the tree is 0.41 or later. Revisit when
+    # citationberg moves.
+    { id = "RUSTSEC-2026-0194", reason = "quick-xml 0.38 via citationberg: only Typst's built-in citation styles are read" },
+    { id = "RUSTSEC-2026-0195", reason = "quick-xml 0.38 via citationberg: only Typst's built-in citation styles are read" },
+]
+
+# egui's default UI fonts (Ubuntu-Light, Hack, emoji-icon-font): font licences on the AGENTS.md
+# §1.2 allowlist, attributed in ATTRIBUTION.toml as dependency-bundled assets.
+[[licenses.exceptions]]
+crate = "epaint_default_fonts"
+allow = ["OFL-1.1", "Ubuntu-font-1.0"]
+
+# winprint (craft-print's Windows spooler, #1107) lists reqwest as a build-dependency for its
+# PDFium download, which only runs with its `pdfium` feature; craft-print turns that off. The CA
+# bundle reqwest brings is CDLA-Permissive-2.0 data and is compiled into winprint's build script
+# only, never into Documental. Remove when winprint makes those build-dependencies optional.
+[[licenses.exceptions]]
+crate = "webpki-root-certs"
+allow = ["CDLA-Permissive-2.0"]
+
+# libfuzzer-sys (NCSA, a permissive licence) is an optional part of rav1e's fuzzing build, listed
+# because the graph is read with every feature on; it is never compiled into Documental.
+[[licenses.exceptions]]
+crate = "libfuzzer-sys"
+allow = ["NCSA"]
+
+# option-ext is one small file under MPL-2.0 (copyleft for that file alone), used unmodified through
+# dirs-sys -> dirs -> typst-kit. It asks nothing of the code beside it.
+[[licenses.exceptions]]
+crate = "option-ext"
+allow = ["MPL-2.0"]

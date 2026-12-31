@@ -1,0 +1,20 @@
+[package]
+name = "documental-measure"
+description = "Calibrated 2D PDF measurements, viewports and snapping"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+documental-cos = { workspace = true }
+documental-model = { workspace = true }
+documental-content = { workspace = true }
+documental-annot = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+documental-testkit = { workspace = true }

@@ -1,0 +1,10 @@
+Documental's own icons: the app icon (ibnkabed/), the icons beside the clock (../tray/) and the
+Arrange and Align icons (../icons/pf-*.svg).
+
+Original artwork made for Documental by its owner, IbnKabed (no third-party material). Licensed
+under either of
+
+  * Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+  * MIT license (https://opensource.org/licenses/MIT)
+
+at your option.

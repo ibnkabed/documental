@@ -1,0 +1,299 @@
+# Arabic for the engines' own sentences: English <TAB> Arabic. {0} {1} hold what is put in.
+ and 	 و
+, and copied to the clipboard (Ctrl+V)	، ونُسخ إلى الحافظة (Ctrl+V)
+2, 4, 6 or 9 pages on a sheet	صفحتان أو 4 أو 6 أو 9 في الورقة
+: add one in your system's speech settings, then try again	: أضفه من إعدادات Windows > الوقت واللغة > الكلام > إضافة أصوات، ثم أعد المحاولة
+; turn them into text first with “Editable copy”, then convert again	؛ حوّلها إلى نص أولًا بـ «نسخة قابلة للتعديل» ثم أعد التحويل
+<p>{0} place(s) in {1} of {2} file(s).</p>	<p>{0} موضعًا في {1} من {2} ملفًا.</p>
+<table><tr><th>Page</th><th>Text</th></tr>	<table><tr><th>ص</th><th>النص</th></tr>
+A chart of a kind not drawn here (such as a 3-D surface); its numbers are shown as a table	رسم بياني من نوع لا يُرسم هنا (كالسطح ثلاثي الأبعاد)؛ عُرضت أرقامه جدولًا
+A difference in the picture	فرق في الصورة
+A page missing from one of them	صفحة غير موجودة في أحدهما
+A recording in an unknown format	تسجيل بصيغة غير معروفة
+An internal fault; its detail is in faults.txt ({0}: {1})	خلل داخلي كُتب تفصيله في faults.txt ({0}: {1})
+Arabic	العربية
+Attachments	المرفقات
+Cc	نسخة
+Changing the text in the picture	تغيير النص في الصورة
+Check the numbers against the picture: they were read by the computer	راجع الأرقام على الصورة: القراءة آلية
+Checking page {0} of {1}	فحص الصفحة {0} من {1}
+Checking the saved document	التحقق من المستند المحفوظ
+Choose a size or write a margin	اختر مقاسًا أو اكتب هامشًا
+Choose at least two pictures	اختر صورتين على الأقل
+Choose one PDF file and a signature	اختر ملف PDF واحدًا وتوقيعًا
+Choose one document	اختر مستندًا واحدًا
+Code 128 holds only Latin letters, digits and symbols; for other scripts make a QR code	Code 128 يحمل حروفًا لاتينية وأرقامًا ورموزًا فقط؛ للعربية اصنع رمز QR
+Code 39 holds only capital A-Z, digits and -. $/+%, not: {0}	Code 39 يحمل A-Z الكبيرة والأرقام و-. $/+% فقط، ولا يحمل: {0}
+Comparing page {0} of {1}	مقارنة الصفحة {0} من {1}
+Comparing takes exactly two files	المقارنة بين ملفين اثنين بالضبط
+Comparing your edits with the document	مقارنة ما عدّلته بالمستند
+Compressing pictures	ضغط الصور
+Condensing the notes {0} ({1} of {2})	تكثيف الملاحظات {0} ({1} من {2})
+Converting the document to PDF	تحويل المستند إلى PDF
+Converting to Word	التحويل إلى Word
+Converting to the current Office format	التحويل إلى صيغة Office الحديثة
+Correcting the text ({0} of {1})	تصحيح النص ({0} من {1})
+Could not load the local model: 	تعذّر تحميل النموذج المحلي: 
+Could not make the barcode: {0}	تعذّر صنع الباركود: {0}
+Could not open the file	تعذّر فتح الملف
+Could not open the picture {0}	تعذّر فتح الصورة {0}
+Could not open the picture {0}: {1}	تعذّر فتح الصورة {0}: {1}
+Could not open {0}. Is the file damaged? Try “Repair a file”	تعذّر فتح {0}: الملف تالف؟ جرّب «إصلاح ملف»
+Could not read {0}	تعذّرت قراءة {0}
+Could not read {0}: the file is damaged or is not a drawing	تعذّرت قراءة {0}: الملف تالف أو ليس رسمًا
+Could not read {0}: {1}	تعذّرت قراءة {0}: {1}
+Could not save in this format: {0}	تعذّر الحفظ بهذه الصيغة: {0}
+Could not scan: {0}	تعذّر المسح: {0}
+Could not turn the colours of {0} to grey	تعذّر تحويل ألوان {0}
+Date	التاريخ
+Documental does not open this type: {0}	لا يفتح Documental هذا النوع: {0}
+English	الإنجليزية
+Erasing and filling	المسح والتعبئة
+Every page of {0} is empty	كل صفحات {0} فارغة
+File not found: 	لا يوجد الملف: 
+Finding the cells	معرفة الخلايا
+Finding the change's place in the document ({0})	البحث عن موضع التغيير في المستند ({0})
+From	من
+ITF holds an even number of digits, and {0} were typed	ITF يحمل عددًا زوجيًا من الأرقام، والمكتوب {0}
+Loading the local model	تحميل النموذج المحلي
+Loading the speech model	تحميل نموذج السمع
+Merge 	دمج 
+My signature	توقيعي
+No damage was found in the file; the copy was written again cleanly	لم يكن في الملف عطب ظاهر؛ النسخة أُعيدت كتابتها نظيفة
+No difference	لا فرق
+No drawn table was found; each line became a row, divided at its wide gaps	لم أجد جدولًا مرسومًا؛ كتبت كل سطر صفًا وقسّمته عند الفراغات الواسعة
+No file chosen	لم يُختر ملف
+No font on this computer has all the letters of this text	لا يوجد في الجهاز خط فيه كل حروف هذا النص
+No page would be left	لن تبقى صفحة واحدة
+No pictures	لا صور
+No readable QR code or barcode was found in {0}	لم يُعثر على رمز QR ولا باركود مقروء في {0}
+No table lines were found; each line became a row, divided at its wide gaps	لم أجد خطوط جدول؛ كتبت كل سطر صفًا وقسّمته عند الفراغات الواسعة
+No text in {0}	لا نص في {0}
+No text was read in {0}	لم يُقرأ نص في {0}
+Not a PDF, a picture or a document Documental opens	ليس PDF ولا صورة ولا مستندًا يفتحه Documental
+Not a document Documental opens	ليس مستندًا يفتحه Documental
+Not carried to the document: 	لم يُنقل إلى المستند: 
+Not drawn from this file: 	لم يُرسم من هذا الملف: 
+Nothing in the file matches the question's words; try other words that are in the file	لم أجد في الملف ما يخص كلمات السؤال؛ جرّب كلمات أخرى مما في الملف
+Nothing was marked to erase	لم يُحدَّد ما يُمسح
+Nothing was marked to hide	لم يُحدَّد ما يُخفى
+Numbers in the answer that were not found in the file; check them: {0}	أرقام في الجواب لم أجدها في الملف، راجعها: {0}
+Numbers in the summary that were not found in the original; check them: {0}	أرقام في الملخص لم أجدها في الأصل، راجعها: {0}
+Page	صفحة
+Page {0} of {1}	صفحة {0} من {1}
+Page {0}: numbers in the original that did not appear in the translation: {1}	الصفحة {0}: أرقام في الأصل لم تظهر في الترجمة: {1}
+Page {0}: {1}	صفحة {0}: {1}
+Pages that differ: 	صفحات فيها فرق: 
+Pages that were not repaired: 	صفحات لم تُصلح: 
+Pages without text (scanned?) stayed pictures: 	صفحات بلا نص (ممسوحة؟) بقيت صورًا: 
+Part {0}	الجزء {0}
+Preparing the document to view	تجهيز المستند للعرض
+Print it on both sides, flipping on the short edge, then fold the sheets in the middle	اطبعه على الوجهين مع القلب على الحافة القصيرة، ثم اطوِ الأوراق من وسطها
+Proofreading page {0}	تدقيق الصفحة {0}
+Question about: {0}	سؤال عن: {0}
+Reading page {0} of {1}	قراءة الصفحة {0} من {1}
+Reading the text	قراءة النص
+Reading the words	قراءة الكلمات
+Rotation is by multiples of 90 degrees only	الدوران بمضاعفات 90 درجة فقط
+Saved by converting the pages as they stand, not by writing inside the original, because some of it has no certain place there: {0}. The document's styles, formulas and fields were not carried over; check its layout	حُفظ بتحويل الصفحات كما هي لا بالكتابة داخل الأصل، لأن فيه ما لا موضع مؤكدًا له: {0}. لم تُنقل أنماط المستند ومعادلاته وحقوله؛ راجع تنسيقه
+Scanning	المسح الضوئي
+Search: {0}	بحث: {0}
+Searching {0} ({1} of {2})	البحث في {0} ({1} من {2})
+Separating the background	فصل الخلفية
+Slide {0} of {1}	الشريحة {0} من {1}
+Something in this file was not drawn (such as a picture or shape in a rare format); check the original	في هذا الملف عنصر لم يُرسم (كصورة أو شكل بصيغة نادرة)؛ راجعه في الأصل
+Speaking: {0} of {1}	النطق: {0} من {1}
+Subject	الموضوع
+Summarizing part {0} of {1}	تلخيص الجزء {0} من {1}
+Summarizing the file	تلخيص الملف
+Summary	ملخص
+Tables of page {0}	جداول الصفحة {0}
+Text	النص
+Text, headings and tables were carried over; pictures and fine styles are not carried from this format	نُقل النص والعناوين والجداول؛ الصور والأنماط الدقيقة لا تُنقل من هذه الصيغة
+The PDF/A copy differs from the original in {0} of the dots; check it before keeping it instead of the original	نسخة PDF/A تختلف عن الأصل في {0} من النقاط؛ راجعها قبل حفظها بدل الأصل
+The barcode did not read back as written; shorten the text	الباركود لم يُقرأ كما كُتب؛ قصّر النص
+The change did not show in its place after saving: {0}	لم يظهر التغيير في مكانه بعد الحفظ: {0}
+The check digit is wrong: the last digit should be {0}, not {1}. Check the whole number, as the mistake may be in another digit	رقم التحقق خطأ: آخر رقم يجب أن يكون {0} لا {1}. راجع الرقم كله، فقد يكون الخطأ في رقم آخر منه
+The chosen area is too small to crop	المساحة المختارة أصغر من أن تُقص
+The chosen font was not found	الخط المختار غير موجود
+The chosen pages are empty	الصفحات المختارة فارغة
+The code did not read back as written; shorten the text	الرمز لم يُقرأ كما كُتب؛ قصّر النص
+The crop frame is not clear	حدود القص غير مفهومة
+The document is locked with a password	المستند مقفل بكلمة مرور
+The edges of the paper were not found in {0}	لم تُعرف حدود الورقة في {0}
+The edges of the paper were not found in {0}: photograph it on a darker background	لم تُعرف حدود الورقة في {0}: صوّرها على خلفية أغمق منها
+The exact font was not found; the text was written in the nearest: {0}	لم أجد الخط نفسه؛ كُتب النص بأقرب خط إليه: {0}
+The face finder's file is missing: {0}	نموذج العثور على الوجوه غير موجود: {0}
+The file has {0} page(s); there is no page {1}	الملف فيه {0} صفحة، ولا توجد الصفحة {1}
+The file is damaged or is not the type its name says	الملف تالف أو ليس من النوع الذي يدل عليه اسمه
+The file is empty	الملف فارغ
+The file is locked with a password	الملف مقفل بكلمة مرور
+The file is locked with a password: unlock it first	الملف مقفل بكلمة مرور: افتحه أولًا
+The file is long, so the resolution went down to {0} to keep it one picture that opens	الملف طويل، فنزلت الدقة إلى {0} ليبقى صورة واحدة تُفتح
+The file is too damaged to read	الملف تالف إلى حد لا يُقرأ معه
+The file was already compressed and did not get smaller; try a stronger level	الملف مضغوط من قبل فلم يصغر؛ جرّب درجة أقوى
+The file was not found	لا يوجد الملف
+The file was not locked	الملف لم يكن مقفلًا
+The file, or the place to save it, is locked; close it in other programs and try again	الملف أو مكان حفظه مقفل؛ أغلقه في البرامج الأخرى وأعد المحاولة
+The files that run the local models are missing from the program's folder	ملفات تشغيل النماذج المحلية ناقصة من مجلد البرنامج
+The font {0} does not have all the letters of the new text; choose another	خط {0} لا يحوي كل حروف النص الجديد؛ اختر خطًا آخر
+The format {0} is old and is not written	صيغة {0} قديمة لا يُكتب فيها
+The joined picture is too large to save; make the pictures smaller first	الصورة الناتجة أكبر من أن تُحفظ؛ صغّر الصور أولًا
+The local model stopped while writing	توقف النموذج المحلي أثناء الكتابة
+The margin is larger than the page	الهامش أكبر من الصفحة
+The margins are larger than the page	الهوامش أكبر من الصفحة
+The message's attachments are listed by name only; they were not taken out	مرفقات الرسالة مذكورة بأسمائها فقط، ولم تُستخرج
+The new text falls outside the picture	النص الجديد يقع خارج الصورة
+The new text is longer than its place and part of it left the picture	النص الجديد أطول من مكانه وخرج جزء منه عن الصورة
+The number is longer than a readable barcode can hold	الرقم أطول مما يحمله باركود يُقرأ
+The original document changed after it was opened for editing	تغيّر المستند الأصل بعد أن فُتح للتعديل
+The original document is never written over	لا يُكتب فوق المستند الأصل
+The original is in the old {0} format, so it was saved in its current form {1}	الأصل بصيغة {0} القديمة، فحُفظ بصيغتها الحالية {1}
+The page number is outside the file	رقم الصفحة خارج الملف
+The page numbers “{0}” were not understood: write them like 1-3,5,8-	لم أفهم أرقام الصفحات «{0}»: اكتبها مثل 1-3,5,8-
+The paper is small in the photo. Move closer until it nearly fills the frame.	الورقة صغيرة في الصورة. قرّب الجوال حتى تملأ الورقة الإطار تقريبًا.
+The password is not right	كلمة المرور غير صحيحة
+The password is short: at least four characters	كلمة المرور قصيرة: أربعة أحرف على الأقل
+The photo is dark. Take it again in stronger light, daylight if you can.	الصورة مظلمة. أعد التصوير في ضوء أقوى، ويُفضّل ضوء النهار.
+The photo is shaken or out of focus, so small letters may not be read. Take it again with the phone held still.	الصورة مهتزة أو غير مركّزة، فالحروف الصغيرة قد لا تُقرأ. أعد التصوير والجوال ثابت.
+The scanner gave no page	لم يخرج الماسح أي صفحة
+The size asked for is not reasonable	الحجم المطلوب غير معقول
+The system sees no scanner connected to this computer	لا ماسح ضوئي موصول بالجهاز يراه Windows
+The task did not finish	لم تنته المهمة
+The text is long ({0} thousand letters): choose fewer pages, as the sound file grows large	النص طويل ({0} ألف حرف): اختر صفحات أقل، فملف الصوت يكبر كثيرًا
+The text is longer than a readable barcode can hold; choose Code 128 or a QR code	النص أطول مما يحمله باركود يُقرأ؛ اختر Code 128 أو رمز QR
+The text is longer than a readable barcode can hold; make a QR code for it	النص أطول مما يحمله باركود يُقرأ؛ اصنع له رمز QR
+The text is longer than one code can hold	النص أطول مما يحمله رمز واحد
+The text of the pages could not be read	تعذّرت قراءة نص الصفحات
+The text of the two files does not differ	لا فرق في النص بين الملفين
+The voices of the two languages have different formats and cannot be joined in one file; choose pages in one language	صوتا اللغتين في Windows مختلفا الصيغة فلا يُجمعان في ملف واحد؛ اختر صفحات بلغة واحدة
+The writing could not be told from its background here	لم أميّز الكتابة عن خلفيتها هنا
+There are no letters to write in this text	لا حروف تُكتب في هذا النص
+There are no pages in {0}	لا صفحات في {0}
+There are no pages to merge	لا صفحات للدمج
+There are no pictures inside {0}	لا صور داخل {0}
+There is no document format to save {0} in	لا صيغة مستند يُحفظ بها {0}
+There is no empty edge to crop in {0}	لا حافة فارغة تُقص في {0}
+There is no empty page in {0}	لا صفحة فارغة في {0}
+There is no text to read	لا نص يُقرأ
+There is no text to read in the chosen pages	لا نص يُقرأ في الصفحات المختارة
+There is not enough free memory; close some programs and try again	الذاكرة المتاحة في الجهاز لا تكفي؛ أغلق بعض البرامج وأعد المحاولة
+There is not enough text in the chosen pages to summarize	لا يوجد في الصفحات المختارة نص يكفي للتلخيص
+This computer has no voice for 	لا صوت في Windows للغة 
+This file still breaks the PDF/A standard: {0}	بقي ما يخالف معيار PDF/A في هذا الملف: {0}
+This file's pictures from the internet were not fetched: Documental does not go online for them	صور هذا الملف المأخوذة من الإنترنت لم تُجلب: Documental لا يتصل بالشبكة
+This file's text and tables were opened without its exact layout: its format is old or is not a current Office format	فُتح نص هذا الملف وجداوله دون تنسيقه الدقيق: صيغته قديمة أو ليست من صيغ Office الحديثة
+This file's text was opened with bold, italics, alignment and tables, without its pictures or fine styles	فُتح نص هذا الملف بخطوطه الغامقة والمائلة ومحاذاته وجداوله، دون صوره ولا أنماطه الدقيقة
+This message's text is kept in a format Documental does not read (compressed RTF); its details are shown without its text	نص هذه الرسالة محفوظ بصيغة لا يقرؤها Documental (RTF مضغوط)؛ ظهرت بياناتها دون نصها
+This task needs about {0} GB of memory and {1} is free now; close some programs and try again	تحتاج هذه المهمة نحو {0} جيجابايت من الذاكرة، والمتاح الآن {1}؛ أغلق بعض البرامج وأعد المحاولة
+This type is not converted: {0}	لا يُحوَّل هذا النوع: {0}
+To	إلى
+Translating	الترجمة
+Translating ({0})	الترجمة ({0})
+Translation	ترجمة
+Turning the colours to grey	تحويل الألوان إلى رمادي
+Type the number or text the barcode should hold	اكتب الرقم أو النص الذي يحمله الباركود
+Type the text or link the code should hold	اكتب النص أو الرابط الذي يحمله الرمز
+Type the watermark's text	اكتب نص العلامة المائية
+Type what to search for: at least two letters	اكتب ما تبحث عنه: حرفين على الأقل
+Unknown barcode type: {0}	نوع باركود غير معروف: {0}
+Unknown format	صيغة غير معروفة
+Unknown language: 	لغة غير معروفة: 
+Unknown level	مستوى غير معروف
+Unknown size	مقاس غير معروف
+Voice: 	الصوت: 
+What formulas work out from the numbers you changed is updated when the file is opened in Excel	ما تحسبه المعادلات من الأرقام التي غيّرتها يتحدّث حين يُفتح الملف في Excel
+What the model read from the file to answer (check the answer against it)	ما قرأه النموذج من الملف ليجيب (راجع الجواب عليه)
+Write a question with words to search for	اكتب سؤالًا فيه كلمات يُبحث عنها
+Write the groups like 1-3,4-6, or choose “every page a file”	اكتب المجموعات مثل 1-3,4-6 أو اختر «كل صفحة ملف»
+Write the margin as a number of millimetres	اكتب الهامش رقمًا بالمليمتر
+Write the margins in millimetres like this: top,right,bottom,left	اكتب الهوامش بالمليمتر هكذا: أعلى,يمين,أسفل,يسار
+Write the new order, or the pages to delete	اكتب الترتيب الجديد أو الصفحات المراد حذفها
+Write the ratio like 4:3	اكتب النسبة مثل 4:3
+Write your question	اكتب سؤالك
+Writing PDF/A	الكتابة بصيغة PDF/A
+Writing the answer	كتابة الجواب
+Writing the summary	كتابة الملخص
+Writing what was said ({0} of {1})	كتابة ما قيل ({0} من {1})
+You changed the page header or footer, so it changed on every page that shows it	غيّرت رأس الصفحة أو ذيلها، فتغيّر في كل الصفحات التي يظهر فيها
+a 3-D object	مجسّم ثلاثي الأبعاد
+a break between lines	فاصل بين السطور
+a cell made empty: {0}	خلية أُفرغت: {0}
+a change across more than one paragraph: {0}	تغيير امتد على أكثر من فقرة: {0}
+a curve of an unknown kind	منحنى من نوع غير معروف
+a date that was not understood: {0}	تاريخ لم يُفهم: {0}
+a form control	عنصر تحكم في نموذج
+a formula cell: its formula stayed as it was and its result did not change	خلية معادلة: بقيت معادلتها كما هي ولم يتغير ناتجها
+a list number or its mark: {0}	رقم قائمة أو علامتها: {0}
+a name changed	اسم تغيّر
+a number changed	رقم تغيّر
+a path that cannot be read	مسار لا يُقرأ
+a picture added, moved or removed on page {0}	صورة أُضيفت أو نُقلت أو حُذفت في الصفحة {0}
+a picture background	خلفية مصوّرة
+a picture in a format that cannot be read	صورة بصيغة لا تُقرأ
+a picture outside the file	صورة خارج الملف
+a shape added, moved or removed on page {0}	شكل أُضيف أو نُقل أو حُذف في الصفحة {0}
+a true/false or error cell	خلية منطقية أو خطأ
+a word was replaced, removed or added	كلمة أُبدلت أو حُذفت أو أُضيفت
+an embedded object from another program	كائن مضمّن من برنامج آخر
+an incomplete XML file	ملف XML ناقص
+an item of an unknown kind	عنصر من نوع غير معروف
+camera data and date	بيانات الكاميرا والتاريخ
+colour profile	ملف الألوان
+comment	تعليق
+comments and marks on page {0}	التعليقات والعلامات على الصفحة {0}
+its file is built in an unusual way	بنية ملفه غير معتادة
+program data	بيانات البرنامج
+punctuation or spaces: {0}	علامات ترقيم أو مسافات: {0}
+p{0}	ص{0}
+repeated text where the changed one could not be told: {0}	نص مكرر لم يُعرف أي مواضعه تغيّر: {0}
+sound or moving pictures	مقطع صوت أو صورة متحركة
+text added between two cells or paragraphs: {0}	نص أُضيف بين خليتين أو فقرتين: {0}
+text added outside its paragraphs: {0}	نص أُضيف خارج فقراته: {0}
+text formatting (colour or size) changed on page {0}	تنسيق نص تغيّر (لونه أو حجمه) في الصفحة {0}
+text in an empty paragraph	نص في فقرة فارغة
+text moved from its place: {0}	نص نُقل من مكانه: {0}
+text that is not in the document's paragraphs (a chart, template or field): {0}	نص ليس من فقرات المستند (رسم بياني أو قالب أو حقل): {0}
+text the program works out itself (a page number or a contents list)	نص يحسبه البرنامج بنفسه (كرقم الصفحة أو الفهرس)
+text turned inside its shape	نص مُدار داخل شكله
+the number of pages changed	تغيّر عدد الصفحات
+the order of the pages changed	تغيّر ترتيب الصفحات
+the size or direction of page {0} changed	تغيّر مقاس الصفحة {0} أو اتجاهها
+two overlapping changes	تغييران متداخلان
+where it was taken	مكان التصوير
+{0}  |  {1}  —  page {2}: {3}	{0}  |  {1}  —  صفحة {2}: {3}
+{0} MB → {1} MB ({2}% smaller)	{0} MB ← {1} MB ({2}% أصغر)
+{0} empty page(s) removed: 	حُذفت {0} صفحة فارغة: 
+{0} empty page(s) were added at the end of the booklet so that it folds evenly	أُضيفت {0} صفحة فارغة في آخر الكتيّب ليكتمل طيّه
+{0} file(s)	{0} ملفًا
+{0} has {1} digits, or {2} with the last one worked out; {3} were typed	{0} من {1} رقمًا، أو {2} ويُحسب الأخير؛ والمكتوب {3}
+{0} holds digits only	{0} يحمل أرقامًا فقط
+{0} is already in the current Office format	{0} بصيغة Office الحديثة أصلًا
+{0} is empty	{0} فارغ
+{0} is from old Visio (before 2013), whose closed format cannot be drawn correctly here; save it from Visio as vsdx, then open it	{0} من Visio القديم (قبل 2013)، وصيغته المغلقة لا تُرسم هنا رسمًا صحيحًا؛ احفظه من Visio بصيغة vsdx ثم افتحه
+{0} is locked with a password	{0} مقفل بكلمة مرور
+{0} is locked with a password: open it first with “Unlock a file”	{0} مقفل بكلمة مرور: افتحه أولًا بـ «فتح ملف مقفل»
+{0} is locked with a password; open it in its own program, save it without the password and try again	{0} مقفل بكلمة مرور؛ افتحه في برنامجه واحفظه بلا كلمة مرور ثم أعد المحاولة
+{0} is not a PDF	{0} ليس PDF
+{0} is not a picture	{0} ليس صورة
+{0} picture(s)	{0} صورة
+{0} removed and {1} added	حُذف {0} وأُضيف {1}
+{0} word(s) outside the table's borders were not written to the file	{0} كلمة خارج حدود الجدول لم تُكتب في الملف
+{0} would become larger than {1} pixels; choose a smaller enlargement	{0} تصير أكبر من {1} بكسل؛ اختر تكبيرًا أقل
+{0}: did not get smaller ({1} KB became {2}); the original is already compressed	{0}: لم يصغر (كان {1} ك.ب وصار {2})؛ الأصل مضغوط أصلًا
+{0}: it held no hidden data	{0}: لم تكن فيها بيانات مخفية
+{0}: removed 	{0}: أُزيل منها 
+{0}: {1} KB became {2} KB	{0}: كان {1} ك.ب وصار {2} ك.ب
+{0}: {1} code(s)	{0}: {1} رمزًا
+{0}: {1} line(s)	{0}: {1} سطرًا
+“{0}” is not a number	«{0}» ليس رقمًا
+“{0}” on page {1}	«{0}» في الصفحة {1}
+“{0}” was not found in {1} file(s)	لم يُعثر على «{0}» في {1} ملفًا
+{0}: codes found: {1}	{0}: {1} رمزًا
+Another model is being downloaded; wait until it ends	يجري تنزيل نموذج آخر، انتظر حتى ينتهي
+No ink was found in this picture	لم يُعثر على حبر في هذه الصورة
+The download stopped: {0}. Try again and it goes on from where it stopped	توقف التنزيل: {0}. أعد المحاولة فيكمل من حيث توقف
+There is not enough room on the disk: {0} needs {1} GB more	لا تكفي مساحة القرص: يحتاج {0} إلى {1} جيجابايت أخرى
+This task runs on the model {0}, which is not on this computer yet. Download it once, then it works offline	تعمل هذه المهمة بالنموذج {0}، وهو ليس على هذا الجهاز بعد. نزّله مرة واحدة ثم يعمل دون إنترنت
+What arrived is not the model's own file, so it was deleted; try again	ما وصل ليس ملف النموذج الأصلي فحُذف، أعد المحاولة
+This computer reads no text in pictures yet: add English or Arabic with its text recognition in your system's language settings	هذا الجهاز لا يقرأ النص في الصور بعد: أضف العربية أو الإنجليزية مع التعرف على النص من إعدادات اللغة في النظام

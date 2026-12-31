@@ -1,0 +1,63 @@
+name: Mac
+
+# Builds Documental for Macs with Apple silicon, checks its signature and version, opens the app from its disk image,
+# uses the real window, keeps a picture of every page and runs the engines' checks. The disk image and the pictures are
+# its artifacts.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust
+        run: |
+          command -v cargo || curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          . "$HOME/.cargo/env" 2>/dev/null || true
+          (cd app && rustc --version)
+
+      - name: Bring the parts it carries
+        run: python3 tools/fetch_parts.py
+
+      - name: Build the app and its disk image
+        run: |
+          . "$HOME/.cargo/env" 2>/dev/null || true
+          python3 tools/build.py --package
+
+      - name: Check the version inside the app
+        run: python3 ci/version_guard.py verify build/Documental.app/Contents/Info.plist Desktop
+
+      - name: Keep the disk image
+        uses: actions/upload-artifact@v4
+        with:
+          name: Documental-Mac
+          path: dist/Documental-Mac.dmg
+          if-no-files-found: error
+
+      - name: Install it from the disk image, open the window and use it
+        run: |
+          hdiutil attach -nobrowse -quiet -mountpoint /tmp/documental-dmg dist/Documental-Mac.dmg
+          ditto /tmp/documental-dmg/Documental.app /Applications/Documental.app
+          hdiutil detach -quiet /tmp/documental-dmg
+          codesign --verify --strict /Applications/Documental.app
+          CI=1 python3 tests/window_check.py /Applications/Documental.app/Contents/MacOS/Documental /Applications/Documental.app/Contents/MacOS/documental-cli pictures
+
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pictures-mac
+          path: pictures
+          if-no-files-found: ignore
+
+      - name: The engines' checks
+        if: always()
+        run: DOCUMENTAL_CLI=/Applications/Documental.app/Contents/MacOS/documental-cli python3 tests/run.py --lanes 3 all

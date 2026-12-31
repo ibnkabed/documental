@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Documental's English grammar rules, beside LanguageTool's own. The app
+     copies this file into LanguageTool as rules/en/grammar_custom.xml at each start. Every rule has its
+     wrong and its right sentences in tests/grammar/en.tsv; tests/grammar_check.py guards them. -->
+<!DOCTYPE rules [
+  <!ENTITY end "[.!?,;:]">
+  <!ENTITY every "everyone|everybody|someone|somebody|anyone|anybody|nobody">
+  <!ENTITY conj "and|but|that|because|since|if|when|,|so|although|though|while">
+]>
+<rules lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<category id="PDFFIX_EN" name="Grammar" type="grammar" prio="20">
+  <rulegroup id="PDFFIX_THESE_SG" name="these + singular">
+  <rule><pattern><marker><token regexp="yes">these</token></marker>
+      <token postag="NN"><exception postag="NNS|NN:U.*|JJ|CD" postag_regexp="yes"/><exception regexp="yes">people|police|folk|staff|data|species|series|fish|sheep|deer|aircraft</exception></token><token regexp="yes">is|was|has|looks|seems</token></pattern>
+    <message>The noun is singular. Did you mean <suggestion>this</suggestion>?</message><short>Agreement</short></rule>
+  <rule><pattern><marker><token regexp="yes">those</token></marker>
+      <token postag="NN"><exception postag="NNS|NN:U.*|JJ|CD" postag_regexp="yes"/><exception regexp="yes">people|police|folk|staff|data|species|series|fish|sheep|deer|aircraft</exception></token><token regexp="yes">is|was|has|looks|seems</token></pattern>
+    <message>The noun is singular. Did you mean <suggestion>that</suggestion>?</message><short>Agreement</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_YOURE" name="your / you're">
+    <rule><pattern><marker><token>you</token><token spacebefore="no" regexp="yes">['’]re</token></marker><token regexp="yes">names?|car|house|phone|books?|offer|email|letter|bag|father|mother|brother|sister|friends?|family|job|ideas?|plan|account|address|password|computer|dog|cat|room|hands?|money|work|turn|problem|fault|order|message|files?|question|answer|life|parents|children|kids|wife|husband|boss|teacher|help|time|support|opinion|request</token></pattern>
+      <message>Did you mean <suggestion>your</suggestion>?</message><short>your</short></rule>
+    <rule><pattern><token postag="SENT_START"/><marker><token>your</token></marker><token regexp="yes">not|going|always|never|so|very|really|the|a|an|my|here|being|too</token></pattern>
+      <message>Did you mean <suggestion>you're</suggestion>?</message><short>you're</short></rule>
+    <rule><pattern><token postag="SENT_START"/><marker><token>your</token></marker><token regexp="yes">late|right|wrong|early|crazy|amazing|beautiful|kidding|joking|lying|lucky|tired|busy|ready|sure</token><token regexp="yes">&end;|again|about|for|to|now|today|and|but</token></pattern>
+      <message>Did you mean <suggestion>you're</suggestion>?</message><short>you're</short></rule>
+    <rule><pattern><marker><token>your</token></marker><token>welcome</token><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern>
+      <message>Did you mean <suggestion>you're</suggestion>?</message><short>you're</short></rule>
+    <rule><pattern><marker><token>your</token></marker><token>welcome</token><token>to</token><token postag="VB"/></pattern>
+      <message>Did you mean <suggestion>you're</suggestion>?</message><short>you're</short></rule>
+    <rule><pattern><token regexp="yes">this|that|accept|like|love|see|need|want|lost|found|in|on|with|for|of|about|to|at|from|is</token><marker><token spacebefore="yes">you</token><token spacebefore="no" regexp="yes">['’]re</token></marker>
+        <token postag="NN"><exception postag="JJ.*|VB.*|RB.*|NN:U|DT|IN" postag_regexp="yes"/></token></pattern>
+      <message>Did you mean <suggestion>your</suggestion>?</message><short>your</short></rule>
+    <rule><pattern><token regexp="yes">accept|lost|found|in|on|with|for|of|about|to|at|from</token><marker><token spacebefore="yes">you</token><token spacebefore="no" regexp="yes">['’]re</token></marker>
+        <token postag="NN.*" postag_regexp="yes"><exception postag="JJ.*|VBG|VBN|RB.*|DT|IN" postag_regexp="yes"/></token><or><token regexp="yes">&end;</token><token postag="VBZ|IN|SENT_END" postag_regexp="yes"/></or></pattern>
+      <message>Did you mean <suggestion>your</suggestion>?</message><short>your</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_THEIR" name="their / there / they're">
+    <rule><pattern><token postag="SENT_START"/><marker><token>there</token></marker><token postag="NN|NNS" postag_regexp="yes"><exception postag="RB.*|JJ.*|VBG|VBN|IN" postag_regexp="yes"/></token><token regexp="yes">is|are|was|were|has|have|will</token></pattern>
+      <message>Did you mean <suggestion>their</suggestion>?</message><short>their</short></rule>
+    <rule><pattern><marker><token>their</token></marker><token>going</token><token>to</token><token postag="VB"/></pattern>
+      <message>Did you mean <suggestion>they're</suggestion>?</message><short>they're</short></rule>
+    <rule><pattern><marker><token>their</token></marker><token regexp="yes">not|here|always|never|already|still|very|so|too</token></pattern>
+      <message>Did you mean <suggestion>they're</suggestion>?</message><short>they're</short></rule>
+    <rule><pattern><marker><token>their</token></marker><token regexp="yes">is|are|was|were|will|has|isn|aren|wasn|weren</token></pattern>
+      <message>Did you mean <suggestion>there</suggestion>?</message><short>there</short></rule>
+    <rule><pattern><token regexp="yes">over|out|in|up|down|be|been|go|went|going|stay|live|lived|from|near|right|is|was|are|were|sat|sit|stand|stood</token><marker><token>their</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern>
+      <message>Did you mean <suggestion>there</suggestion>?</message><short>there</short></rule>
+    <rule><pattern><token regexp="yes">of|with|in|on|to|from|for|about|at|by|into|lost|took|love|loved|left|forgot|sold|bought|like|liked|saw|visited</token><marker><token>there</token></marker><token regexp="yes">new|old|big|small|own|first|last|little|best|favorite|favourite|only|whole|daily|main</token><token postag="NN.*" postag_regexp="yes"/></pattern>
+      <message>Did you mean <suggestion>their</suggestion>?</message><short>their</short></rule>
+    <rule><pattern><token regexp="yes">of|with|in|on|to|from|for|about|lost|took|love|loved|left|forgot</token><marker><token regexp="yes">there</token></marker><token regexp="yes">house|car|home|children|parents|own|names?|family|jobs?|money|friends?|bags?|books?|work|lives|life|hands?|phones?|school|teacher|kids|dog|cat</token></pattern>
+      <message>Did you mean <suggestion>their</suggestion>?</message><short>their</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_SUGGEST_ME" name="suggest me to"><pattern><marker><token inflected="yes">suggest</token><token regexp="yes">me|him|her|us|them|you</token><token>to</token></marker><token postag="VB"/></pattern>
+    <message>"Suggest" takes a clause: <suggestion><match no="1"/> that <match no="2"/></suggestion>.</message><short>suggest that</short></rule>
+  <rulegroup id="PDFFIX_PREP" name="preposition">
+    <rule><pattern><token>interested</token><marker><token regexp="yes">on|at|about|for</token></marker><token postag="NN.*|VBG|DT|PRP.*" postag_regexp="yes"/></pattern><message>Did you mean interested <suggestion>in</suggestion>?</message><short>interested in</short></rule>
+    <rule><pattern><token inflected="yes">depend</token><marker><token regexp="yes">of|from|in</token></marker><token postag="NN.*|DT|PRP.*" postag_regexp="yes"/></pattern><message>Did you mean depend <suggestion>on</suggestion>?</message><short>depend on</short></rule>
+    <rule><pattern><token inflected="yes">listen</token><marker><token postag="DT|PRP\$?|NNP|NN:U" postag_regexp="yes"/></marker></pattern><message>"Listen" needs "to": <suggestion>to <match no="2"/></suggestion></message><short>listen to</short></rule>
+    <rule><pattern><token>married</token><marker><token>with</token></marker><token postag="DT|PRP.*|NNP" postag_regexp="yes"/></pattern><message>Did you mean married <suggestion>to</suggestion>?</message><short>married to</short></rule>
+    <rule><pattern><token>good</token><marker><token>in</token></marker><token regexp="yes">math|maths|mathematics|english|arabic|sports|football|chess|cooking|science|physics|chemistry|drawing|singing|swimming|languages|programming|history</token></pattern><message>Did you mean good <suggestion>at</suggestion>?</message><short>good at</short></rule>
+    <rule><pattern><token regexp="yes">afraid|proud|tired|full|aware|capable</token><marker><token regexp="yes">from|with</token></marker><token postag="PRP.*|DT|NNS|VBG" postag_regexp="yes"/></pattern><message>Did you mean <match no="1"/> <suggestion>of</suggestion>?</message><short>Preposition</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_TOO" name="to / too"><pattern><token regexp="yes">love|like|miss|hate|trust|need|see</token><token regexp="yes">me|you|him|us|them|it|that|this</token><marker><token>to</token></marker><or><token regexp="yes">[.!?]</token><token postag="SENT_END"/></or></pattern>
+    <message>Did you mean <suggestion>too</suggestion>?</message><short>too</short></rule>
+  <rule id="PDFFIX_WHOLE" name="hole / whole"><pattern><token regexp="yes">the|a|my|his|her|your|our|their|this</token><marker><token>hole</token></marker><token regexp="yes">day|evening|morning|night|world|time|week|month|year|story|thing|family|life|team|class|book|country|city|weekend|summer|point|group|truth</token></pattern>
+    <message>Did you mean <suggestion>whole</suggestion>?</message><short>whole</short></rule>
+  <rule id="PDFFIX_UNCOUNT" name="no plural"><pattern><token regexp="yes">advices|informations|furnitures|equipments|homeworks|knowledges|luggages|baggages|researches|feedbacks|softwares|hardwares|evidences|traffics|weathers|musics|slangs|machineries|jewelleries|stuffs<exception postag="VBZ"/></token></pattern>
+    <message>This noun has no plural: <suggestion><match no="1" regexp_match="(?i)(.+)s" regexp_replace="$1"/></suggestion></message><short>No plural</short></rule>
+  <rulegroup id="PDFFIX_EVERYONE" name="everyone is">
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">&every;</token><marker><token>are</token></marker></pattern><message>Did you mean <suggestion>is</suggestion>?</message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">&every;</token><marker><token>were</token></marker></pattern><message>Did you mean <suggestion>was</suggestion>?</message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">&every;</token><marker><token>have</token></marker></pattern><message>Did you mean <suggestion>has</suggestion>?</message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">&every;</token><marker><token regexp="yes">don['’]?t?|do</token></marker></pattern><message>Did you mean <suggestion><match no="3" regexp_match="(?i)do(.*)" regexp_replace="does$1"/></suggestion>?</message><short>Agreement</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_EACH_OF" name="each of ... has">
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">each|one|neither|either|every</token><token>of</token><token regexp="yes">the|my|his|her|our|your|their|these|those|its</token><token postag="NNS"/><marker><token>have</token></marker></pattern>
+      <message>The subject is singular: <suggestion>has</suggestion></message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">each|one|neither|either|every</token><token>of</token><token regexp="yes">the|my|his|her|our|your|their|these|those|its</token><token postag="NNS"/><marker><token>are</token></marker></pattern>
+      <message>The subject is singular: <suggestion>is</suggestion></message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">each|one|neither|either|every</token><token>of</token><token regexp="yes">the|my|his|her|our|your|their|these|those|its</token><token postag="NNS"/><marker><token>were</token></marker></pattern>
+      <message>The subject is singular: <suggestion>was</suggestion></message><short>Agreement</short></rule>
+    <rule><pattern><or><token postag="SENT_START"/><token regexp="yes">&conj;</token></or><token regexp="yes">each|one|neither|either|every</token><token>of</token><token regexp="yes">the|my|his|her|our|your|their|these|those|its</token><token postag="NNS"/><marker><token>do</token></marker></pattern>
+      <message>The subject is singular: <suggestion>does</suggestion></message><short>Agreement</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_ONE_OF" name="one of my friends"><pattern><token>one</token><token>of</token><token regexp="yes">the|my|his|her|our|your|their|these|those</token><marker><token postag="NN"><exception postag="NNS|NN:U.*|JJ.*|VB.*" postag_regexp="yes"/><exception regexp="yes">group|team|family|staff|crew|pair|set|couple|class|company|committee</exception></token></marker><token regexp="yes">is|was|has|who|lives|lived|works|worked|came|told|said|gave</token></pattern>
+    <message>"One of" takes a plural: <suggestion><match no="4" postag="NNS"/></suggestion></message><short>Plural</short></rule>
+  <rulegroup id="PDFFIX_INDIRECT" name="indirect question">
+    <rule><antipattern><token regexp="yes">where|when|why|how|what|who</token><token skip="-1"/><token>?</token></antipattern>
+      <pattern><token inflected="yes" regexp="yes">ask|wonder|know|tell|explain</token><token regexp="yes">where|when|why|how|what|who</token><marker><token regexp="yes">is|was|are|were</token><token regexp="yes">I|he|she|it|we|they|you</token></marker></pattern>
+      <message>In an indirect question the subject comes first: <suggestion><match no="4"/> <match no="3"/></suggestion></message><short>Word order</short></rule>
+    <rule><antipattern><token regexp="yes">where|when|why|how|what|who</token><token skip="-1"/><token>?</token></antipattern>
+      <pattern><token inflected="yes" regexp="yes">ask|wonder|know|tell|explain</token><token regexp="yes">me|him|her|us|them|you</token><token regexp="yes">where|when|why|how|what|who</token><marker><token regexp="yes">is|was|are|were</token><token regexp="yes">I|he|she|it|we|they|you</token></marker></pattern>
+      <message>In an indirect question the subject comes first: <suggestion><match no="5"/> <match no="4"/></suggestion></message><short>Word order</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_THERE_IS" name="there are many">
+    <rule><antipattern><token>many</token><token regexp="yes">an?</token></antipattern><pattern><token>there</token><marker><token>is</token></marker><token regexp="yes">many|several|two|three|four|five|six|seven|eight|nine|ten</token></pattern><message>Did you mean <suggestion>are</suggestion>?</message><short>Agreement</short></rule>
+    <rule><antipattern><token>many</token><token regexp="yes">an?</token></antipattern><pattern><token>there</token><marker><token>was</token></marker><token regexp="yes">many|several|two|three|four|five|six|seven|eight|nine|ten</token></pattern><message>Did you mean <suggestion>were</suggestion>?</message><short>Agreement</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_NEWS" name="the news is">
+    <rule><pattern><token>news</token><marker><token>are</token></marker></pattern><message>"News" is singular: <suggestion>is</suggestion></message><short>Agreement</short></rule>
+    <rule><pattern><token>news</token><marker><token>were</token></marker></pattern><message>"News" is singular: <suggestion>was</suggestion></message><short>Agreement</short></rule>
+    <rule><pattern><marker><token>peoples</token></marker><token regexp="yes">are|were|have|who|think|say</token></pattern><message>Did you mean <suggestion>people</suggestion>?</message><short>people</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_ADVERB" name="adverb after a verb">
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>beautiful</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>beautifully</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>bad</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>badly</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>quick</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>quickly</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>slow</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>slowly</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>careful</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>carefully</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>perfect</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>perfectly</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>nice</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>nicely</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>fluent</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>fluently</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>easy</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>easily</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>wonderful</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>wonderfully</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>quiet</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>quietly</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>dangerous</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>dangerously</suggestion></message><short>Adverb</short></rule>
+    <rule><pattern><token regexp="yes">sings?|sang|speaks?|spoke|plays?|played|dances?|danced|drives?|drove|writes?|wrote|works?|worked|runs?|ran|cooks?|cooked|reads?|draws?|drew|sleeps?|slept|behaves?|behaved</token><marker><token>professional</token></marker><or><token regexp="yes">&end;</token><token postag="SENT_END"/></or></pattern><message>Describe a verb with an adverb: <suggestion>professionally</suggestion></message><short>Adverb</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_ED_ING" name="bored / boring">
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>boring</token></marker><token regexp="yes">of|with|by</token></pattern><message>Did you mean <suggestion>bored</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>interesting</token></marker><token regexp="yes">in|by</token></pattern><message>Did you mean <suggestion>interested</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>exciting</token></marker><token regexp="yes">about|to</token></pattern><message>Did you mean <suggestion>excited</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>tiring</token></marker><token regexp="yes">of</token></pattern><message>Did you mean <suggestion>tired</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>confusing</token></marker><token regexp="yes">about|by</token></pattern><message>Did you mean <suggestion>confused</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>disappointing</token></marker><token regexp="yes">with|in|by</token></pattern><message>Did you mean <suggestion>disappointed</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>surprising</token></marker><token regexp="yes">at|by|that</token></pattern><message>Did you mean <suggestion>surprised</suggestion>?</message><short>-ed / -ing</short></rule>
+    <rule><pattern><token regexp="yes">I|we|he|she|they|you</token><token regexp="yes">am|is|are|was|were|get|got|be</token><marker><token>annoying</token></marker><token regexp="yes">with|at|by</token></pattern><message>Did you mean <suggestion>annoyed</suggestion>?</message><short>-ed / -ing</short></rule>
+  </rulegroup>
+  <rulegroup id="PDFFIX_CHILDRENS" name="childrens">
+    <rule><pattern><marker><token regexp="yes">childrens|womens|mens|peoples</token></marker><token postag="VB.*|MD|RB" postag_regexp="yes"/></pattern><message>Already plural: <suggestion><match no="1" regexp_match="(?i)(.+)s" regexp_replace="$1"/></suggestion></message><short>Plural</short></rule>
+    <rule><pattern><marker><token regexp="yes">childrens|womens|mens</token></marker><token postag="NN.*" postag_regexp="yes"/></pattern><message>Did you mean <suggestion><match no="1" regexp_match="(?i)(.+)s" regexp_replace="$1's"/></suggestion>?</message><short>Possessive</short></rule>
+  </rulegroup>
+  <rule id="PDFFIX_THING_WHO" name="the book which"><pattern><token regexp="yes">books?|cars?|houses?|films?|movies?|phones?|computers?|files?|letters?|songs?|projects?|programs?|apps?|tables?|roads?|stories|story|ideas?|problems?|things?|questions?|reports?|pictures?|photos?</token><marker><token>who</token></marker><token postag="PRP|VB.*|MD|DT" postag_regexp="yes"/></pattern>
+    <message>"Who" is for people: <suggestion>that</suggestion> <suggestion>which</suggestion></message><short>which</short></rule>
+  <rule id="PDFFIX_TOO_MANY" name="too many"><pattern><token regexp="yes">is|are|was|were|'s|’s|be|been|am|'re|’re|'m|’m|far</token><marker><token>to</token></marker><token regexp="yes">many|much|few|little|late|early|expensive|cheap|big|small|hot|cold|old|young|short|tall|hard|easy|difficult|tired|busy|heavy|weak|strong|far|noisy|dangerous</token></pattern>
+    <message>Did you mean <suggestion>too</suggestion>?</message><short>too</short></rule>
+  <rulegroup id="PDFFIX_INDIRECT_NOUN" name="indirect question with a noun">
+    <rule><pattern><token inflected="yes" regexp="yes">ask|wonder|tell</token><token regexp="yes">me|him|her|us|them|you</token><token regexp="yes">where|when|why|how|what|who</token><marker><token regexp="yes">is|was|are|were</token><token regexp="yes">my|his|her|our|your|their|the</token><token postag="NN.*" postag_regexp="yes"/></marker><token regexp="yes">\.</token></pattern>
+      <message>In an indirect question the subject comes first: <suggestion><match no="5"/> <match no="6"/> <match no="4"/></suggestion></message><short>Word order</short></rule>
+  </rulegroup>
+</category>
+</rules>

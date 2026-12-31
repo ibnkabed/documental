@@ -1,0 +1,16 @@
+# brought by tools/fetch_parts.py
+/runtime/
+/LanguageTool/
+/fonts/
+/app/build-inputs/
+# made by cargo and tools/build.py
+/app/target/
+/app/bin/
+/build/
+/dist/
+/cloud-artifacts/
+/exports/
+__pycache__/
+*.pyc
+.DS_Store
+.env

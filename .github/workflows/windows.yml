@@ -1,0 +1,83 @@
+name: Windows
+
+# Builds Documental and its installer on a Windows machine, installs it as a user would, uses the real window, keeps a
+# picture of every page, runs the engines' checks and removes it again. The installer and the pictures are its artifacts.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 120
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bring the parts it carries
+        run: python tools/fetch_parts.py
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            app/target
+          key: cargo-windows-${{ hashFiles('app/Cargo.lock') }}
+
+      - name: Build it and its installer
+        shell: pwsh
+        run: |
+          choco install innosetup --no-progress -y
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tools/build.py --package
+
+      - name: Keep the installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: Documental-Setup
+          path: dist/Documental-Setup.exe
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Install it, as a user would
+        shell: pwsh
+        run: |
+          $p = Start-Process dist/Documental-Setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART',"/LOG=$env:RUNNER_TEMP\setup.log" -Wait -PassThru
+          if ($p.ExitCode) { Get-Content "$env:RUNNER_TEMP\setup.log" -Tail 40; exit $p.ExitCode }
+          $to = "$env:LOCALAPPDATA\Programs\IbnKabed\Documental"
+          (Get-Item "$to\documental.exe").VersionInfo | Format-List ProductName, ProductVersion, LegalCopyright
+          "INSTALLED=$to" >> $env:GITHUB_ENV
+
+      - name: Open the window and use it
+        run: python tests/window_check.py "$env:INSTALLED/documental.exe" "$env:INSTALLED/documental-cli.exe" pictures
+
+      - name: Keep the pictures
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pictures-windows
+          path: pictures
+          if-no-files-found: ignore
+
+      - name: The engines' checks
+        if: ${{ !cancelled() }}
+        run: |
+          $env:DOCUMENTAL_CLI = "$env:INSTALLED/documental-cli.exe"
+          python tests/run.py --lanes 3 all
+
+      - name: Remove it, and nothing stays
+        if: ${{ !cancelled() }}
+        shell: pwsh
+        run: |
+          $p = Start-Process "$env:INSTALLED\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait -PassThru
+          Start-Sleep 5
+          if (Test-Path "$env:INSTALLED\documental.exe") { throw "the program stayed" }
+          if (Test-Path HKCU:\Software\Classes\com.ibnkabed.documental.pdf) { throw "its file types stayed" }

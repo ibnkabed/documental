@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Documental
+GenericName=PDF Editor
+Comment=Read, organize, combine, split and secure PDFs
+Exec=documental %U
+TryExec=documental
+Icon=com.ibnkabed.documental
+Terminal=false
+StartupNotify=true
+StartupWMClass=com.ibnkabed.documental
+Categories=Office;Viewer;
+Keywords=pdf;viewer;editor;annotate;sign;forms;merge;split;
+MimeType=application/pdf;
