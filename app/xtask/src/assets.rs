@@ -368,13 +368,13 @@ fn fetch_verified(url: &str, path: &Path, sha256: &str) -> Result<()> {
     Ok(())
 }
 
-/// `cargo xtask models [DIR]`: fetch the OCR models (`kind = "model"`) into `assets/models/` (git-ignored),
+/// `cargo xtask models [DIR]`: fetch the OCR models (`kind = "model"`) into `../models/ocr/`,
 /// where the app and tests look for them. Each comes with its licence (`<file>.LICENCE.txt`), and
 /// `ATTRIBUTION.txt` credits them all, so the release packages can ship the directory as it is.
 pub fn models(args: &[String]) -> Result<()> {
     let root = root();
     let m = load(&root)?;
-    let dir = args.first().map(PathBuf::from).unwrap_or_else(|| root.join("assets/models"));
+    let dir = args.first().map(PathBuf::from).unwrap_or_else(|| root.join("../models/ocr"));
     for p in fetch_all(&m, &dir, "model")? {
         println!("models: {}", p.display());
     }
@@ -434,7 +434,7 @@ pub fn render_markdown(m: &Manifest) -> String {
         );
     }
     s.push_str(&format!(
-        "\n## Downloaded at build time ({})\n\nFonts are fetched by `cargo xtask demo-pdf` into `target/demo-fonts/`, OCR models by `cargo xtask models` into `assets/models/`; each is verified by SHA-256 and never committed.\n\n| File | Title | Author | Licence | Source | Used for |\n|---|---|---|---|---|---|\n",
+        "\n## Downloaded at build time ({})\n\nFonts are fetched by `cargo xtask demo-pdf` into `target/demo-fonts/`, OCR models by `cargo xtask models` into `../models/ocr/`; each is verified by SHA-256.\n\n| File | Title | Author | Licence | Source | Used for |\n|---|---|---|---|---|---|\n",
         m.fetched.len()
     ));
     for f in &m.fetched {
@@ -465,7 +465,7 @@ pub fn render_markdown(m: &Manifest) -> String {
 mod tests {
     use super::*;
 
-    /// The release packages ship assets/models as fetched (#103): every model is credited there.
+    /// The release packages ship models/ocr as fetched (#103): every model is credited there.
     #[test]
     fn models_attribution_credits_every_model() {
         let m = load(&root()).unwrap();

@@ -516,12 +516,12 @@ fn detect_system_lang() -> Lang {
     #[cfg(target_os = "macos")]
     if let Ok(out) = std::process::Command::new("/usr/bin/defaults").args(["read", "-g", "AppleLanguages"]).output()
         && out.status.success()
-        && let Some(l) = first_supported(&String::from_utf8_lossy(&out.stdout))
+        && let Some(l) = first_offered(&String::from_utf8_lossy(&out.stdout))
     {
         return l;
     }
     #[cfg(target_os = "windows")]
-    if let Some(l) = windows_ui_language().as_deref().and_then(first_supported) {
+    if let Some(l) = windows_ui_language().as_deref().and_then(first_offered) {
         return l;
     }
     Lang::EN
@@ -547,10 +547,20 @@ fn windows_ui_language() -> Option<String> {
     (!tags.is_empty()).then(|| tags.join("\n"))
 }
 
-/// The first supported language in a macOS `defaults read` list or Windows UI-culture output.
+/// The languages with a catalog in a macOS `defaults read` list or Windows UI-culture output, in its order.
+fn supported(list: &str) -> impl Iterator<Item = Lang> {
+    list.split(['(', ')', ',', '"', '\n']).map(str::trim).filter(|s| !s.is_empty()).filter_map(lang_from_tag)
+}
+
+/// The first of them this app offers: what Auto opens in.
 #[cfg_attr(not(any(target_os = "macos", target_os = "windows")), allow(dead_code))]
+fn first_offered(list: &str) -> Option<Lang> {
+    supported(list).find(|l| l.offered())
+}
+
+#[cfg(test)]
 fn first_supported(list: &str) -> Option<Lang> {
-    list.split(['(', ')', ',', '"', '\n']).map(str::trim).filter(|s| !s.is_empty()).filter_map(lang_from_tag).find(|l| l.offered())
+    supported(list).next()
 }
 
 /// The first supported language among BCP 47 tags in preference order, as the browser lists them

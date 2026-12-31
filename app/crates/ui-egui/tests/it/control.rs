@@ -977,7 +977,9 @@ fn german_preferences_and_search_keep_command_ids() {
     let selector = ok(&mut h, &c, "ui.inspect", json!({ "query": "English" }));
     let combo = selector["widgets"].as_array().unwrap().iter().find(|w| w["role"] == "ComboBox").expect("language selector");
     ok(&mut h, &c, "ui.click", json!({ "id": combo["id"] }));
-    ok(&mut h, &c, "ui.click", json!({ "label": "Deutsch" }));
+    ok(&mut h, &c, "ui.click", json!({ "label": "العربية" }));
+    assert_eq!(ok(&mut h, &c, "ui.state", json!({}))["language"], "ar");
+    ok(&mut h, &c, "ui.set", json!({ "key": "language", "value": "de" }));
     assert_eq!(ok(&mut h, &c, "ui.state", json!({}))["language"], "de");
     ok(&mut h, &c, "ui.click", json!({ "label": "OK" }));
     for query in ["Dokument teilen", "Split document", "page.split"] {
@@ -1010,7 +1012,7 @@ fn ukrainian_preferences_and_search_keep_command_ids() {
         ok(&mut h, &c, "ui.key", json!({ "key": "Escape" }));
         h.state_mut().palette_query.clear();
     }
-    for (dialog, label) in [("properties", "Властивості документа"), ("protect", "Захистити паролем"), ("about", "Учасники")]
+    for (dialog, label) in [("properties", "Властивості документа"), ("protect", "Захистити паролем"), ("shortcuts", "Клавіатурні скорочення"), ("about", "Copyright (c) 2026 IbnKabed")]
     {
         ok(&mut h, &c, "ui.set", json!({ "key": "dialog", "value": dialog }));
         let found = ok(&mut h, &c, "ui.inspect", json!({ "query": label }));
@@ -1042,7 +1044,7 @@ fn preferences_menu_and_shortcut_allow_switching_interface_languages() {
     h.run_steps(2);
     h.get_by(menu_row("環境設定")).click();
     h.run_steps(2);
-    for (current, next, code) in [("日本語", "English", "en"), ("English", "Українська", "uk"), ("Українська", "日本語", "ja")]
+    for (current, next, code) in [("日本語", "English", "en"), ("English", "العربية", "ar"), ("العربية", "English", "en")]
     {
         let selector = ok(&mut h, &c, "ui.inspect", json!({ "query": current }));
         let combo = selector["widgets"].as_array().unwrap().iter().find(|w| w["role"] == "ComboBox").expect("language selector");
@@ -1050,6 +1052,7 @@ fn preferences_menu_and_shortcut_allow_switching_interface_languages() {
         ok(&mut h, &c, "ui.click", json!({ "label": next }));
         assert_eq!(ok(&mut h, &c, "ui.state", json!({}))["language"], code);
     }
+    ok(&mut h, &c, "ui.set", json!({ "key": "language", "value": "ja" }));
     ok(&mut h, &c, "ui.click", json!({ "label": "OK" }));
     ok(&mut h, &c, "ui.key", json!({ "key": ",", "modifiers": ["command"] }));
     let prefs = ok(&mut h, &c, "ui.inspect", json!({ "query": "表示言語" }));

@@ -4,7 +4,7 @@
 
 Every asset Documental includes, bundles or uses to build its published material, with its author, source and licence. The policy is in [AGENTS.md](AGENTS.md) §1. The machine-readable list, with the SHA-256 of every asset but the translation catalogs, is [ATTRIBUTION.toml](ATTRIBUTION.toml). Licence texts are kept beside the assets and summarised in [NOTICE](NOTICE).
 
-## In this repository (273)
+## In this repository (271)
 
 | Asset | Title | Author | Licence | Source | Used for |
 |---|---|---|---|---|---|
@@ -278,8 +278,6 @@ Every asset Documental includes, bundles or uses to build its published material
 | `assets/icons/pf-send-to-back.svg` | PdfCraft icon "pf-send-to-back" | IbnKabed (drawn for Arrange and Align) | MIT OR Apache-2.0 | Made for Documental | UI icon, embedded via crates/ui-egui/src/icon_data.rs |
 | `assets/tray/blue.ico` | Documental's icon beside the clock (blue) | IbnKabed | MIT OR Apache-2.0 | Made for Documental | The icon beside the clock (crates/host/src/tray.rs) |
 | `assets/tray/green.ico` | Documental's icon beside the clock (green) | IbnKabed | MIT OR Apache-2.0 | Made for Documental | The icon beside the clock (crates/host/src/tray.rs) |
-| `assets/tray/orange.ico` | Documental's icon beside the clock (orange) | IbnKabed | MIT OR Apache-2.0 | Made for Documental | The icon beside the clock (crates/host/src/tray.rs) |
-| `assets/tray/red.ico` | Documental's icon beside the clock (red) | IbnKabed | MIT OR Apache-2.0 | Made for Documental | The icon beside the clock (crates/host/src/tray.rs) |
 | `assets/tray/white.ico` | Documental's icon beside the clock (white) | IbnKabed | MIT OR Apache-2.0 | Made for Documental | The icon beside the clock (crates/host/src/tray.rs) |
 
 ## Compiled in through dependencies (6)
@@ -293,12 +291,14 @@ Every asset Documental includes, bundles or uses to build its published material
 | `epaint_default_fonts` 0.37.0 | `fonts/egui-icons.ttf` | egui icons (monochrome emoji-icon-font subset) | John Slegers | MIT | https://github.com/jslegers/emoji-icon-font | Small special-icon subset embedded by egui default_fonts; retained in FontDefinitions::default(). Provenance: https://github.com/storytold/egui/blob/6d518fc799681571963842f95b55a6b68431b15a/crates/epaint_default_fonts/fonts/egui-icons.txt; complete MIT copyright and permission text in NOTICE. |
 | `hayro-interpret` 0.7.0 | `src/font/generated/metrics.rs` | Standard-14 font metrics and encodings (as Rust tables) (non-visual data, AGENTS.md §1.1) | Adobe (Core 14 AFM metrics, PDF specification encodings); tables by The Hayro Authors | MIT OR Apache-2.0 | ISO 32000-2 Annex D; Adobe Core14 AFM files (via vendored hayro-interpret) | Glyph widths and encodings for non-embedded standard fonts. Non-visual data, allowed by AGENTS.md §1.1 |
 
-## Downloaded at build time (20)
+## Downloaded at build time (22)
 
-Fonts are fetched by `cargo xtask demo-pdf` into `target/demo-fonts/`, OCR models by `cargo xtask models` into `assets/models/`; each is verified by SHA-256 and never committed.
+Fonts are fetched by `cargo xtask demo-pdf` into `target/demo-fonts/`, OCR models by `cargo xtask models` into `../models/ocr/`; each is verified by SHA-256.
 
 | File | Title | Author | Licence | Source | Used for |
 |---|---|---|---|---|---|
+| `text-detection.onnx` | Ocrs text detection model | Robert Knight (ocrs-models; trained on HierText, CC-BY-SA-4.0) | CC-BY-SA-4.0 | https://github.com/robertknight/ocrs/blob/0c826441362a701c55560fefc17bf356b6d1037e/ocrs/examples/download-models.sh (author-published ONNX models; model card: https://huggingface.co/robertknight/ocrs/blob/df0edd170279ab971b53e094c627255a87e1a503/README.md, cc-by-sa-4.0) | Scan & OCR: finds words on page images (cargo xtask models) |
+| `text-recognition.onnx` | Ocrs text recognition model | Robert Knight (ocrs-models; trained on HierText, CC-BY-SA-4.0) | CC-BY-SA-4.0 | https://github.com/robertknight/ocrs/blob/0c826441362a701c55560fefc17bf356b6d1037e/ocrs/examples/download-models.sh (author-published ONNX models; model card: https://huggingface.co/robertknight/ocrs/blob/df0edd170279ab971b53e094c627255a87e1a503/README.md, cc-by-sa-4.0) | Scan & OCR: reads the words it finds (cargo xtask models) |
 | `PlayfairDisplay[wght].ttf` | Playfair Display | The Playfair Display Project Authors (Claus Eggers Sørensen) | OFL-1.1 | https://github.com/google/fonts/tree/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay | Showcase PDF (cargo xtask demo-pdf) |
 | `PlayfairDisplay-Italic[wght].ttf` | Playfair Display Italic | The Playfair Display Project Authors (Claus Eggers Sørensen) | OFL-1.1 | https://github.com/google/fonts/tree/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay | Showcase PDF (cargo xtask demo-pdf) |
 | `EBGaramond[wght].ttf` | EB Garamond | The EB Garamond Project Authors (Georg Duffner, Octavio Pardo) | OFL-1.1 | https://github.com/google/fonts/tree/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ebgaramond | Showcase PDF (cargo xtask demo-pdf) |

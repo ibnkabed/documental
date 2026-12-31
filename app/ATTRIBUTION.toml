@@ -2523,6 +2523,32 @@ usage = "Glyph widths and encodings for non-embedded standard fonts. Non-visual 
 sha256 = "2ec9e608573eda459de1e1d9bda3bb494315e36bee885acc88912a11fe0caa41"
 
 [[fetched]]
+file = "text-detection.onnx"
+url = "https://ocrs-models.s3-accelerate.amazonaws.com/text-detection.onnx"
+title = "Ocrs text detection model"
+author = "Robert Knight (ocrs-models; trained on HierText, CC-BY-SA-4.0)"
+source = "https://github.com/robertknight/ocrs/blob/0c826441362a701c55560fefc17bf356b6d1037e/ocrs/examples/download-models.sh (author-published ONNX models; model card: https://huggingface.co/robertknight/ocrs/blob/df0edd170279ab971b53e094c627255a87e1a503/README.md, cc-by-sa-4.0)"
+licence = "CC-BY-SA-4.0"
+licence_url = "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt"
+licence_sha256 = "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+kind = "model"
+usage = "Scan & OCR: finds words on page images (cargo xtask models)"
+sha256 = "a917b23dbd9524b465df7e922641b3ff2981623df4ded5a0234004ef2fee7cfe"
+
+[[fetched]]
+file = "text-recognition.onnx"
+url = "https://ocrs-models.s3-accelerate.amazonaws.com/text-recognition.onnx"
+title = "Ocrs text recognition model"
+author = "Robert Knight (ocrs-models; trained on HierText, CC-BY-SA-4.0)"
+source = "https://github.com/robertknight/ocrs/blob/0c826441362a701c55560fefc17bf356b6d1037e/ocrs/examples/download-models.sh (author-published ONNX models; model card: https://huggingface.co/robertknight/ocrs/blob/df0edd170279ab971b53e094c627255a87e1a503/README.md, cc-by-sa-4.0)"
+licence = "CC-BY-SA-4.0"
+licence_url = "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt"
+licence_sha256 = "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+kind = "model"
+usage = "Scan & OCR: reads the words it finds (cargo xtask models)"
+sha256 = "86c145c2edb96c8caed5b1ebb8f44d706408922211451c309c625157dd6061c5"
+
+[[fetched]]
 file = "PlayfairDisplay[wght].ttf"
 url = "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf"
 title = "Playfair Display"
@@ -3282,28 +3308,6 @@ licence_file = "assets/app-icon/LICENSE.txt"
 kind = "icon"
 usage = "The icon beside the clock (crates/host/src/tray.rs)"
 sha256 = "d897625167abfbbfff6f1ff115c11e82a4de3ef39c4275815c3bf61e131dbe13"
-
-[[asset]]
-path = "assets/tray/orange.ico"
-title = "Documental's icon beside the clock (orange)"
-author = "IbnKabed"
-source = "Made for Documental"
-licence = "MIT OR Apache-2.0"
-licence_file = "assets/app-icon/LICENSE.txt"
-kind = "icon"
-usage = "The icon beside the clock (crates/host/src/tray.rs)"
-sha256 = "11f65679b4d7fe6c1384e9d9ebae026acf976307bb5050d02c8a3687044a1d54"
-
-[[asset]]
-path = "assets/tray/red.ico"
-title = "Documental's icon beside the clock (red)"
-author = "IbnKabed"
-source = "Made for Documental"
-licence = "MIT OR Apache-2.0"
-licence_file = "assets/app-icon/LICENSE.txt"
-kind = "icon"
-usage = "The icon beside the clock (crates/host/src/tray.rs)"
-sha256 = "6bc90b0a46b9174b006af16ed5c03c9bafde8bb92c2b046caa15e5cd8c89c624"
 
 [[asset]]
 path = "assets/tray/white.ico"

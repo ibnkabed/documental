@@ -80,6 +80,15 @@ fn macos_language_list_is_parsed() {
     assert_eq!(first_supported("("), None);
 }
 
+/// Auto opens in the first of the system's languages the app offers, and passes over those it does not.
+#[test]
+fn auto_opens_only_in_an_offered_language() {
+    assert_eq!(first_offered("(\n    \"ja-JP\",\n    \"ar-SA\",\n    \"en-US\"\n)\n"), Lang::from_code("ar"));
+    assert_eq!(first_offered("fr-FR\r\nen-US"), Some(Lang::EN));
+    assert_eq!(first_offered("ar-EG\r\nen-US"), Lang::from_code("ar"));
+    assert_eq!(first_offered("de-DE\r\nru-RU"), None);
+}
+
 /// #2954: the web build's Auto language follows the browser's preferred languages in order,
 /// skipping ones without a catalog, and is English only when none is supported.
 #[test]

@@ -146,14 +146,14 @@ mod tests {
     use super::*;
 
     #[test]
-    fn a_measure_is_told_in_the_owners_words() {
+    fn a_measure_is_told_in_words() {
         let v =
             json!({ "figure": "99.4%", "properties": { "typeface": "99.4%" }, "pages": [1, 2, 3, 7], "unmeasured": [9], "count": 12, "scans": 0 });
         let c = Closeness::read(&v).unwrap();
-        assert_eq!(c.title(), "مطابق 99.4%");
+        assert_eq!(c.title(), "Match 99.4%");
         assert_eq!(c.lines.len(), PROPERTIES.len());
-        assert!(c.lines.contains(&"شكل الخط: 99.4%".to_string()) && c.lines.contains(&"الصور: 100%".to_string()));
-        assert!(c.pages.contains("1-3، 7") && c.pages.contains("9"));
+        assert!(c.lines.contains(&"Typeface: 99.4%".to_string()) && c.lines.contains(&"Pictures: 100%".to_string()));
+        assert!(c.pages.contains("1-3, 7") && c.pages.contains("9"));
         assert_eq!(Closeness::read(&Value::Null), None);
     }
 
