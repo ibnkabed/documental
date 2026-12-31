@@ -32,7 +32,7 @@ fn nothing_in_the_app_links_to_the_web() {
 fn the_about_dialog_names_the_owner_and_the_licence() {
     let h = harness(|app| app.dialog = Some(Dialog::About));
     assert!(h.query_by_label_contains("IbnKabed").is_some());
-    assert!(h.query_by_label_contains("GNU AGPL 3.0").is_some_and(|n| n.label().or(n.value()).is_some_and(|t| t.contains("PdfCraft"))));
+    assert!(h.query_by_label_contains("GNU AGPL 3.0. The editor is built on PdfCraft").is_some());
     for label in ["Contributors", "Models", "open-source PDF application"] {
         assert!(h.query_by_label_contains(label).is_none(), "{label}");
     }
