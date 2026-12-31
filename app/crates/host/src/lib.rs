@@ -88,5 +88,27 @@ pub fn leave(code: u32) {
         let _ = windows::Win32::System::Threading::TerminateProcess(windows::Win32::System::Threading::GetCurrentProcess(), code);
     }
     #[cfg(not(windows))]
-    std::process::exit(i32::try_from(code).unwrap_or(1));
+    // SAFETY: ends this process alone; nothing runs after it.
+    unsafe {
+        _exit(i32::try_from(code).unwrap_or(1));
+    }
+}
+
+#[cfg(not(windows))]
+unsafe extern "C" {
+    fn _exit(code: i32) -> !;
+    fn atexit(run: extern "C" fn()) -> i32;
+}
+
+/// macOS closes an app through `exit`, which runs the libraries' shutdown code that `leave` avoids. What is
+/// registered last runs first, so this is asked for after each task of the engines: they may have loaded more.
+pub(crate) fn leave_at_exit() {
+    #[cfg(not(windows))]
+    {
+        extern "C" fn end() {
+            leave(0);
+        }
+        // SAFETY: `end` is a plain function that lives as long as the program.
+        let _ = unsafe { atexit(end) };
+    }
 }

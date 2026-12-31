@@ -157,7 +157,7 @@ def main():
         w.ask("ui.set", key="theme", value="dark")
         w.picture("12-dark")
         w.ask("ui.quit")
-        check("it closes when told", w_closed(app), "still running")
+        check("it closes when told", w_closed(app), f"exit code {app.poll()}")
     except Exception as e:      # the pictures and what passed are still worth having
         check("the window answers to the end", False, f"{type(e).__name__}: {e}\n" + (room / "window.log").read_text(encoding="utf-8", errors="replace")[-1500:])
     finally:
@@ -169,8 +169,7 @@ def main():
 
 def w_closed(app):
     try:
-        app.wait(20)
-        return True
+        return app.wait(20) == 0        # a crash while it closes is not closing
     except subprocess.TimeoutExpired:
         return False
 

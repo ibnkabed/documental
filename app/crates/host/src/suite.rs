@@ -223,7 +223,7 @@ impl Teller {
 /// The engine's message, in the window's language.
 pub fn call(function: &str, args: &Value, tell: Arc<dyn Fn(&str) + Send + Sync>) -> Result<Value, String> {
     let (function, args) = (function.to_string(), args.to_string());
-    std::thread::Builder::new()
+    let answer = std::thread::Builder::new()
         .name(format!("engine-{function}"))
         .stack_size(STACK)
         .spawn(move || {
@@ -236,7 +236,9 @@ pub fn call(function: &str, args: &Value, tell: Arc<dyn Fn(&str) + Send + Sync>)
         })
         .map_err(|e| e.to_string())?
         .join()
-        .map_err(|_| "the engine stopped".to_string())?
+        .map_err(|_| "the engine stopped".to_string());
+    crate::leave_at_exit();
+    answer?
         .and_then(|answer| serde_json::from_str::<Value>(&answer).map_err(|e| e.to_string()))
         .and_then(|answer| match answer.get("error").and_then(Value::as_str) {
             Some(message) => Err(message.to_string()),

@@ -282,6 +282,10 @@ fn end_now(result: eframe::Result) -> eframe::Result {
     if result.is_ok() {
         let _ = winsafe::HPROCESS::GetCurrentProcess().TerminateProcess(0);
     }
+    #[cfg(not(windows))]
+    if result.is_ok() {
+        documental_host::leave(0);
+    }
     result
 }
 
