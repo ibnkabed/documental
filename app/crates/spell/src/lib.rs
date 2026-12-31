@@ -1,8 +1,8 @@
 //! documental-spell — misspelled words in text being edited, found by
 //! the operating system's own spell checker: on Windows its Spell Checking API, with the
 //! dictionaries of the languages installed (English and Arabic on the user's machine). Arabic
-//! script runs are checked in Arabic, the rest in English. Elsewhere, or when a language is not
-//! installed, nothing is reported. Grammar ([`grammar`]) comes from the checker the program carries.
+//! script runs are checked in Arabic, the rest in English. When a language is not
+//! installed ([`speaks`]) nothing is reported here, and the checker the program carries spells it too. Grammar ([`grammar`]) comes from the checker the program carries.
 //! Nothing leaves the machine.
 
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
@@ -38,6 +38,12 @@ fn runs(text: &str) -> Vec<(Range<usize>, bool)> {
         }
     }
     out
+}
+
+/// Whether this computer has a speller for the language (`ar` or `en`).
+#[must_use]
+pub fn speaks(language: &str) -> bool {
+    imp::speaks(if language.starts_with("ar") { "ar-SA" } else { "en-US" })
 }
 
 /// The byte ranges of `text` the spell checker marks as misspelled, in order.
@@ -140,6 +146,10 @@ mod imp {
         })
     }
 
+    pub(super) fn speaks(language: &'static str) -> bool {
+        checker(language).is_some()
+    }
+
     pub(super) fn suggest(word: &str, language: &'static str) -> Vec<String> {
         let Some(checker) = checker(language) else { return Vec::new() };
         let mut out = Vec::new();
@@ -232,6 +242,10 @@ mod imp {
         out
     }
 
+    pub(super) fn speaks(language: &'static str) -> bool {
+        documental_mac::speaks(language)
+    }
+
     pub(super) fn suggest(word: &str, language: &'static str) -> Vec<String> {
         documental_mac::suggestions(word, language)
     }
@@ -241,6 +255,10 @@ mod imp {
 mod imp {
     pub(super) fn check(_text: &str, _language: &'static str) -> Vec<std::ops::Range<usize>> {
         Vec::new()
+    }
+
+    pub(super) fn speaks(_language: &'static str) -> bool {
+        false
     }
 
     pub(super) fn suggest(_word: &str, _language: &'static str) -> Vec<String> {

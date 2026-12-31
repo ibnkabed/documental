@@ -113,7 +113,10 @@ def complete(pdf, faces, timeout=300, extra=None):
 # its line breaks
 METRIC_TWINS = {"calibri": "Carlito", "cambria": "Caladea", "arial": "Arimo", "helvetica": "Arimo",
                 "timesnewroman": "Tinos", "times": "Tinos", "couriernew": "Cousine", "courier": "Cousine",
-                "liberationsans": "Arimo", "liberationserif": "Tinos"}
+                "liberationsans": "Arimo", "liberationserif": "Tinos",
+                # the free faces most programs write for Helvetica, Times and Courier
+                "nimbussans": "Arimo", "nimbussansl": "Arimo", "nimbusroman": "Tinos", "nimbusromanno9l": "Tinos",
+                "nimbusmonops": "Cousine", "nimbusmonl": "Cousine"}
 MAX_PAGES = 12   # the user's papers are a few pages, ten at most
 SUBSET_TAG = re.compile(r"^[A-Z]{6}\+")
 

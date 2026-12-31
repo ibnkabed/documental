@@ -13,6 +13,8 @@ use std::time::Duration;
 
 /// Without a text for this long, the checkers' memory is given back.
 const REST: Duration = Duration::from_secs(15 * 60);
+/// LanguageTool's spellers: silent where the computer's own speller has the language, at work where it has not.
+const SPELLERS: [&str; 3] = ["HUNSPELL_RULE_AR", "MORFOLOGIK_RULE_EN_US", "MORFOLOGIK_RULE_EN_GB"];
 /// LanguageTool's own rules that mark right text, one a line (`grammar\off.txt`).
 const OFF: &str = "off.txt";
 
@@ -165,7 +167,8 @@ fn checker(env: &mut JNIEnv, tool: &Path, language: &str) -> jni::errors::Result
         env.call_method(&made, "activateLanguageModelRules", "(Ljava/io/File;)V", &[JValue::Object(&file)])?;
     }
     let off = tool.parent().and_then(|p| std::fs::read_to_string(p.join("grammar").join(OFF)).ok()).unwrap_or_default();
-    for rule in off.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
+    let spells = documental_spell::speaks(language);
+    for rule in off.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#') && (spells || !SPELLERS.contains(l))) {
         let rule = env.new_string(rule)?;
         env.call_method(&made, "disableRule", "(Ljava/lang/String;)V", &[JValue::Object(&rule)])?;
         env.delete_local_ref(rule)?;

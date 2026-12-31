@@ -258,7 +258,7 @@ def setup_rust(env):
 def run_uses(step, ctx, env):
     action = step["uses"].split("@")[0]
     opts = step.get("with") or {}
-    if action in ("actions/checkout", "actions/cache"):         # the platform has already checked the source out
+    if action in ("actions/checkout", "actions/cache", "actions/cache/restore", "actions/cache/save"):         # the platform has already checked the source out
         return True
     if action == "actions/upload-artifact":
         return upload(opts, ctx, env)

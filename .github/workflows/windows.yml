@@ -24,7 +24,7 @@ jobs:
       - name: Bring the parts it carries
         run: python tools/fetch_parts.py
 
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cargo/registry
@@ -38,6 +38,16 @@ jobs:
           choco install innosetup --no-progress -y
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python tools/build.py --package
+
+      - name: Keep what was built for the next run
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            app/target
+          key: cargo-windows-${{ hashFiles('app/Cargo.lock') }}
 
       - name: Keep the installer
         uses: actions/upload-artifact@v4

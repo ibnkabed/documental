@@ -8,6 +8,7 @@ The parts it carries come first, with tools/fetch_parts.py. Windows needs Rust, 
 Inno Setup 6; a Mac needs Rust and Xcode.
 """
 import argparse
+import json
 import os
 import plistlib
 import re
@@ -64,6 +65,13 @@ def parts(to):
         shutil.copy2(f, licences / f"OFL-{f.parent.name}.txt")
 
 
+def described(cli):
+    """The built program describes its own fonts, so no computer of a user spends a minute on it."""
+    subprocess.run([cli, "engine", "script", json.dumps({"path": str(HOME / "tools/describe_fonts.py"), "argv": []})],
+                   env={**os.environ, "DOCUMENTAL_DATA": str(OUT / "describe-data")}, check=True)
+    shutil.rmtree(OUT / "describe-data", ignore_errors=True)
+
+
 def windows():
     to = OUT / "Documental"
     shutil.rmtree(to, ignore_errors=True)
@@ -73,6 +81,7 @@ def windows():
         shutil.copy2(APP / "target/release" / exe, to / exe)
     for dll in WITH_PROGRAM:
         shutil.copy2(HOME / "runtime/python" / dll, to / dll)
+    described(to / "documental-cli.exe")
     return to
 
 
@@ -85,6 +94,7 @@ def mac():
     parts(inside / "Resources")
     for name, exe in (("documental", "Documental"), ("documental-cli", "documental-cli")):
         shutil.copy2(APP / "target/release" / name, inside / "MacOS" / exe)
+    described(inside / "MacOS/documental-cli")
     text = (APP / "packaging/macos/Info.plist.in").read_text(encoding="utf-8")
     sha = subprocess.run(["git", "-C", HOME, "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     (inside / "Info.plist").write_text(text.replace("@SHORT_VERSION@", VERSION.split("-")[0]).replace("@VERSION@", VERSION).replace("@BUILD_SHA@", sha), encoding="utf-8")

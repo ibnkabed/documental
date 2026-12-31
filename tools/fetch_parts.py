@@ -5,7 +5,7 @@
 
     runtime/python       Python 3.12 and requirements.txt
     runtime/llama        llama.cpp, and its door built from app/native/llm/shim.c
-    runtime/tesseract    Tesseract and its English data (Windows; a Mac reads with Apple's own reader)
+    runtime/tesseract    Tesseract and its English and Arabic data (Windows; a Mac reads with Apple's own reader)
     LanguageTool         LanguageTool 6.6 on its own Java, with the rules of grammar/
     fonts                the open font families, from this repository's branch `fonts`
     app/build-inputs     craft-fonts, whose faces the window is built with
@@ -48,6 +48,7 @@ PARTS = {
         "java": (JAVA + "aarch64_mac_hotspot_21.0.13.1_2.tar.gz", "848feb1906c7de79de4f8391636042193fbd46eff86e26299506c4656f62c260"),
     },
 }
+ARABIC_READER = ("https://github.com/tesseract-ocr/tessdata_best/raw/4.1.0/ara.traineddata", "ab9d157d8e38ca00e7e39c7d5363a5239e053f5b0dbdb3167dde9d8124335896")
 LANGUAGETOOL = ("https://languagetool.org/download/LanguageTool-6.6.zip", "53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631")
 KEPT_LANGUAGES = ("ar", "en")
 OTHER_LANGUAGES = ("asturian-pos-dict", "catalan-pos-dict", "dutch-pos-dict", "french-pos-dict", "german-pos-dict", "hanlp", "languagetool-ga-dicts",
@@ -56,7 +57,7 @@ OTHER_LANGUAGES = ("asturian-pos-dict", "catalan-pos-dict", "dutch-pos-dict", "f
 MARKS = {
     "python": ("runtime/python/lib/libpython3.12.dylib" if MAC else "runtime/python/python312.dll", ("runtime/python/lib/python3.12" if MAC else "runtime/python/Lib") + "/site-packages/pymupdf"),
     "llama": ("runtime/llama/libdocumental-llm.dylib" if MAC else "runtime/llama/documental-llm.dll",),
-    "tesseract": () if MAC else ("runtime/tesseract/libtesseract-5.dll", "runtime/tesseract/eng.traineddata"),
+    "tesseract": () if MAC else ("runtime/tesseract/libtesseract-5.dll", "runtime/tesseract/eng.traineddata", "runtime/tesseract/ara.traineddata"),
     "languagetool": ("LanguageTool/languagetool-server.jar", "LanguageTool/jre/release" if not MAC else "LanguageTool/jre/Contents/Home/release"),
     "fonts": ("fonts/fonts.json", "fonts/Amiri"),
     "craft-fonts": ("app/build-inputs/craft-fonts/fonts/manifest.txt",),
@@ -178,6 +179,7 @@ def tesseract(tmp):
     for name in TESSERACT_FILES:
         shutil.copy2(next(where.rglob(name)), to / name)
     shutil.copy2(next(where.rglob("LICENSE*")), to / "LICENSE")
+    shutil.copy2(fetched(*ARABIC_READER, tmp), to / "ara.traineddata")     # for a Windows with no Arabic language pack
 
 
 TESSERACT_FILES = (

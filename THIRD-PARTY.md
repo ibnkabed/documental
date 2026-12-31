@@ -12,7 +12,7 @@ Documental itself is under the [GNU AGPL 3.0 or later](LICENSE). It carries the 
 | [Python 3.12](https://www.python.org) | runs the engines | PSF-2.0 |
 | [LanguageTool 6.6](https://languagetool.org) | grammar | LGPL-2.1 or later |
 | [Eclipse Temurin 21](https://adoptium.net) | runs LanguageTool | GPL-2.0 with the Classpath Exception |
-| [Tesseract 5.4](https://github.com/tesseract-ocr/tesseract) (Windows) | reads printed text | Apache-2.0 |
+| [Tesseract 5.4](https://github.com/tesseract-ocr/tesseract) (Windows), with its English data and the Arabic data of [tessdata_best](https://github.com/tesseract-ocr/tessdata_best) | reads printed text | Apache-2.0 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | runs the language models | MIT |
 | [OpenVINO](https://github.com/openvinotoolkit/openvino) and GenAI | runs the speech model | Apache-2.0 |
 | [ONNX Runtime](https://github.com/microsoft/onnxruntime) | runs the picture models | MIT |

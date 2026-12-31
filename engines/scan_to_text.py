@@ -72,14 +72,28 @@ def tidy(text):
 _lacks = set()     # the languages this system's reader does not have
 
 
+def _carried(png, lang):
+    """The words as the reader the app carries (Tesseract, on Windows) reads them; None when it has no data for the language."""
+    import rebuild
+    data = {"ar-SA": "ara", "en-US": "eng"}[lang]
+    if not (rebuild.TESSERACT / rebuild.TESSERACT_FILE).exists() or not (rebuild.TESSERACT / f"{data}.traineddata").exists():
+        return None
+    img = cv2.imdecode(np.fromfile(str(png), np.uint8), cv2.IMREAD_COLOR)
+    return [{**w, "text": tidy(w["text"])} for w in rebuild.tesseract_words(img, None, 0, data)]
+
+
 def ocr(png, lang):
-    """The words of a picture in one language, by the system's own reader; none when it lacks the language."""
+    """The words of a picture in one language, by the system's own reader, or by the one the app carries when the
+    system's lacks the language (Windows without an Arabic language pack reads no Arabic)."""
     import documental   # the program itself: the reader runs inside it
     try:
         data = json.loads(documental.ocr(str(png), lang))
     except RuntimeError as e:
         if "language not installed" not in str(e):
             raise
+        read = _carried(png, lang)
+        if read is not None:
+            return read
         _lacks.add(lang)
         if {"ar-SA", "en-US"} <= _lacks:
             raise SystemExit(say("This computer reads no text in pictures yet: add English or Arabic with its text recognition in your system's language settings")) from None

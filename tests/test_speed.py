@@ -20,7 +20,10 @@ class Alone(unittest.TestCase):
         out = re.compile(r"^\s*(?:import|from) (?:subprocess|socket|urllib|http|requests|httpx|multiprocessing)\b"
                          r"|os\.(?:system|startfile|spawn|popen)|https?://127", re.M)
         for f in ENGINES.glob("*.py"):
-            self.assertIsNone(out.search(f.read_text(encoding="utf-8")), f.name)
+            text = f.read_text(encoding="utf-8")
+            if f.name == "models.py":     # the one door out: a model the user presses Download for
+                text = re.sub(r"^import urllib\.(?:error|request)$", "", text, flags=re.M)
+            self.assertIsNone(out.search(text), f.name)
 
     def test_one_rapidocr(self):
         self.assertIs(photo_to_table.rapid_reader(), photo_to_table.rapid_reader())

@@ -8,6 +8,7 @@ control channel (documental --control), so nothing else on the screen is touched
 import base64
 import json
 import os
+import re
 import socket
 import subprocess
 import sys
@@ -114,7 +115,7 @@ def main():
         w.picture("02-pdf")
         w.ask("ui.set", key="mode", value="edit")
         check("editing makes its own copy", w.until(lambda: any("editable" in (d["name"] or "") for d in w.state()["documents"]), 90), w.state()["documents"])
-        check("and says how close it is", w.until(lambda: w.has("%"), 60))
+        check("and says how close it is", w.until(lambda: any(re.match(r"Match \d", str(x.get("label") or "")) for x in w.labels("Match")), 60))
         w.picture("03-edit")
         check("the original stays as it was", report.exists() and (files / "Harbour Garden report - editable.pdf").exists(), list(files.iterdir()))
 
@@ -127,19 +128,31 @@ def main():
         w.picture("05-picture")
 
         w.ask("ui.set", key="home", value="on")
-        for name, card, holds in (("06-pdf-tools", "PDF tools", "Merge"), ("07-picture-tools", "Picture tools", "Crop"), ("08-signature", "My signature", "signature"),
-                                  ("09-translate", "Translate a file", "Download")):
+        for name, card, holds in (("06-pdf-tools", "PDF tools", "Merge"), ("07-picture-tools", "Picture tools", "Crop"), ("08-translate-file", "Translate a file", "Choose files")):
             ok = w.press(card) and w.until(lambda: w.has(holds), 20)
             check(f"“{card}” opens", ok, [x.get("label") for x in w.labels()][:80])
             w.picture(name)
             w.ask("ui.key", key="Escape")
             time.sleep(0.5)
             w.ask("ui.set", key="home", value="on")
+        # on a file: from Home these two would ask Windows or macOS for one, in a window of the system's own
+        w.ask("ui.open", path=str(report))
+        w.until(lambda: w.has("My signature…"), 20)
+        check("the signature opens on a file", w.press("My signature…") and w.until(lambda: w.has("Add a signature") or w.has("signature picture"), 20), [x.get("label") for x in w.labels()][-60:])
+        w.picture("08-signature")
+        w.ask("ui.key", key="Escape")
+        time.sleep(0.5)
+        check("a task that needs a model offers it", w.press("Translate…") and w.until(lambda: w.has("Into"), 20) and w.press("Start") and w.until(lambda: w.has("Download"), 60),
+              [x.get("label") for x in w.labels()][-60:])
+        w.picture("09-translate")
+        w.ask("ui.key", key="Escape")
+        time.sleep(0.5)
+        w.ask("ui.set", key="home", value="on")
         w.ask("ui.set", key="language", value="ar")
         check("Arabic, from right to left", w.until(lambda: w.has("أدوات PDF"), 20), [x.get("label") for x in w.labels()][:60])
         w.picture("10-home-arabic")
         w.ask("ui.open", path=str(files / "تقرير الحديقة.pdf"))
-        w.until(lambda: "تقرير" in str(w.state()["documents"][-1]["name"]), 60)
+        check("an Arabic file with an Arabic name opens", w.until(lambda: "تقرير" in str(w.state()["documents"][-1]["name"]), 60), {k: w.state()[k] for k in ("documents", "pending_opens")})
         w.picture("11-pdf-arabic")
         w.ask("ui.set", key="theme", value="dark")
         w.picture("12-dark")

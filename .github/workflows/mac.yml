@@ -29,10 +29,28 @@ jobs:
       - name: Bring the parts it carries
         run: python3 tools/fetch_parts.py
 
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            app/target
+          key: cargo-mac-${{ hashFiles('app/Cargo.lock') }}
+
       - name: Build the app and its disk image
         run: |
           export PATH="$PATH:$HOME/.cargo/bin"
           python3 tools/build.py --package
+
+      - name: Keep what was built for the next run
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            app/target
+          key: cargo-mac-${{ hashFiles('app/Cargo.lock') }}
 
       - name: Check the version inside the app
         run: python3 ci/version_guard.py verify build/Documental.app/Contents/Info.plist Desktop

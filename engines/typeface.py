@@ -53,6 +53,16 @@ def _describe(path, ours):
     return out
 
 
+DESCRIBED = "faces.json"     # in the library itself, written when the app is built: a first file waits for none of it
+
+
+def describe_library():
+    """The library's faces described once and kept beside it, so no computer of a user does it."""
+    out = {f"{f.parent.name}/{f.name}|{f.stat().st_size}": [list(x.__dict__.values())[2:] for x in _describe(f, True)] for f in sorted(LIBRARY.glob("*/*.ttf"))}
+    (LIBRARY / DESCRIBED).write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    return len(out)
+
+
 def _cache():
     import suite
     return suite.data_dir() / "faces.json"
@@ -69,9 +79,17 @@ def faces():
         known = json.loads(_cache().read_text(encoding="utf-8"))
     except (OSError, ValueError):
         pass
+    try:
+        carried = json.loads((LIBRARY / DESCRIBED).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        carried = {}
     out, fresh, changed = [], {}, False
     for f, ours in files:
         st = f.stat()
+        told = carried.get(f"{f.parent.name}/{f.name}|{st.st_size}") if ours else None
+        if told is not None:
+            out += [Face(str(f), i, *v) for i, v in enumerate(told)]
+            continue
         key = f"{f}|{int(st.st_mtime)}|{st.st_size}"
         if key not in known:
             changed = True

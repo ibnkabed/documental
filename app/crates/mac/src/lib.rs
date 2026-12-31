@@ -115,6 +115,13 @@ fn dictionary(checker: &NSSpellChecker, language: &str) -> Option<Retained<NSStr
     name.or_else(|| known.into_iter().find(|k| k.split('_').next() == Some(primary))).map(|n| NSString::from_str(&n))
 }
 
+/// Whether the system has a dictionary for the language.
+#[must_use]
+pub fn speaks(language: &str) -> bool {
+    // SAFETY: the shared checker is only asked for its list of languages.
+    autoreleasepool(|_| unsafe { dictionary(&NSSpellChecker::sharedSpellChecker(), language).is_some() })
+}
+
 /// The misspelled words of `text`, as places in UTF-16 units; nothing when the language has no dictionary.
 #[must_use]
 pub fn misspelled(text: &str, language: &str) -> Vec<Range<usize>> {

@@ -671,7 +671,7 @@ TESSERACT = HERE.parent / "runtime" / "tesseract"
 TESSERACT_FILE = "libtesseract.dylib" if places.MAC else "libtesseract-5.dll"
 
 
-def _tesseract_tsv(img):
+def _tesseract_tsv(img, language="eng"):
     """Tesseract's table for the picture, from its library inside this process."""
     import ctypes as c
     if places.WINDOWS:
@@ -688,8 +688,8 @@ def _tesseract_tsv(img):
     lib.TessDeleteText.argtypes = lib.TessBaseAPIDelete.argtypes = [c.c_void_p]
     api = lib.TessBaseAPICreate()
     try:
-        if lib.TessBaseAPIInit3(api, str(TESSERACT).encode("utf-8"), b"eng"):
-            raise OSError("tesseract: its English data did not load")
+        if lib.TessBaseAPIInit3(api, str(TESSERACT).encode("utf-8"), language.encode()):
+            raise OSError(f"tesseract: its data for {language} did not load")
         lib.TessBaseAPISetVariable(api, b"debug_file", os.devnull.encode())
         lib.TessBaseAPISetPageSegMode(api, 3)
         rgb = np.ascontiguousarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
@@ -705,13 +705,13 @@ def _tesseract_tsv(img):
         lib.TessBaseAPIDelete(api)
 
 
-def tesseract_words(img, tmp, n):
-    """Tesseract's English words on the page, each with its box: the third reader, read on the page before cleaning. [] when it is missing, then Latin words
+def tesseract_words(img, tmp, n, language="eng"):
+    """Tesseract's words (English unless told) on the page, each with its box: the third reader, read on the page before cleaning. [] when it is missing, then Latin words
     are checked by Windows and RapidOCR alone."""
     if not (TESSERACT / TESSERACT_FILE).exists():
         return []
     try:
-        out = _tesseract_tsv(img)
+        out = _tesseract_tsv(img, language)
     except (OSError, AttributeError) as e:
         print(f"third reader left out: {e}")
         return []
