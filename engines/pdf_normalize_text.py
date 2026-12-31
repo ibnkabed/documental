@@ -654,6 +654,9 @@ def font_files():
 def font_of(path):
     """(postscript-style name without spaces, pymupdf.Font) of one of those files; None when it is no text face."""
     try:
+        # read whole first: MuPDF asks the disk for a face in small pieces, and on a computer that has not opened
+        # them since it started the installed fonts took a minute (measured; two or three seconds this way)
+        Path(path).read_bytes()
         f = pymupdf.Font(fontfile=str(path))
     except Exception:
         return None
