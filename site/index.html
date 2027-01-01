@@ -95,6 +95,9 @@ nav a:hover, nav button:hover { background: var(--paper); color: var(--green); }
 .photo .made img { object-fit: contain; padding: 5%; filter: drop-shadow(0 12px 18px #06251940); }
 figcaption { margin-top: 12px; font-size: 16px; color: var(--soft); } figcaption b { color: var(--ink); }
 
+.film { padding-bottom: 0; }
+.frame { margin-top: 32px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--deep); }
+.frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 .work { background: var(--gold); color: var(--deep); }
 .sets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 60px); margin-top: 38px; }
 .sets ul { list-style: none; margin: 10px 0 0; padding: 0; }
@@ -196,6 +199,11 @@ footer p + p { margin-top: 8px; }
     <li style="--c:#d2622a"><b><bdi>PowerPoint</bdi></b><span class="en">Correct a slide without rebuilding it</span><span class="ar">صحّح شريحة دون إعادة بنائها</span></li>
     <li style="--c:#7a4fb5"><b><span class="en" style="all:unset">Pictures</span><span class="ar" style="all:unset">الصور</span></b><span class="en">Edit the words inside a picture, in its own font</span><span class="ar">حرّر الكلام داخل الصورة بخطها نفسه</span></li>
   </ul>
+</div></section>
+
+<section class="band film"><div class="in">
+  <h2><span class="en">Documental in one minute</span><span class="ar">Documental في دقيقة</span></h2>
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/PH32DQrW7VA" title="Documental in one minute" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 </div></section>
 
 <section class="band photo"><div class="in">

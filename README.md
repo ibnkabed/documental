@@ -4,14 +4,14 @@
 
 <p align="center"><b>Open, edit and convert PDF, Word, Excel, PowerPoint and pictures, on your own computer.</b></p>
 
-<p align="center"><img src=".github/readme/demo.gif" width="760" alt="Documental: a PDF opened and edited, a Word file, a picture, the PDF tools, a signature, and the same window in Arabic"></p>
+<p align="center"><a href="https://youtu.be/PH32DQrW7VA"><img src=".github/readme/demo.gif" width="760" alt="Documental in one minute (watch on YouTube)"></a></p>
 
 <p align="center">
   <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-1E5BD8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Documental for Windows"></a>
   <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><img src="https://img.shields.io/badge/Download-Mac-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Documental for Mac"></a>
 </p>
 
-<p align="center"><a href="https://documental-app.pages.dev">Website</a></p>
+<p align="center"><a href="https://documental-app.pages.dev">Website</a> · <a href="https://youtu.be/PH32DQrW7VA">Watch the video on YouTube</a></p>
 
 Free and open source, in English and Arabic. No account, no ads, no upload: your files never leave your computer, and the original is never written over.
 
