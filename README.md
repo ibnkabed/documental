@@ -11,6 +11,8 @@
   <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><img src="https://img.shields.io/badge/Download-Mac-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Documental for Mac"></a>
 </p>
 
+<p align="center"><a href="https://documental-app.pages.dev">Website</a></p>
+
 Free and open source, in English and Arabic. No account, no ads, no upload: your files never leave your computer, and the original is never written over.
 
 ## What it does

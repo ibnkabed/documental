@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documental — edit PDF, Word, Excel and pictures on your computer</title>
+<meta name="description" content="A free editor for PDF, Word, Excel, PowerPoint and pictures, for Windows and Mac, in English and Arabic. Your files stay on your computer. محرر مجاني لملفات PDF وWord وExcel وPowerPoint والصور على Windows وMac، بالعربية والإنجليزية، وتبقى ملفاتك في جهازك.">
+<meta name="theme-color" content="#0a3b2b">
+<link rel="canonical" href="https://documental-app.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://documental-app.pages.dev/">
+<meta property="og:title" content="Documental — edit PDF, Word, Excel and pictures on your computer">
+<meta property="og:description" content="Free, for Windows and Mac, in English and Arabic. Your files stay on your computer.">
+<meta property="og:image" content="https://documental-app.pages.dev/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face { font-family: Markazi; src: url(fonts/MarkaziText-600.woff) format("woff"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Almarai; src: url(fonts/Almarai-400.woff) format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Almarai; src: url(fonts/Almarai-700.woff) format("woff"); font-weight: 700; font-display: swap; }
+:root { --green: #0a3b2b; --deep: #062519; --leaf: #1c6b4a; --desk: #dfeae3; --gold: #e3b04b; --paper: #fffdf7; --ink: #14241d; --soft: #47594f; --side: max(5vw, 20px); color-scheme: light; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 400 17px/1.7 Almarai, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #fff; overflow-x: clip; }
+html[lang=ar] body { line-height: 1.9; }
+html[lang=ar] .en, html[lang=en] .ar { display: none !important; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+h1, h2 { font-family: Markazi, Georgia, serif; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(46px, 5.7vw, 86px); line-height: .98; }
+h2 { font-size: clamp(38px, 4vw, 58px); line-height: 1.05; }
+html[lang=ar] h1 { line-height: 1.12; } html[lang=ar] h2 { line-height: 1.2; }
+h3 { font-size: 20px; font-weight: 700; line-height: 1.5; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+.band { padding: clamp(60px, 7.5vw, 112px) var(--side); }
+.in { max-width: 1200px; margin: 0 auto; }
+.lead { font-size: 19px; max-width: 33em; margin-top: 16px; color: var(--soft); }
+.tiny { font-size: 15px; }
+
+.top { background: var(--green); color: #fff; padding: 22px var(--side) 0; }
+nav { display: flex; align-items: center; gap: 12px; }
+nav img { width: 46px; height: 46px; }
+nav b { flex: 1; font-size: 20px; }
+nav a, nav button { font: inherit; font-size: 15px; line-height: 1.4; color: #fff; background: none; border: 1.5px solid #ffffff5c; border-radius: 8px; min-height: 44px; padding: 0 15px; display: inline-flex; align-items: center; gap: 7px; text-decoration: none; cursor: pointer; white-space: nowrap; }
+nav a:hover, nav button:hover { background: var(--paper); color: var(--green); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: clamp(36px, 5vw, 84px); align-items: start; padding-top: clamp(48px, 6vw, 84px); }
+.words { padding-bottom: 72px; }
+.words .lead, .words .tiny { color: #cfe0d6; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 8px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; background: var(--gold); color: var(--deep); }
+.btn:hover { background: #f4c76a; }
+.btn.line { background: none; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
+.btn.line:hover { background: var(--paper); color: var(--green); }
+
+/* The sheet: a page the visitor works on, held by the clip of the icon, with index tabs for what to do to it. */
+.desk { position: relative; margin-bottom: -72px; }
+.clip { position: absolute; top: -21px; inset-inline-start: 10px; width: 130px; height: 167px; pointer-events: none; }
+.clip.front { z-index: 3; filter: drop-shadow(3px 4px 2px #06251955); }
+.tabs { position: relative; display: flex; gap: 6px; padding-inline: 150px 14px; }
+.tabs button { flex: 1; font: inherit; font-size: 15px; line-height: 1.35; font-weight: 700; min-height: 48px; padding: 6px 4px; border: 0; border-radius: 9px 9px 0 0; background: #2b6650; color: #fff; cursor: pointer; }
+.tabs button:hover { background: #3b7d64; }
+.tabs button[aria-pressed=true] { background: var(--paper); color: var(--green); }
+.sheet { position: relative; background: var(--paper); color: var(--ink); border-radius: 6px; padding: 92px clamp(22px, 4vw, 48px) 26px; box-shadow: 0 34px 60px -26px #031a11b3; }
+.sheet h2 { font-size: 42px; color: var(--leaf); }
+.sheet .l-ar h2 { line-height: 1.25; }
+.sheet article { min-height: 366px; }
+.sheet article > p { margin-top: 12px; }
+.sheet table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+.sheet td, .sheet th { border: 1px solid #b9c7c0; padding: 7px 11px; text-align: start; font-size: 15.5px; }
+.sheet th { background: #e3efe9; }
+.sheet [contenteditable] { outline: 1px solid #a9c8ee; outline-offset: 3px; border-radius: 2px; cursor: text; }
+.sheet [contenteditable]:focus { outline: 2px solid #2f6fd6; }
+.name { border-radius: 2px; transition: background .3s, color .3s; }
+.sheet[data-do=hide] .name { background: var(--ink); color: var(--ink); user-select: none; }
+.sign { display: block; width: 190px; height: 62px; margin-top: 10px; margin-inline-start: auto; visibility: hidden; }
+.sign path { fill: none; stroke: #173f9a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.sheet[data-do=sign] .sign { visibility: visible; } .sheet[data-do=sign] .sign path { animation: pen 1.5s ease-out forwards; }
+@keyframes pen { to { stroke-dashoffset: 0; } }
+.told { display: flex; gap: 14px; justify-content: space-between; align-items: center; border-top: 1px solid #dcd8ca; padding-top: 14px; margin-top: 14px; font-size: 15px; line-height: 1.5; color: var(--soft); min-height: 62px; }
+.told b { white-space: nowrap; color: var(--leaf); font-variant-numeric: tabular-nums; }
+
+.kinds { background: var(--desk); padding-top: calc(clamp(60px, 7.5vw, 112px) + 72px); }
+.shot { margin-top: 40px; border-radius: 10px; overflow: hidden; box-shadow: 0 30px 60px -34px #06251999, 0 0 0 1px #06251922; direction: ltr; }
+.shot img { width: 100%; }
+.files { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 38px 0 0; padding: 0; list-style: none; }
+.files li { background: var(--paper); border-top: 7px solid var(--c); border-radius: 4px; padding: 16px 16px 18px; }
+.files b { display: block; font-size: 18px; }
+.files span { font-size: 15px; line-height: 1.6; color: var(--soft); display: block; margin-top: 4px; }
+
+.photo .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 42px; align-items: stretch; }
+.photo figure { margin: 0; display: flex; flex-direction: column; }
+.photo figure div { flex: 1; border-radius: 10px; overflow: hidden; background: var(--desk); display: grid; place-items: center; aspect-ratio: 1; }
+.photo figure img { width: 100%; height: 100%; object-fit: cover; }
+.photo .made img { object-fit: contain; padding: 5%; filter: drop-shadow(0 12px 18px #06251940); }
+figcaption { margin-top: 12px; font-size: 16px; color: var(--soft); } figcaption b { color: var(--ink); }
+
+.work { background: var(--gold); color: var(--deep); }
+.sets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 60px); margin-top: 38px; }
+.sets ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.sets li { padding: 10px 0; border-top: 1.5px solid #06251940; line-height: 1.55; }
+
+.home { background: var(--green); color: #fff; }
+.home .in { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(36px, 6vw, 84px); align-items: center; }
+.home .lead { color: #cfe0d6; }
+.home table { width: 100%; border-collapse: collapse; background: var(--paper); color: var(--ink); border-radius: 6px; overflow: hidden; }
+.home td, .home th { text-align: start; padding: 15px 20px; border-bottom: 1px solid #dcd8ca; line-height: 1.5; font-size: 16px; }
+.home th { font-weight: 700; } .home td { white-space: nowrap; text-align: end; font-variant-numeric: tabular-nums; }
+.home tr:last-child > * { border: 0; }
+
+.get { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+.get > div { background: var(--desk); border-radius: 10px; padding: clamp(22px, 3vw, 38px); }
+.get h3 { font-size: 26px; }
+.get .btn { background: var(--green); color: #fff; margin: 18px 0; }
+.get .btn:hover { background: var(--leaf); }
+.get ol { margin: 0; padding-inline-start: 22px; color: var(--soft); }
+.get li { margin-top: 6px; }
+.ask { padding-top: 0; }
+details { border-bottom: 1.5px solid #cfdcd4; }
+summary { cursor: pointer; font-weight: 700; padding: 17px 0; min-height: 48px; }
+details p { padding-bottom: 20px; color: var(--soft); max-width: 48em; }
+footer { background: var(--deep); color: #cfe0d6; padding: 38px var(--side) 46px; font-size: 15px; }
+footer p + p { margin-top: 8px; }
+@media (max-width: 1000px) { .hero { grid-template-columns: minmax(0, 1fr); } .words { padding-bottom: 20px; } .desk { max-width: 600px; } .files { grid-template-columns: 1fr 1fr; } .home .in { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) {
+  .sets, .get, .photo .pair { grid-template-columns: minmax(0, 1fr); }
+  nav .help span { display: none; } nav a, nav button { padding: 0 13px; }
+  .tabs { padding-inline: 92px 6px; gap: 4px; } .tabs button { font-size: 13.5px; } .clip { inset-inline-start: -2px; top: -18px; width: 90px; height: 116px; }
+  .sheet { padding-top: 84px; } .sheet h2 { font-size: 36px; }
+  .told { flex-direction: column; align-items: flex-start; gap: 4px; min-height: 92px; justify-content: flex-start; }
+  .shot { margin-inline: calc(-1 * var(--side)); border-radius: 0; } .shot img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 60% 0; } .shot img.ar { object-position: 100% 0; }
+  .btn { width: 100%; }
+}
+@media (max-width: 420px) { .files { grid-template-columns: minmax(0, 1fr); } .home td, .home th { padding: 13px 14px; font-size: 15px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } .sign path { stroke-dashoffset: 0; } }
+</style>
+<script>
+(function () {
+  var asked = new URLSearchParams(location.search).get("lang"), saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  window.setLang = function (l, keep) {
+    document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+    document.title = l === "ar" ? "Documental — حرّر ملفات PDF وWord وExcel والصور على جهازك" : "Documental — edit PDF, Word, Excel and pictures on your computer";
+    if (keep) try { localStorage.setItem("lang", l); } catch (e) {}
+    if (window.paper) window.paper("edit");
+  };
+  setLang(asked === "en" || asked === "ar" ? asked : saved === "ar" ? "ar" : "en", asked === "en" || asked === "ar");
+})();
+</script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <nav>
+    <img src="img/icon.png" width="46" height="46" alt=""><b>Documental</b>
+    <a class="ar help" aria-label="الدعم الفني" href="https://ibnkabed-support.pages.dev/?app=documental&amp;lang=ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12z"/><path d="M9 10h8M9 14h5"/></svg><span>الدعم الفني</span></a><a class="en help" aria-label="Support" href="https://ibnkabed-support.pages.dev/?app=documental&amp;lang=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12z"/><path d="M9 10h8M9 14h5"/></svg><span>Support</span></a>
+    <button type="button" onclick="setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar', true)"><span class="ar" lang="en">English</span><span class="en" lang="ar">العربية</span></button>
+  </nav>
+  <div class="hero">
+    <div class="words">
+      <h1><span class="en">Change the words. Keep the page.</span><span class="ar">غيّر الكلام، وتبقى الصفحة كما هي</span></h1>
+      <p class="en lead">Documental opens PDF, Word, Excel, PowerPoint and pictures in one window, and lets you edit them on your own computer. Nothing is uploaded.</p><p class="ar lead">يفتح Documental ملفات PDF وWord وExcel وPowerPoint والصور في نافذة واحدة، وتحررها على جهازك. لا يُرفع منها شيء.</p>
+      <div class="cta"><a class="btn" href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Setup.exe"><span class="en">Download for Windows</span><span class="ar">تنزيل لنظام Windows</span></a><a class="btn line" href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><span class="en">Download for Mac</span><span class="ar">تنزيل لنظام Mac</span></a></div>
+      <p class="en tiny">Free and open source, with no account and no ads.</p><p class="ar tiny">مجاني ومفتوح المصدر، بلا حساب ولا إعلانات.</p>
+    </div>
+    <div class="desk">
+      <svg class="clip back" viewBox="124 92 204 262" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbe3a2"/><stop offset=".45" stop-color="#e3b04b"/><stop offset="1" stop-color="#a8751d"/></linearGradient></defs><path d="M226 190V150a46 46 0 0 1 92 0V280a62 62 0 0 1-124 0V170" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="clip front" viewBox="124 92 204 262" aria-hidden="true"><path d="M286 190V276a30 30 0 0 1-60 0V150a46 46 0 0 1 92 0V190" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="tabs"><button type="button" data-do="edit" aria-pressed="true"><span class="en">Edit</span><span class="ar">تحرير</span></button><button type="button" data-do="sign" aria-pressed="false"><span class="en">Sign</span><span class="ar">توقيع</span></button><button type="button" data-do="hide" aria-pressed="false"><span class="en">Hide</span><span class="ar">حجب</span></button><button type="button" data-do="turn" aria-pressed="false"><span class="en">Translate</span><span class="ar">ترجمة</span></button></div>
+      <div class="sheet" data-do="edit">
+        <article class="l-en" lang="en" dir="ltr">
+          <h2 data-t contenteditable="true" spellcheck="false">Garden open day</h2>
+          <p data-t contenteditable="true" spellcheck="false">The garden opens on Saturday at nine. Bring gloves, and something warm to drink.</p>
+          <table><tr><th>Task</th><th>Who</th></tr><tr><td>Watering</td><td><span class="name">Lina and Omar</span></td></tr><tr><td>The gate</td><td><span class="name">Maya</span></td></tr><tr><td>Tea</td><td>Everyone</td></tr></table>
+          <svg class="sign" viewBox="0 0 190 62" aria-hidden="true"><path pathLength="1" d="M8 44C20 8 34 2 32 20S16 56 24 50 44 20 48 24 40 46 50 42 62 24 66 28 60 46 72 42 84 10 92 8 78 48 90 46 104 26 110 28 104 46 116 44 132 24 138 30 132 46 146 42 168 34 182 30"/></svg>
+        </article>
+        <article class="l-ar" lang="ar" dir="rtl" hidden>
+          <h2 data-t contenteditable="true" spellcheck="false">يوم مفتوح في الحديقة</h2>
+          <p data-t contenteditable="true" spellcheck="false">تفتح الحديقة أبوابها السبت عند التاسعة. أحضر قفازًا، وشيئًا دافئًا تشربه.</p>
+          <table><tr><th>المهمة</th><th>من يتولاها</th></tr><tr><td>السقاية</td><td><span class="name">لينا وعمر</span></td></tr><tr><td>البوابة</td><td><span class="name">مايا</span></td></tr><tr><td>الشاي</td><td>الجميع</td></tr></table>
+          <svg class="sign" viewBox="0 0 190 62" aria-hidden="true"><path pathLength="1" d="M182 20C172 48 150 50 146 34S158 14 152 30 126 50 118 36 124 18 116 32 92 48 86 34 92 8 84 12 76 50 58 46 36 26 46 22 60 40 34 48 14 46 8 40"/></svg>
+        </article>
+        <div class="told" aria-live="polite"><span id="told"></span><b id="match"></b></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section class="band kinds"><div class="in">
+  <h2><span class="en">One window for all your files</span><span class="ar">نافذة واحدة لكل ملفاتك</span></h2>
+  <p class="en lead">A PDF opens as an editable copy, with a figure of how close it stays to the original. The original itself is never written over.</p><p class="ar lead">يفتح ملف PDF نسخةً قابلة للتحرير، ومعها نسبة تطابقها مع الأصل. أما الأصل فلا يُكتب فوقه أبدًا.</p>
+  <div class="shot"><img class="en" loading="lazy" src="img/window-en.webp" width="1400" height="880" alt="Documental's window with a PDF being edited, matching its original 100%"><img class="ar" loading="lazy" src="img/window-ar.webp" width="1400" height="880" alt="الصفحة الأولى في نافذة Documental بالعربية"></div>
+  <ul class="files">
+    <li style="--c:#c8372d"><b><bdi>PDF</bdi></b><span class="en">Edit text, move pictures and tables, add pages</span><span class="ar">حرّر النص، وانقل الصور والجداول، وأضف صفحات</span></li>
+    <li style="--c:#2b5fb8"><b><bdi>Word</bdi></b><span class="en">Edit and save back as a Word file</span><span class="ar">حرّره واحفظه بصيغة Word نفسها</span></li>
+    <li style="--c:#1f8a55"><b><bdi>Excel</bdi></b><span class="en">Change a cell, and its formulas stay</span><span class="ar">غيّر خلية، وتبقى المعادلات</span></li>
+    <li style="--c:#d2622a"><b><bdi>PowerPoint</bdi></b><span class="en">Correct a slide without rebuilding it</span><span class="ar">صحّح شريحة دون إعادة بنائها</span></li>
+    <li style="--c:#7a4fb5"><b><span class="en" style="all:unset">Pictures</span><span class="ar" style="all:unset">الصور</span></b><span class="en">Edit the words inside a picture, in its own font</span><span class="ar">حرّر الكلام داخل الصورة بخطها نفسه</span></li>
+  </ul>
+</div></section>
+
+<section class="band photo"><div class="in">
+  <h2><span class="en">A photo of a paper becomes a page you can edit</span><span class="ar">صورة ورقة تصير صفحة تحررها</span></h2>
+  <p class="en lead">Photograph it on a dark surface. Documental crops and straightens the paper, and then rebuilds it as text and lines.</p><p class="ar lead">صوّرها فوق سطح داكن. يقصّ Documental الورقة ويعدّل ميلها، ثم يبنيها من جديد نصًا وخطوطًا.</p>
+  <div class="pair">
+    <figure><div><img loading="lazy" src="img/paper-photo.webp" width="1100" height="1100" alt="A bakery order lying at an angle on a desk"></div><figcaption><b class="en">Before:</b><b class="ar">قبل:</b> <span class="en">a sample paper, seen at an angle</span><span class="ar">ورقة تجريبية مائلة</span></figcaption></figure>
+    <figure class="made"><div><img loading="lazy" src="img/paper-made.webp" width="900" height="1150" alt="The same order as a clean page of text"></div><figcaption><b class="en">After:</b><b class="ar">بعد:</b> <span class="en">what Documental made of it, unretouched</span><span class="ar">ما أخرجه Documental منها، بلا تعديل</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band work"><div class="in">
+  <h2><span class="en">The small jobs, done in the same place</span><span class="ar">والمهام الصغيرة في المكان نفسه</span></h2>
+  <div class="sets">
+    <div><h3><span class="en">PDF</span><span class="ar"><bdi>PDF</bdi></span></h3>
+      <ul class="en"><li>Merge, split, reorder and number pages</li><li>Compress, repair, lock and unlock</li><li>Compare two files</li><li>Convert to Word, Excel, PowerPoint, pictures or text</li><li>Fill forms, sign, and stamp every page</li></ul>
+      <ul class="ar"><li>دمج الصفحات وتقسيمها وترتيبها وترقيمها</li><li>ضغط وإصلاح وقفل وفتح</li><li>مقارنة ملفين</li><li>تحويل إلى Word أو Excel أو PowerPoint أو صور أو نص</li><li>تعبئة النماذج، والتوقيع، وختم كل الصفحات</li></ul></div>
+    <div><h3><span class="en">Pictures</span><span class="ar">الصور</span></h3>
+      <ul class="en"><li>Resize, crop, rotate and adjust, many at once</li><li>Change the format or the file size</li><li>Hide a face or a number</li><li>Join pictures into one</li><li>Make and read QR and bar codes</li></ul>
+      <ul class="ar"><li>تغيير المقاس والقص والتدوير والضبط، لعدة صور معًا</li><li>تغيير الصيغة أو حجم الملف</li><li>طمس وجه أو رقم</li><li>جمع عدة صور في واحدة</li><li>صنع رموز QR والباركود وقراءتها</li></ul></div>
+    <div><h3><span class="en">Writing</span><span class="ar">الكتابة</span></h3>
+      <ul class="en"><li>Spelling and grammar in English and Arabic</li><li>Search several files at once, page by page</li><li>Have a file read aloud</li><li>Arabic with joined letters, right to left, in text and tables</li></ul>
+      <ul class="ar"><li>تدقيق الإملاء والنحو بالعربية والإنجليزية</li><li>البحث في عدة ملفات معًا، صفحة صفحة</li><li>قراءة الملف بصوت مسموع</li><li>عربية سليمة: حروف متصلة ومن اليمين، في النص والجداول</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band home"><div class="in">
+  <div><h2><span class="en">Translation and summaries, without the cloud</span><span class="ar">ترجمة وتلخيص بلا سحابة</span></h2>
+    <p class="en lead">Five tasks use a free AI model. You download each one once, from inside the app, and it then works offline. Everything else works without them.</p><p class="ar lead">خمس مهام تعمل بنموذج ذكاء مجاني. تنزّل كل نموذج مرة واحدة من داخل التطبيق، ثم يعمل بلا إنترنت. وبقية التطبيق لا تحتاج إليها.</p></div>
+  <table>
+    <tr><th><span class="en">Translate a whole file</span><span class="ar">ترجمة ملف كامل</span></th><td><span class="en">5.1 GB</span><span class="ar">5.1 ج.ب</span></td></tr>
+    <tr><th><span class="en">Summarize a file, or ask it a question</span><span class="ar">تلخيص ملف أو سؤاله</span></th><td><span class="en">5.2 GB</span><span class="ar">5.2 ج.ب</span></td></tr>
+    <tr><th><span class="en">Dictation</span><span class="ar">الإملاء بالصوت</span></th><td><span class="en">1.6 GB</span><span class="ar">1.6 ج.ب</span></td></tr>
+    <tr><th><span class="en">Remove a picture’s background</span><span class="ar">إزالة خلفية الصورة</span></th><td><span class="en">224 MB</span><span class="ar">224 م.ب</span></td></tr>
+    <tr><th><span class="en">Erase something from a picture</span><span class="ar">مسح شيء من الصورة</span></th><td><span class="en">208 MB</span><span class="ar">208 م.ب</span></td></tr>
+  </table>
+</div></section>
+
+<section class="band" id="get"><div class="in">
+  <h2><span class="en">Download</span><span class="ar">التنزيل</span></h2>
+  <div class="get">
+    <div><h3>Windows</h3><p class="en tiny">Windows 10 or 11, 64-bit. 474 MB. Installs for you alone, with no administrator rights.</p><p class="ar tiny">Windows 10 أو 11، ‏64 بت. الحجم 474 م.ب. يُثبَّت لحسابك وحده بلا صلاحيات مسؤول.</p>
+      <a class="btn" href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Setup.exe"><span class="en">Download Documental-Setup.exe</span><span class="ar">تنزيل <bdi>Documental-Setup.exe</bdi></span></a>
+      <ol class="en"><li>Open the file after it downloads.</li><li>If SmartScreen shows a message, choose More info, then Run anyway.</li></ol>
+      <ol class="ar"><li>افتح الملف بعد تنزيله.</li><li>إن ظهرت رسالة SmartScreen فاضغط «مزيد من المعلومات» ثم «تشغيل على أي حال».</li></ol></div>
+    <div><h3>Mac</h3><p class="en tiny">macOS 13 or later, with Apple silicon. 523 MB.</p><p class="ar tiny">macOS 13 أو أحدث، بمعالج Apple. الحجم 523 م.ب.</p>
+      <a class="btn" href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><span class="en">Download Documental-Mac.dmg</span><span class="ar">تنزيل <bdi>Documental-Mac.dmg</bdi></span></a>
+      <ol class="en"><li>Open it, drag Documental to Applications, then open Documental.</li><li>The first time, go to System Settings › Privacy &amp; Security and press Open Anyway.</li></ol>
+      <ol class="ar"><li>افتح الملف واسحب Documental إلى «التطبيقات»، ثم افتحه.</li><li>في المرة الأولى افتح «إعدادات النظام»، ثم «الخصوصية والأمن»، واضغط «فتح على أي حال».</li></ol></div>
+  </div>
+</div></section>
+
+<section class="band ask"><div class="in">
+  <h2><span class="en">Questions</span><span class="ar">أسئلة</span></h2>
+  <div class="en">
+    <details><summary>Are my files uploaded anywhere?</summary><p>No. Opening, editing, converting, reading scans and translating all happen on your computer, with no account, ads or tracking. Documental uses the internet only when you press Download for an optional model, or open a link.</p></details>
+    <details><summary>Do I need Microsoft Office or Adobe Acrobat?</summary><p>No. Documental opens and saves these files by itself.</p></details>
+    <details><summary>Can it read a scanned paper without a mistake?</summary><p>Not always. A word its readers disagree on stays as its picture instead of being guessed. Review the result before you use it, and keep the original for anything official.</p></details>
+    <details><summary>Why does Windows or the Mac warn me the first time?</summary><p>The app is not signed with a paid certificate. Its source is open, and the steps to allow it are beside each download.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes, all of it, the optional models included.</p></details>
+  </div>
+  <div class="ar">
+    <details><summary>هل تُرفع ملفاتي إلى أي مكان؟</summary><p>لا. الفتح والتحرير والتحويل وقراءة الورق والترجمة كلها على جهازك، بلا حساب ولا إعلانات ولا تتبّع. ولا يتصل Documental بالإنترنت إلا إذا ضغطت تنزيل نموذج اختياري، أو فتحت رابطًا.</p></details>
+    <details><summary>هل أحتاج إلى Microsoft Office أو Adobe Acrobat؟</summary><p>لا. يفتح Documental هذه الملفات ويحفظها بنفسه.</p></details>
+    <details><summary>هل يقرأ الورقة المصوّرة بلا خطأ؟</summary><p>ليس دائمًا. إذا اختلفت قراءة كلمة تركها صورة كما هي ولم يخمّنها. راجع النتيجة قبل استعمالها، واحتفظ بالأصل لكل ما هو رسمي.</p></details>
+    <details><summary>لماذا يظهر تحذير في المرة الأولى؟</summary><p>لأن التطبيق بلا شهادة توقيع مدفوعة. مصدره مفتوح، وخطوات السماح به بجانب كل تنزيل.</p></details>
+    <details><summary>هل هو مجاني فعلًا؟</summary><p>نعم كله، ومعه النماذج الاختيارية.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="in">
+  <p><a href="https://github.com/ibnkabed/documental"><span class="en">Source on GitHub</span><span class="ar">المصدر على GitHub</span></a> · <a class="en" href="https://ibnkabed-support.pages.dev/?app=documental&amp;lang=en" target="_blank" rel="noopener">Support</a><a class="ar" href="https://ibnkabed-support.pages.dev/?app=documental&amp;lang=ar" target="_blank" rel="noopener">الدعم الفني</a> · <a href="https://ibnkabed.github.io"><span class="en">More apps</span><span class="ar">تطبيقات أخرى</span></a></p>
+  <p class="en">Free software under the <a href="https://github.com/ibnkabed/documental#license">GNU AGPL 3.0 license</a>. Word, Excel, PowerPoint, Windows, Acrobat and Mac belong to their owners; Documental is not affiliated with them.</p><p class="ar">برنامج حر <a href="https://github.com/ibnkabed/documental#license">برخصة <bdi>GNU AGPL 3.0</bdi></a>. الأسماء <bdi>Word</bdi> و<bdi>Excel</bdi> و<bdi>PowerPoint</bdi> و<bdi>Windows</bdi> و<bdi>Acrobat</bdi> و<bdi>Mac</bdi> لأصحابها، ولا صلة لـ <bdi>Documental</bdi> بهم.</p>
+  <p><bdi dir="ltr">Copyright (c) 2026 IbnKabed</bdi></p>
+</div></footer>
+<script>
+(function () {
+  var sheet = document.querySelector(".sheet"), tabs = document.querySelectorAll(".tabs button"), told = document.getElementById("told"), match = document.getElementById("match");
+  var say = {
+    edit: ["Click the title or the sentence and write. The rest of the page stays.", "اضغط العنوان أو الجملة واكتب، ولا يتغير باقي الصفحة."],
+    sign: ["Your own signature, placed where you choose.", "توقيعك أنت، في المكان الذي تختاره."],
+    hide: ["In the app, hidden words are removed from the file, not just covered.", "في التطبيق يُحذف الكلام المحجوب من الملف نفسه، ولا يُغطّى فقط."],
+    turn: ["The same page in another language, tables included. This one is a ready example.", "الصفحة نفسها بلغة أخرى، ومعها جداولها. وهذا مثال جاهز."]
+  };
+  var parts = [].slice.call(sheet.querySelectorAll("[data-t]")), first = parts.map(function (p) { return p.textContent; });
+  function kept(a, b) {                      // letters of a that b still holds, in order
+    var row = new Array(b.length + 1).fill(0);
+    for (var i = 1; i <= a.length; i++) for (var j = 1, back = 0; j <= b.length; j++) { var was = row[j]; row[j] = a[i - 1] === b[j - 1] ? back + 1 : Math.max(row[j], row[j - 1]); back = was; }
+    return row[b.length];
+  }
+  function figure() {
+    var ar = document.documentElement.lang === "ar", page = ar ? ".l-ar" : ".l-en", all = sheet.querySelector(page).textContent.replace(/\s+/g, "").length, lost = 0;
+    parts.forEach(function (p, i) { if (p.closest(page)) lost += Math.max(first[i].length, p.textContent.length) - kept(first[i], p.textContent.slice(0, 600)); });
+    match.textContent = (ar ? "التطابق " : "Match ") + Math.max(0, Math.floor(100 * (1 - lost / Math.max(all, 1)))) + "%";
+  }
+  window.paper = function (what) {
+    var ar = document.documentElement.lang === "ar", arabic = ar !== (what === "turn");
+    sheet.dataset.do = what;
+    sheet.querySelector(".l-ar").hidden = !arabic; sheet.querySelector(".l-en").hidden = arabic;
+    tabs.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.do === what); });
+    parts.forEach(function (p) { if (what === "edit") p.setAttribute("contenteditable", "true"); else p.removeAttribute("contenteditable"); });
+    told.textContent = say[what][ar ? 1 : 0]; match.hidden = what !== "edit"; figure();
+  };
+  tabs.forEach(function (b) { b.addEventListener("click", function () { paper(b.dataset.do); }); });
+  parts.forEach(function (p) {
+    p.addEventListener("input", figure);
+    p.addEventListener("paste", function (e) { e.preventDefault(); document.execCommand("insertText", false, e.clipboardData.getData("text/plain").slice(0, 300)); });
+    p.addEventListener("keydown", function (e) { if (e.key === "Enter") e.preventDefault(); });
+  });
+  paper("edit");
+})();
+</script>
+</body>
+</html>
