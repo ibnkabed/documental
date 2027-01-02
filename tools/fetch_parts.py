@@ -218,7 +218,7 @@ def languagetool(tmp):
 
 def fonts(tmp):
     where = Path(tmp) / "fonts-branch"
-    origin = subprocess.run(["git", "-C", HOME, "remote", "get-url", "origin"], capture_output=True, text=True).stdout.strip() or "https://github.com/ibnkabed/documental.git"
+    origin = subprocess.run(["git", "-C", HOME, "remote", "get-url", "origin"], capture_output=True, text=True).stdout.strip() or "https://github.com/ibnkabed/documental-desktop.git"
     subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--branch", "fonts", origin, where], check=True)
     shutil.rmtree(HOME / "fonts", ignore_errors=True)
     shutil.copytree(where, HOME / "fonts", ignore=shutil.ignore_patterns(".git"))

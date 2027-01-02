@@ -10,7 +10,7 @@ AppName={#AppName}
 AppVersion={#AppVersion}
 AppVerName={#AppName} {#AppVersion}
 AppPublisher=IbnKabed
-AppPublisherURL=https://github.com/ibnkabed/documental
+AppPublisherURL=https://github.com/ibnkabed/documental-desktop
 AppSupportURL=https://ibnkabed-support.pages.dev/?app=documental
 AppCopyright=Copyright (c) 2026 IbnKabed
 DefaultDirName={localappdata}\Programs\IbnKabed\Documental

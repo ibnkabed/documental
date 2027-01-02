@@ -7,8 +7,8 @@
 <p align="center"><a href="https://youtu.be/PH32DQrW7VA"><img src=".github/readme/demo.gif" width="760" alt="Documental in one minute (watch on YouTube)"></a></p>
 
 <p align="center">
-  <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-1E5BD8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Documental for Windows"></a>
-  <a href="https://github.com/ibnkabed/documental/releases/latest/download/Documental-Mac.dmg"><img src="https://img.shields.io/badge/Download-Mac-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Documental for Mac"></a>
+  <a href="https://github.com/ibnkabed/documental-desktop/releases/latest/download/Documental-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-1E5BD8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Documental for Windows"></a>
+  <a href="https://github.com/ibnkabed/documental-desktop/releases/latest/download/Documental-Mac.dmg"><img src="https://img.shields.io/badge/Download-Mac-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Documental for Mac"></a>
 </p>
 
 <p align="center"><a href="https://documental-app.pages.dev">Website</a> · <a href="https://youtu.be/PH32DQrW7VA">Watch the video on YouTube</a></p>
@@ -65,7 +65,7 @@ Documental has no server and collects nothing. [PRIVACY.md](PRIVACY.md) says exa
 
 ## Help
 
-[Support](https://ibnkabed-support.pages.dev/?app=documental&lang=en), or [open an issue](https://github.com/ibnkabed/documental/issues).
+[Support](https://ibnkabed-support.pages.dev/?app=documental&lang=en), or [open an issue](https://github.com/ibnkabed/documental-desktop/issues).
 
 ## License
 

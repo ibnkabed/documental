@@ -26,7 +26,7 @@ Documental itself is under the [GNU AGPL 3.0 or later](LICENSE). It carries the 
 
 ## Fonts
 
-365 families from [Google Fonts](https://fonts.google.com), kept in this repository's [`fonts` branch](https://github.com/ibnkabed/documental/tree/fonts) under the SIL Open Font License 1.1, the Apache License 2.0 or the Ubuntu Font Licence 1.0, and the interface faces of [craft-fonts](https://github.com/storytold/craft-fonts) under the SIL Open Font License 1.1. Each font's own copyright and licence are written inside its file.
+365 families from [Google Fonts](https://fonts.google.com), kept in this repository's [`fonts` branch](https://github.com/ibnkabed/documental-desktop/tree/fonts) under the SIL Open Font License 1.1, the Apache License 2.0 or the Ubuntu Font Licence 1.0, and the interface faces of [craft-fonts](https://github.com/storytold/craft-fonts) under the SIL Open Font License 1.1. Each font's own copyright and licence are written inside its file.
 
 ## Models that come with the app
 
