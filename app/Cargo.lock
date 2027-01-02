@@ -1987,7 +1987,7 @@ dependencies = [
 
 [[package]]
 name = "documental"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "chrono",
  "documental-engine",
@@ -2012,7 +2012,7 @@ dependencies = [
 
 [[package]]
 name = "documental-a11y"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-content",
  "documental-cos",
@@ -2024,7 +2024,7 @@ dependencies = [
 
 [[package]]
 name = "documental-annot"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-cos",
  "documental-fonts",
@@ -2035,7 +2035,7 @@ dependencies = [
 
 [[package]]
 name = "documental-audit"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-content",
  "documental-cos",
@@ -2046,7 +2046,7 @@ dependencies = [
 
 [[package]]
 name = "documental-automation"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "base64 0.23.1",
  "documental-cos",
@@ -2068,7 +2068,7 @@ dependencies = [
 
 [[package]]
 name = "documental-cli"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "base64 0.23.1",
  "documental-audit",
@@ -2087,11 +2087,11 @@ dependencies = [
 
 [[package]]
 name = "documental-compare"
-version = "1.0.0"
+version = "1.0.1"
 
 [[package]]
 name = "documental-content"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-cos",
  "hayro-syntax",
@@ -2099,7 +2099,7 @@ dependencies = [
 
 [[package]]
 name = "documental-cos"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "chrono",
  "documental-crypt",
@@ -2114,7 +2114,7 @@ dependencies = [
 
 [[package]]
 name = "documental-create"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-cos",
  "documental-filters",
@@ -2134,7 +2134,7 @@ dependencies = [
 
 [[package]]
 name = "documental-crypt"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "aes 0.9.3",
  "md-5 0.11.0",
@@ -2146,7 +2146,7 @@ dependencies = [
 
 [[package]]
 name = "documental-edit"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-annot",
  "documental-content",
@@ -2163,7 +2163,7 @@ dependencies = [
 
 [[package]]
 name = "documental-engine"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "chrono",
  "craft-docpath",
@@ -2205,14 +2205,14 @@ dependencies = [
 
 [[package]]
 name = "documental-export"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "flate2",
 ]
 
 [[package]]
 name = "documental-filters"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "fax",
  "flate2",
@@ -2225,7 +2225,7 @@ dependencies = [
 
 [[package]]
 name = "documental-fonts"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-cos",
  "harfrust",
@@ -2235,7 +2235,7 @@ dependencies = [
 
 [[package]]
 name = "documental-forms"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-content",
  "documental-cos",
@@ -2249,11 +2249,11 @@ dependencies = [
 
 [[package]]
 name = "documental-geom"
-version = "1.0.0"
+version = "1.0.1"
 
 [[package]]
 name = "documental-host"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-automation",
  "documental-mac",
@@ -2269,7 +2269,7 @@ dependencies = [
 
 [[package]]
 name = "documental-js"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "boa_engine",
  "chrono",
@@ -2277,7 +2277,7 @@ dependencies = [
 
 [[package]]
 name = "documental-mac"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "block2 0.6.2",
  "objc2 0.6.5",
@@ -2291,7 +2291,7 @@ dependencies = [
 
 [[package]]
 name = "documental-measure"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-annot",
  "documental-content",
@@ -2304,14 +2304,14 @@ dependencies = [
 
 [[package]]
 name = "documental-model"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-cos",
 ]
 
 [[package]]
 name = "documental-ocr"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-fonts",
  "ocrs",
@@ -2322,7 +2322,7 @@ dependencies = [
 
 [[package]]
 name = "documental-optimize"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-annot",
  "documental-content",
@@ -2338,11 +2338,11 @@ dependencies = [
 
 [[package]]
 name = "documental-oracle"
-version = "1.0.0"
+version = "1.0.1"
 
 [[package]]
 name = "documental-organize"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-content",
  "documental-cos",
@@ -2353,7 +2353,7 @@ dependencies = [
 
 [[package]]
 name = "documental-platform"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "async-channel",
  "futures-lite",
@@ -2363,7 +2363,7 @@ dependencies = [
 
 [[package]]
 name = "documental-preflight"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-content",
  "documental-cos",
@@ -2374,7 +2374,7 @@ dependencies = [
 
 [[package]]
 name = "documental-print"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "craft-print",
  "documental-content",
@@ -2386,7 +2386,7 @@ dependencies = [
 
 [[package]]
 name = "documental-redact"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-annot",
  "documental-content",
@@ -2403,7 +2403,7 @@ dependencies = [
 
 [[package]]
 name = "documental-render"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "bytemuck",
  "documental-cos",
@@ -2422,7 +2422,7 @@ dependencies = [
 
 [[package]]
 name = "documental-sign"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "aes 0.9.3",
  "aws-lc-rs",
@@ -2458,7 +2458,7 @@ dependencies = [
 
 [[package]]
 name = "documental-spell"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-mac",
  "windows",
@@ -2466,11 +2466,11 @@ dependencies = [
 
 [[package]]
 name = "documental-testkit"
-version = "1.0.0"
+version = "1.0.1"
 
 [[package]]
 name = "documental-ui-egui"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "arboard",
  "base64 0.23.1",
@@ -2521,7 +2521,7 @@ dependencies = [
 
 [[package]]
 name = "documental-xfa"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "base64 0.23.1",
  "documental-cos",
@@ -2535,7 +2535,7 @@ dependencies = [
 
 [[package]]
 name = "documental-xfdf"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "documental-annot",
  "documental-cos",

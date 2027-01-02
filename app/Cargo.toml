@@ -5,7 +5,7 @@ exclude = ["vendor"]
 default-members = ["crates/*", "apps/documental", "apps/documental-cli", "xtask"]
 
 [workspace.package]
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -24,42 +24,42 @@ craft-print = { git = "https://github.com/storytold/craft-libs", version = "0.1.
 # Whether a path stored in a document may be opened (GoToR link targets).
 craft-docpath = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "e11f9d9aebea5f6b8e74643c1ea1ed172ba5f545" }
 # internal
-documental-geom = { path = "crates/geom", version = "1.0.0" }
-documental-filters = { path = "crates/filters", version = "1.0.0" }
-documental-cos = { path = "crates/cos", version = "1.0.0" }
-documental-crypt = { path = "crates/crypt", version = "1.0.0" }
-documental-organize = { path = "crates/organize", version = "1.0.0" }
-documental-measure = { path = "crates/measure", version = "1.0.0" }
-documental-annot = { path = "crates/annot", version = "1.0.0" }
-documental-audit = { path = "crates/audit", version = "1.0.0" }
-documental-fonts = { path = "crates/fonts", version = "1.0.0" }
-documental-model = { path = "crates/model", version = "1.0.0" }
-documental-content = { path = "crates/content", version = "1.0.0" }
-documental-redact = { path = "crates/redact", version = "1.0.0" }
-documental-print = { path = "crates/print", version = "1.0.0" }
-documental-xfdf = { path = "crates/xfdf", version = "1.0.0" }
-documental-sign = { path = "crates/sign", version = "1.0.0" }
-documental-optimize = { path = "crates/optimize", version = "1.0.0" }
-documental-a11y = { path = "crates/a11y", version = "1.0.0" }
-documental-oracle = { path = "crates/oracle", version = "1.0.0" }
-documental-testkit = { path = "crates/testkit", version = "1.0.0" }
-documental-ocr = { path = "crates/ocr", version = "1.0.0" }
-documental-js = { path = "crates/js", version = "1.0.0" }
-documental-compare = { path = "crates/compare", version = "1.0.0" }
-documental-preflight = { path = "crates/preflight", version = "1.0.0" }
-documental-export = { path = "crates/export", version = "1.0.0" }
-documental-edit = { path = "crates/edit", version = "1.0.0" }
-documental-create = { path = "crates/create", version = "1.0.0" }
-documental-forms = { path = "crates/forms", version = "1.0.0" }
-documental-xfa = { path = "crates/xfa", version = "1.0.0" }
-documental-render = { path = "crates/render", version = "1.0.0" }
-documental-engine = { path = "crates/engine", version = "1.0.0" }
-documental-mac = { path = "crates/mac", version = "1.0.0" }
-documental-platform = { path = "crates/platform", version = "1.0.0" }
-documental-spell = { path = "crates/spell", version = "1.0.0" }
-documental-host = { path = "crates/host", version = "1.0.0" }
-documental-ui-egui = { path = "crates/ui-egui", version = "1.0.0" }
-documental-automation = { path = "crates/automation", version = "1.0.0", default-features = false }
+documental-geom = { path = "crates/geom", version = "1.0.1" }
+documental-filters = { path = "crates/filters", version = "1.0.1" }
+documental-cos = { path = "crates/cos", version = "1.0.1" }
+documental-crypt = { path = "crates/crypt", version = "1.0.1" }
+documental-organize = { path = "crates/organize", version = "1.0.1" }
+documental-measure = { path = "crates/measure", version = "1.0.1" }
+documental-annot = { path = "crates/annot", version = "1.0.1" }
+documental-audit = { path = "crates/audit", version = "1.0.1" }
+documental-fonts = { path = "crates/fonts", version = "1.0.1" }
+documental-model = { path = "crates/model", version = "1.0.1" }
+documental-content = { path = "crates/content", version = "1.0.1" }
+documental-redact = { path = "crates/redact", version = "1.0.1" }
+documental-print = { path = "crates/print", version = "1.0.1" }
+documental-xfdf = { path = "crates/xfdf", version = "1.0.1" }
+documental-sign = { path = "crates/sign", version = "1.0.1" }
+documental-optimize = { path = "crates/optimize", version = "1.0.1" }
+documental-a11y = { path = "crates/a11y", version = "1.0.1" }
+documental-oracle = { path = "crates/oracle", version = "1.0.1" }
+documental-testkit = { path = "crates/testkit", version = "1.0.1" }
+documental-ocr = { path = "crates/ocr", version = "1.0.1" }
+documental-js = { path = "crates/js", version = "1.0.1" }
+documental-compare = { path = "crates/compare", version = "1.0.1" }
+documental-preflight = { path = "crates/preflight", version = "1.0.1" }
+documental-export = { path = "crates/export", version = "1.0.1" }
+documental-edit = { path = "crates/edit", version = "1.0.1" }
+documental-create = { path = "crates/create", version = "1.0.1" }
+documental-forms = { path = "crates/forms", version = "1.0.1" }
+documental-xfa = { path = "crates/xfa", version = "1.0.1" }
+documental-render = { path = "crates/render", version = "1.0.1" }
+documental-engine = { path = "crates/engine", version = "1.0.1" }
+documental-mac = { path = "crates/mac", version = "1.0.1" }
+documental-platform = { path = "crates/platform", version = "1.0.1" }
+documental-spell = { path = "crates/spell", version = "1.0.1" }
+documental-host = { path = "crates/host", version = "1.0.1" }
+documental-ui-egui = { path = "crates/ui-egui", version = "1.0.1" }
+documental-automation = { path = "crates/automation", version = "1.0.1", default-features = false }
 
 # pdf
 hayro = "0.7.1"
